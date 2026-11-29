@@ -25,7 +25,9 @@
     const detailed=Array.isArray(p.injuryDetails?.[side])?p.injuryDetails[side]:[];
     const injuries=detailed.length?detailed:(Array.isArray(p.injuries?.[side])?p.injuries[side].map(name=>({name})):[]);
     const pitcher=p.startingPitchers?.[side];
-    return {side,id:text(String(p.teams?.[side]||eventTeam?.id||name)),name:translated(teamFull(name),{...catalog.teams,...teamNames}),logo:text(p.logos?.[side]||eventTeam?.logo),players,status:players.length?(p.statuses?.[side]==='confirmed'?'confirmed':'predicted'):'pending',injuries:injuries.filter(x=>text(x?.name)).map(x=>({name:playerName(x.name),status:text(x.status),detail:text(x.detail||x.description||x.injury)})),pitcher:typeof pitcher==='string'?playerName(pitcher):pitcher?.name?{...pitcher,name:playerName(pitcher.name)}:null};
+    const hex=v=>{const s=String(v||'').trim().replace(/^#/,'');return /^[0-9a-fA-F]{6}$/.test(s)?'#'+s.toLowerCase():'';};
+    const color=hex(p.colors?.[side]||eventTeam?.color),altColor=hex(p.altColors?.[side]||eventTeam?.alternateColor);
+    return {side,id:text(String(p.teams?.[side]||eventTeam?.id||name)),name:translated(teamFull(name),{...catalog.teams,...teamNames}),logo:text(p.logos?.[side]||eventTeam?.logo),...(color?{color}:{}),...(altColor?{altColor}:{}),players,status:players.length?(p.statuses?.[side]==='confirmed'?'confirmed':'predicted'):'pending',injuries:injuries.filter(x=>text(x?.name)).map(x=>({name:playerName(x.name),status:text(x.status),detail:text(x.detail||x.description||x.injury)})),pitcher:typeof pitcher==='string'?playerName(pitcher):pitcher?.name?{...pitcher,name:playerName(pitcher.name)}:null};
    });
    if(teams.some(t=>!t.name)){rejected++;continue;}
    // Names/translation changes do not change the identity; home and away remain ordered.

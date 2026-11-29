@@ -349,11 +349,27 @@ def enrich_recent_form(payload, previous, fetch_json, now=None, log=print, pause
         except (KeyError, TypeError, ValueError, AttributeError):
             return None
 
+    def norm_hex(value):
+        raw = str(value or '').strip().lstrip('#')
+        return ('#' + raw.lower()) if re.fullmatch(r'[0-9a-fA-F]{6}', raw) else ''
+
+    def extract_colors(competitors):
+        colors, alt_colors = {}, {}
+        for side in ('home', 'away'):
+            team = (next((c for c in competitors if c.get('homeAway') == side), {}).get('team') or {})
+            c = norm_hex(team.get('color'))
+            a = norm_hex(team.get('alternateColor'))
+            if c:
+                colors[side] = c
+            if a:
+                alt_colors[side] = a
+        return colors, alt_colors
+
     def keep_previous(item, old, limit):
         age = checked_age(old) if old else None
         if age is None or age > limit:
             return False
-        for field in ('espnEventId', 'recentForm', 'records', 'formCheckedAt', 'venueCheckedAt', 'logos'):
+        for field in ('espnEventId', 'recentForm', 'records', 'formCheckedAt', 'venueCheckedAt', 'logos', 'colors', 'altColors'):
             if old.get(field) is not None:
                 item[field] = old[field]
         return True
@@ -386,6 +402,11 @@ def enrich_recent_form(payload, previous, fetch_json, now=None, log=print, pause
                     competitors = (event.get('competitions') or [{}])[0].get('competitors') or []
                     logos = {side: (next((c for c in competitors if c.get('homeAway') == side), {}).get('team') or {}).get('logo') for side in ('home', 'away')}
                     item['logos'] = {**known_logos, **{side: logo for side, logo in logos.items() if logo}}
+                    ev_colors, ev_alt = extract_colors(competitors)
+                    if ev_colors:
+                        item['colors'] = {**((old or {}).get('colors') or {}), **(item.get('colors') or {}), **ev_colors}
+                    if ev_alt:
+                        item['altColors'] = {**((old or {}).get('altColors') or {}), **(item.get('altColors') or {}), **ev_alt}
                 if not event_id:
                     stats['notFound'] += 1
                     keep_previous(item, old, KEEP_STALE_SECONDS)
@@ -398,6 +419,12 @@ def enrich_recent_form(payload, previous, fetch_json, now=None, log=print, pause
                 else:
                     summary = get(f'https://site.api.espn.com/apis/site/v2/sports/{path}/summary?event={event_id}')
                     stats['summaryCalls'] += 1
+                    sum_comps = ((summary.get('header') or {}).get('competitions') or [{}])[0].get('competitors') or []
+                    sum_colors, sum_alt = extract_colors(sum_comps)
+                    if sum_colors:
+                        item['colors'] = {**((old or {}).get('colors') or {}), **(item.get('colors') or {}), **sum_colors}
+                    if sum_alt:
+                        item['altColors'] = {**((old or {}).get('altColors') or {}), **(item.get('altColors') or {}), **sum_alt}
                     sides = read_summary(summary, item['kickoff'])
                     item['espnEventId'] = event_id
                     item['formCheckedAt'] = datetime.fromtimestamp(now, timezone.utc).isoformat().replace('+00:00', 'Z')

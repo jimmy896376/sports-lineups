@@ -72,10 +72,29 @@ export function buildFeed(snapshot,catalog,teams,config,revision,scorebase={matc
   'day-to-day':['dtd','당일 결정'],dtd:['dtd','당일 결정'],gtd:['dtd','당일 결정'],'game-time decision':['dtd','당일 결정'],
   prob:['prob','출전 유력'],probable:['prob','출전 유력'],
  };
- const logoByTeam=new Map();
+ const DOMESTIC_TEAM_COLORS={
+  '울산 HD':['#004a99','#f5d000'],'전북 현대':['#006b3f','#ffffff'],'FC 서울':['#c8102e','#111111'],'포항 스틸러스':['#c8102e','#111111'],
+  '강원 FC':['#e85d04','#005f3c'],'김천 상무':['#c8102e','#1d3557'],'수원 FC':['#1d3557','#c8102e'],'제주 유나이티드':['#f36f21','#ffffff'],
+  '제주 SK':['#f36f21','#ffffff'],'대전 하나 시티즌':['#7a1c3f','#007a53'],'광주 FC':['#f4c430','#111111'],'대구 FC':['#6ec6f5','#ffffff'],
+  '인천 유나이티드':['#00529b','#111111'],'수원 삼성':['#00529b','#ffffff'],'FC 안양':['#5b2c86','#ffffff'],
+  '서울 SK':['#d71920','#ffffff'],'창원 LG':['#a50034','#f5c518'],'울산 현대모비스':['#c8102e','#ffffff'],'수원 KT':['#111111','#e60012'],
+  '원주 DB':['#006b3f','#ffffff'],'부산 KCC':['#00338d','#ffffff'],'안양 정관장':['#b5121b','#ffffff'],'대구 한국가스공사':['#0054a6','#ffffff'],
+  '고양 소노':['#0085ca','#ffffff'],'서울 삼성':['#00529b','#ffffff'],
+  '청주 KB스타즈':['#f5b800','#4a3b2c'],'아산 우리은행':['#0067b1','#ffffff'],'용인 삼성생명':['#00529b','#ffffff'],
+  '부천 하나은행':['#008485','#ffffff'],'인천 신한은행':['#0046ff','#ffffff'],'부산 BNK썸':['#c8102e','#ffffff'],
+  '대한항공':['#0066b3','#ffffff'],'현대캐피탈':['#003b7a','#ffffff'],'우리카드':['#0067b1','#ffffff'],'KB손해보험':['#f5b800','#111111'],
+  '한국전력':['#c8102e','#ffffff'],'OK저축은행':['#f36f21','#111111'],'삼성화재':['#00529b','#ffffff'],
+  '흥국생명':['#e6007e','#ffffff'],'현대건설':['#006b3f','#ffffff'],'정관장':['#b5121b','#ffffff'],'GS칼텍스':['#009988','#ffffff'],
+  'IBK기업은행':['#00529b','#ffffff'],'한국도로공사':['#1d3557','#ffffff'],'페퍼저축은행':['#e11d48','#ffffff'],
+  'LG 트윈스':['#c30452','#111111'],'KIA 타이거즈':['#ea0029','#111111'],'삼성 라이온즈':['#074ca1','#ffffff'],'두산 베어스':['#131230','#ffffff'],
+  'KT 위즈':['#111111','#e60012'],'SSG 랜더스':['#ce0e2d','#f5c518'],'롯데 자이언츠':['#041e42','#d00f31'],'한화 이글스':['#ff6600','#111111'],
+  'NC 다이노스':['#315288','#c7a07a'],'키움 히어로즈':['#570514','#ffffff'],
+ };
+ const logoByTeam=new Map(),colorByTeam=new Map();
  for(const match of model.matches)for(const team of match.teams){
   team.name=teams[team.name]||team.name;
   if(team.logo&&!logoByTeam.has(team.name))logoByTeam.set(team.name,team.logo);
+  if(team.color&&!colorByTeam.has(team.name))colorByTeam.set(team.name,[team.color,team.altColor||'']);
   for(const player of team.players)player.name=fallback(player.name);
   for(const player of team.injuries||[]){
    player.name=fallback(player.name);
@@ -94,6 +113,10 @@ export function buildFeed(snapshot,catalog,teams,config,revision,scorebase={matc
   if(!team.logo&&logoByTeam.has(team.name)){
    team.logo=logoByTeam.get(team.name);
    if(match.logos&&!match.logos[team.side])match.logos[team.side]=team.logo;
+  }
+  if(!team.color){
+   const known=colorByTeam.get(team.name)||DOMESTIC_TEAM_COLORS[team.name];
+   if(known){team.color=known[0];if(!team.altColor&&known[1])team.altColor=known[1];}
   }
  }
  model.matches.sort((a,b)=>a.kickoff-b.kickoff||a.id.localeCompare(b.id));

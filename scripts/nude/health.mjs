@@ -32,7 +32,7 @@ export function inspect(feed,snapshot,now=Date.now()){
    if(matchState(match,now)!=='finished'){
     if(isCup){
      if(!match.recentForm?.[side]?.length)activeMissingStats++;
-    }else if(!match.recentForm?.[side]?.length||!match.records?.[side]?.record||!match.records?.[side]?.sideRecord){
+    }else if(!match.records?.[side]?.record||(!match.recentForm?.[side]?.length&&!match.records?.[side]?.sideRecord)){
      activeMissingStats++;
     }
    }

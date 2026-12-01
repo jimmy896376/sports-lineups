@@ -1736,6 +1736,12 @@ def share_known_team_logos(payload):
         text = re.sub(r'\b(fc|cf|sc|afc|ac|club)\b', '', str(value or '').lower())
         return re.sub(r'[^a-z0-9가-힣]+', '', text)
     logo_by_name = {}
+    fallback_logos = {
+        'jeonbukhyundaimotors': 'https://images.fotmob.com/image_resources/logo/teamlogo/46038_small.png',
+        '전북현대모터스': 'https://images.fotmob.com/image_resources/logo/teamlogo/46038_small.png',
+        'daejeonhanacitizen': 'https://images.fotmob.com/image_resources/logo/teamlogo/133900_small.png',
+        '대전하나시티즌': 'https://images.fotmob.com/image_resources/logo/teamlogo/133900_small.png',
+    }
     all_predictions = list(payload.get('items', []))
     for entries in (payload.get('domestic') or {}).values():
         for entry in entries:
@@ -1758,6 +1764,8 @@ def share_known_team_logos(payload):
             key = norm(names.get(side))
             if key in logo_by_name:
                 logos[side] = logo_by_name[key]
+            elif key in fallback_logos:
+                logos[side] = fallback_logos[key]
 
 
 def main():

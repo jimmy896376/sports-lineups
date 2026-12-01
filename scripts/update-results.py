@@ -78,12 +78,21 @@ def parse_fotmob_results(payload, league, start, now, checked_at):
             continue
         home = str((match.get('home') or {}).get('name') or '').strip()
         away = str((match.get('away') or {}).get('name') or '').strip()
+        home_id = str((match.get('home') or {}).get('id') or '').strip()
+        away_id = str((match.get('away') or {}).get('id') or '').strip()
         event_id = str(match.get('id') or '')
         if not event_id or not home or not away or home == away or not start <= kickoff <= now:
             continue
-        results.append({'eventId': event_id, 'league': league, 'kickoff': kickoff.isoformat(), 'status': 'final',
-                        'homeName': home, 'awayName': away, 'homeScore': home_score, 'awayScore': away_score,
-                        'winner': 'draw' if home_score == away_score else 'home' if home_score > away_score else 'away', 'checkedAt': checked_at, 'note': ''})
+        row = {'eventId': event_id, 'league': league, 'kickoff': kickoff.isoformat(), 'status': 'final',
+               'homeName': home, 'awayName': away, 'homeScore': home_score, 'awayScore': away_score,
+               'winner': 'draw' if home_score == away_score else 'home' if home_score > away_score else 'away', 'checkedAt': checked_at, 'note': ''}
+        if home_id:
+            row['homeId'] = home_id
+            row['homeLogo'] = f'https://images.fotmob.com/image_resources/logo/teamlogo/{home_id}_small.png'
+        if away_id:
+            row['awayId'] = away_id
+            row['awayLogo'] = f'https://images.fotmob.com/image_resources/logo/teamlogo/{away_id}_small.png'
+        results.append(row)
     return results
 
 
@@ -204,12 +213,18 @@ def main():
                 away = next((team for team in competitors if team.get('homeAway') == 'away'), None)
                 if not home or not away:
                     continue
+                home_logo = str((home.get('team') or {}).get('logo') or '').strip()
+                away_logo = str((away.get('team') or {}).get('logo') or '').strip()
                 row = {'eventId': str(event.get('id') or ''), 'league': league, 'kickoff': kickoff,
                        'status': state, 'homeId': str(home.get('id') or (home.get('team') or {}).get('id') or ''),
                        'awayId': str(away.get('id') or (away.get('team') or {}).get('id') or ''),
                        'homeName': str((home.get('team') or {}).get('displayName') or ''),
                        'awayName': str((away.get('team') or {}).get('displayName') or ''),
                        'checkedAt': now.isoformat(), 'note': ''}
+                if home_logo.startswith('https://'):
+                    row['homeLogo'] = home_logo
+                if away_logo.startswith('https://'):
+                    row['awayLogo'] = away_logo
                 if state == 'final':
                     try:
                         hs, aws = int(home['score']), int(away['score'])
@@ -268,11 +283,18 @@ def main():
             if game.get('type_id') not in (18, 24) or not event_id or not start <= kickoff <= now or not start <= ended <= now or hs == aws:
                 continue
             home, away = game.get('team_a') or {}, game.get('team_b') or {}
-            items[event_id] = {'eventId': event_id, 'league': 'khl', 'kickoff': kickoff.isoformat(), 'status': 'final',
-                               'homeId': str(home.get('id') or ''), 'awayId': str(away.get('id') or ''),
-                               'homeName': str(home.get('name') or ''), 'awayName': str(away.get('name') or ''),
-                               'homeScore': hs, 'awayScore': aws, 'winner': 'home' if hs > aws else 'away',
-                               'checkedAt': now.isoformat(), 'note': ''}
+            khl_row = {'eventId': event_id, 'league': 'khl', 'kickoff': kickoff.isoformat(), 'status': 'final',
+                       'homeId': str(home.get('id') or ''), 'awayId': str(away.get('id') or ''),
+                       'homeName': str(home.get('name') or ''), 'awayName': str(away.get('name') or ''),
+                       'homeScore': hs, 'awayScore': aws, 'winner': 'home' if hs > aws else 'away',
+                       'checkedAt': now.isoformat(), 'note': ''}
+            hl = str(home.get('image') or home.get('logo') or '').strip()
+            al = str(away.get('image') or away.get('logo') or '').strip()
+            if hl.startswith('https://'):
+                khl_row['homeLogo'] = hl
+            if al.startswith('https://'):
+                khl_row['awayLogo'] = al
+            items[event_id] = khl_row
     except (OSError, ValueError, urllib.error.URLError) as error:
         print(f'KHL results unavailable: {error}')
 
@@ -294,6 +316,34 @@ def main():
                 items[row['eventId']] = row
         except (OSError, ValueError, urllib.error.URLError) as error:
             print(f'K League results unavailable: {league}: {error}')
+    # Fill missing homeLogo / awayLogo from current feed logos and known K-League fallbacks
+    def _norm(v):
+        return re.sub(r'[^a-z0-9가-힣]+', '', re.sub(r'\b(fc|cf|sc|afc|ac|club)\b', '', str(v or '').lower()))
+    known_logos = {
+        'jeonbukhyundaimotors': 'https://images.fotmob.com/image_resources/logo/teamlogo/46038_small.png',
+        '전북현대모터스': 'https://images.fotmob.com/image_resources/logo/teamlogo/46038_small.png',
+        'daejeonhanacitizen': 'https://images.fotmob.com/image_resources/logo/teamlogo/133900_small.png',
+        '대전하나시티즌': 'https://images.fotmob.com/image_resources/logo/teamlogo/133900_small.png',
+    }
+    for match in feed.get('matches', []):
+        ml = match.get('logos') or {}
+        for t in (match.get('teams') or []):
+            if isinstance(t, dict):
+                u = str(t.get('logo') or ml.get(t.get('side', '')) or '').strip()
+                if u.startswith('https://'):
+                    for nm in (t.get('name'), t.get('rawName')):
+                        k = _norm(nm)
+                        if k and k not in known_logos:
+                            known_logos[k] = u
+    for row in items.values():
+        if not row.get('homeLogo'):
+            u = known_logos.get(_norm(row.get('homeName')))
+            if u:
+                row['homeLogo'] = u
+        if not row.get('awayLogo'):
+            u = known_logos.get(_norm(row.get('awayName')))
+            if u:
+                row['awayLogo'] = u
     payload = {'schemaVersion': 1, 'asOf': now.isoformat(), 'windowStart': start.isoformat(),
                'windowEnd': now.isoformat(), 'items': sorted(items.values(), key=lambda item: item['kickoff'])}
     previous_path.write_text(json.dumps(payload, ensure_ascii=False, separators=(',', ':')) + '\n')

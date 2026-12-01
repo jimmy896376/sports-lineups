@@ -16,8 +16,8 @@ ROOT = Path(__file__).resolve().parents[1]
 UTC = dt.timezone.utc
 KST = dt.timezone(dt.timedelta(hours=9))
 PATHS = dict(re.findall(r"(\w+): \{path:'([^']+)'", (ROOT/'dist/app.js').read_text()))
-HUBS = dict(ucl='champions-league', uel='europa-league', epl='premier-league', championship='championship', laliga='la-liga', bundesliga='bundesliga', seriea='serie-a', ligue1='ligue-1', eredivisie='eredivisie', jupiler='belgian-pro-league', primeira='primeira-liga', scottish='scottish-premiership', j1='j1-league', mls='mls')
-WIDGET_LEAGUES = dict(nhl='NHL',khl='KHL',nba='NBA',kbl='KBL',wkbl='WKBL',kbo='KBO',kleague1='K_LEAGUE_1',kleague2='K_LEAGUE_2',v_league='V_LEAGUE',v_league_w='V_LEAGUE_W',uefa_nl='UEFA_NL',ligamx='LIGA_MX')
+HUBS = dict(ucl='champions-league', uel='europa-league', uecl='europa-conference-league', fa_cup='fa-cup', efl_cup='efl-cup', dfb_pokal='dfb-pokal', copa_del_rey='copa-del-rey', coppa_italia='coppa-italia', coupe_de_france='coupe-de-france', epl='premier-league', championship='championship', laliga='la-liga', bundesliga='bundesliga', seriea='serie-a', ligue1='ligue-1', eredivisie='eredivisie', jupiler='belgian-pro-league', primeira='primeira-liga', scottish='scottish-premiership', j1='j1-league', mls='mls')
+WIDGET_LEAGUES = dict(nhl='NHL',khl='KHL',nba='NBA',kbl='KBL',wkbl='WKBL',kbo='KBO',kleague1='K_LEAGUE_1',kleague2='K_LEAGUE_2',v_league='V_LEAGUE',v_league_w='V_LEAGUE_W',uefa_nl='UEFA_NL',ligamx='LIGA_MX',acle='ACLE',dfb_pokal='DFB_POKAL',copa_del_rey='COPA_DEL_REY',fa_cup='FA_CUP',efl_cup='EFL_CUP',coppa_italia='COPPA_ITALIA',coupe_de_france='COUPE_DE_FRANCE',uecl='UECL')
 ALIASES = {'intermilan':'internazionale','sportinglisbon':'sportingcp','lasklinz':'lask','bayern':'bayernmunchen','bayernmunich':'bayernmunchen','fcbayernmunich':'bayernmunchen','fcbayernmunchen':'bayernmunchen','scfreiburg':'freiburg','manutd':'manchesterunited','vikingfk':'viking','realbetis':'betis','shakhtardonetsk':'shakhtardonetsk','yokohamamarinos':'yokohamafmarinos','vvarennagasaki':'vvarennagasaki'}
 
 def key(name):

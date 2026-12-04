@@ -1,139 +1,25 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-04T19:30:25.624294+00:00",
+  "asOf": "2026-12-04T19:55:19.119873+00:00",
   "windowStart": "2026-12-05T00:00:00+09:00",
   "windowEnd": "2026-12-10T00:00:00+09:00",
   "items": [
     {
       "league": "nba",
-      "eventId": "401937103",
-      "kickoff": "2026-12-08T00:00Z",
-      "homeId": "11",
-      "awayId": "14",
-      "homeName": "Indiana Pacers",
-      "awayName": "Miami Heat",
+      "eventId": "401909451",
+      "kickoff": "2026-12-05T11:30:00+09:00",
+      "homeId": "DAL",
+      "awayId": "SAS",
+      "homeName": "댈러스 매버릭스",
+      "awayName": "샌안토니오 스퍼스",
       "values": {
-        "home": 46.6,
-        "away": 53.4,
-        "draw": 0
+        "home": 24.0,
+        "away": 76.0,
+        "draw": 0.0
       },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937103",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "nba",
-      "eventId": "401909452",
-      "kickoff": "2026-12-06T00:30Z",
-      "homeId": "8",
-      "awayId": "2",
-      "homeName": "Detroit Pistons",
-      "awayName": "Boston Celtics",
-      "values": {
-        "home": 42.7,
-        "away": 57.3,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909452",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "nba",
-      "eventId": "401937105",
-      "kickoff": "2026-12-08T01:00Z",
-      "homeId": "4",
-      "awayId": "17",
-      "homeName": "Chicago Bulls",
-      "awayName": "Brooklyn Nets",
-      "values": {
-        "home": 64.3,
-        "away": 35.7,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937105",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "nba",
-      "eventId": "401909453",
-      "kickoff": "2026-12-06T03:00Z",
-      "homeId": "22",
-      "awayId": "29",
-      "homeName": "Portland Trail Blazers",
-      "awayName": "Memphis Grizzlies",
-      "values": {
-        "home": 60.7,
-        "away": 39.3,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909453",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "nba",
-      "eventId": "401937106",
-      "kickoff": "2026-12-08T01:00Z",
-      "homeId": "3",
-      "awayId": "9",
-      "homeName": "New Orleans Pelicans",
-      "awayName": "Golden State Warriors",
-      "values": {
-        "home": 45.9,
-        "away": 54.1,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937106",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "nba",
-      "eventId": "401937097",
-      "kickoff": "2026-12-06T22:00Z",
-      "homeId": "26",
-      "awayId": "15",
-      "homeName": "Utah Jazz",
-      "awayName": "Milwaukee Bucks",
-      "values": {
-        "home": 62.0,
-        "away": 38.0,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937097",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "nba",
-      "eventId": "401937099",
-      "kickoff": "2026-12-06T23:00Z",
-      "homeId": "18",
-      "awayId": "27",
-      "homeName": "New York Knicks",
-      "awayName": "Washington Wizards",
-      "values": {
-        "home": 79.4,
-        "away": 20.6,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937099",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "provider": "Scorebase",
+      "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NBA&days=7&limit=100",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -152,7 +38,26 @@
       },
       "provider": "ESPN",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937096",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401937099",
+      "kickoff": "2026-12-06T23:00Z",
+      "homeId": "18",
+      "awayId": "27",
+      "homeName": "New York Knicks",
+      "awayName": "Washington Wizards",
+      "values": {
+        "home": 79.4,
+        "away": 20.6,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937099",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -171,26 +76,26 @@
       },
       "provider": "ESPN",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937098",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
     {
       "league": "nba",
-      "eventId": "401937104",
-      "kickoff": "2026-12-08T00:30Z",
-      "homeId": "28",
-      "awayId": "30",
-      "homeName": "Toronto Raptors",
-      "awayName": "Charlotte Hornets",
+      "eventId": "401937097",
+      "kickoff": "2026-12-06T22:00Z",
+      "homeId": "26",
+      "awayId": "15",
+      "homeName": "Utah Jazz",
+      "awayName": "Milwaukee Bucks",
       "values": {
-        "home": 69.5,
-        "away": 30.5,
+        "home": 62.0,
+        "away": 38.0,
         "draw": 0
       },
       "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937104",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937097",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -209,45 +114,7 @@
       },
       "provider": "ESPN",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "nba",
-      "eventId": "401937102",
-      "kickoff": "2026-12-07T02:00Z",
-      "homeId": "7",
-      "awayId": "23",
-      "homeName": "Denver Nuggets",
-      "awayName": "Sacramento Kings",
-      "values": {
-        "home": 87.5,
-        "away": 12.5,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937102",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "nba",
-      "eventId": "401909450",
-      "kickoff": "2026-12-05T00:00Z",
-      "homeId": "1",
-      "awayId": "20",
-      "homeName": "Atlanta Hawks",
-      "awayName": "Philadelphia 76ers",
-      "values": {
-        "home": 50.4,
-        "away": 49.6,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909450",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -266,45 +133,159 @@
       },
       "provider": "ESPN",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937101",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
     {
       "league": "nba",
-      "eventId": "401909451",
-      "kickoff": "2026-12-05T11:30:00+09:00",
-      "homeId": "DAL",
-      "awayId": "SAS",
-      "homeName": "댈러스 매버릭스",
-      "awayName": "샌안토니오 스퍼스",
+      "eventId": "401909450",
+      "kickoff": "2026-12-05T00:00Z",
+      "homeId": "1",
+      "awayId": "20",
+      "homeName": "Atlanta Hawks",
+      "awayName": "Philadelphia 76ers",
       "values": {
-        "home": 24.0,
-        "away": 76.0,
-        "draw": 0.0
+        "home": 50.4,
+        "away": 49.6,
+        "draw": 0
       },
-      "provider": "Scorebase",
-      "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NBA&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909450",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
     {
-      "league": "ncaam",
-      "eventId": "401909569",
-      "kickoff": "2026-12-05T00:00Z",
-      "homeId": "150",
-      "awayId": "108",
-      "homeName": "Duke Blue Devils",
-      "awayName": "Harvard Crimson",
+      "league": "nba",
+      "eventId": "401937102",
+      "kickoff": "2026-12-07T02:00Z",
+      "homeId": "7",
+      "awayId": "23",
+      "homeName": "Denver Nuggets",
+      "awayName": "Sacramento Kings",
       "values": {
-        "home": 99.4,
-        "away": 0.6,
+        "home": 87.5,
+        "away": 12.5,
         "draw": 0
       },
       "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401909569",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937102",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401909452",
+      "kickoff": "2026-12-06T00:30Z",
+      "homeId": "8",
+      "awayId": "2",
+      "homeName": "Detroit Pistons",
+      "awayName": "Boston Celtics",
+      "values": {
+        "home": 42.7,
+        "away": 57.3,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909452",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401909453",
+      "kickoff": "2026-12-06T03:00Z",
+      "homeId": "22",
+      "awayId": "29",
+      "homeName": "Portland Trail Blazers",
+      "awayName": "Memphis Grizzlies",
+      "values": {
+        "home": 60.7,
+        "away": 39.3,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909453",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401937103",
+      "kickoff": "2026-12-08T00:00Z",
+      "homeId": "11",
+      "awayId": "14",
+      "homeName": "Indiana Pacers",
+      "awayName": "Miami Heat",
+      "values": {
+        "home": 46.6,
+        "away": 53.4,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937103",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401937104",
+      "kickoff": "2026-12-08T00:30Z",
+      "homeId": "28",
+      "awayId": "30",
+      "homeName": "Toronto Raptors",
+      "awayName": "Charlotte Hornets",
+      "values": {
+        "home": 69.5,
+        "away": 30.5,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937104",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401937106",
+      "kickoff": "2026-12-08T01:00Z",
+      "homeId": "3",
+      "awayId": "9",
+      "homeName": "New Orleans Pelicans",
+      "awayName": "Golden State Warriors",
+      "values": {
+        "home": 45.9,
+        "away": 54.1,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937106",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401937105",
+      "kickoff": "2026-12-08T01:00Z",
+      "homeId": "4",
+      "awayId": "17",
+      "homeName": "Chicago Bulls",
+      "awayName": "Brooklyn Nets",
+      "values": {
+        "home": 64.3,
+        "away": 35.7,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937105",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -323,26 +304,26 @@
       },
       "provider": "ESPN",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401913532",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
     {
       "league": "ncaam",
-      "eventId": "401909791",
-      "kickoff": "2026-12-06T22:00Z",
-      "homeId": "142",
-      "awayId": "2305",
-      "homeName": "Missouri Tigers",
-      "awayName": "Kansas Jayhawks",
+      "eventId": "401909569",
+      "kickoff": "2026-12-05T00:00Z",
+      "homeId": "150",
+      "awayId": "108",
+      "homeName": "Duke Blue Devils",
+      "awayName": "Harvard Crimson",
       "values": {
-        "home": 30.8,
-        "away": 69.2,
+        "home": 99.4,
+        "away": 0.6,
         "draw": 0
       },
       "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401909791",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401909569",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -361,64 +342,7 @@
       },
       "provider": "ESPN",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401906776",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401909745",
-      "kickoff": "2026-12-05T17:00Z",
-      "homeId": "2599",
-      "awayId": "12",
-      "homeName": "St. John's Red Storm",
-      "awayName": "Arizona Wildcats",
-      "values": {
-        "home": 56.1,
-        "away": 43.9,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401909745",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401918951",
-      "kickoff": "2026-12-05T17:00Z",
-      "homeId": "130",
-      "awayId": "97",
-      "homeName": "Michigan Wolverines",
-      "awayName": "Louisville Cardinals",
-      "values": {
-        "home": 31.0,
-        "away": 69.0,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401918951",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401906855",
-      "kickoff": "2026-12-07T00:00Z",
-      "homeId": "2633",
-      "awayId": "152",
-      "homeName": "Tennessee Volunteers",
-      "awayName": "NC State Wolfpack",
-      "values": {
-        "home": 68.9,
-        "away": 31.1,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401906855",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -437,7 +361,64 @@
       },
       "provider": "ESPN",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401918059",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401906855",
+      "kickoff": "2026-12-07T00:00Z",
+      "homeId": "2633",
+      "awayId": "152",
+      "homeName": "Tennessee Volunteers",
+      "awayName": "NC State Wolfpack",
+      "values": {
+        "home": 68.9,
+        "away": 31.1,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401906855",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401909745",
+      "kickoff": "2026-12-05T17:00Z",
+      "homeId": "2599",
+      "awayId": "12",
+      "homeName": "St. John's Red Storm",
+      "awayName": "Arizona Wildcats",
+      "values": {
+        "home": 56.1,
+        "away": 43.9,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401909745",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401918951",
+      "kickoff": "2026-12-05T17:00Z",
+      "homeId": "130",
+      "awayId": "97",
+      "homeName": "Michigan Wolverines",
+      "awayName": "Louisville Cardinals",
+      "values": {
+        "home": 31.0,
+        "away": 69.0,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401918951",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -456,45 +437,26 @@
       },
       "provider": "ESPN",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401909497",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
     {
       "league": "ncaam",
-      "eventId": "401921812",
-      "kickoff": "2026-12-05T19:00Z",
-      "homeId": "99",
-      "awayId": "2275",
-      "homeName": "LSU Tigers",
-      "awayName": "Hofstra Pride",
+      "eventId": "401909791",
+      "kickoff": "2026-12-06T22:00Z",
+      "homeId": "142",
+      "awayId": "2305",
+      "homeName": "Missouri Tigers",
+      "awayName": "Kansas Jayhawks",
       "values": {
-        "home": 94.1,
-        "away": 5.9,
+        "home": 30.8,
+        "away": 69.2,
         "draw": 0
       },
       "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921812",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401921880",
-      "kickoff": "2026-12-05T21:00Z",
-      "homeId": "2483",
-      "awayId": "30",
-      "homeName": "Oregon Ducks",
-      "awayName": "USC Trojans",
-      "values": {
-        "home": 41.8,
-        "away": 58.2,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921880",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401909791",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -513,7 +475,26 @@
       },
       "provider": "ESPN",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401925758",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401921812",
+      "kickoff": "2026-12-05T19:00Z",
+      "homeId": "99",
+      "awayId": "2275",
+      "homeName": "LSU Tigers",
+      "awayName": "Hofstra Pride",
+      "values": {
+        "home": 94.1,
+        "away": 5.9,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921812",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -532,83 +513,7 @@
       },
       "provider": "ESPN",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401909711",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401921724",
-      "kickoff": "2026-12-05T22:00Z",
-      "homeId": "2390",
-      "awayId": "56",
-      "homeName": "Miami Hurricanes",
-      "awayName": "Stetson Hatters",
-      "values": {
-        "home": 99.3,
-        "away": 0.7,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921724",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401926138",
-      "kickoff": "2026-12-06T04:30Z",
-      "homeId": "26",
-      "awayId": "2250",
-      "homeName": "UCLA Bruins",
-      "awayName": "Gonzaga Bulldogs",
-      "values": {
-        "home": 55.2,
-        "away": 44.8,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401926138",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401925704",
-      "kickoff": "2026-12-05T22:30Z",
-      "homeId": "248",
-      "awayId": "326",
-      "homeName": "Houston Cougars",
-      "awayName": "Texas State Bobcats",
-      "values": {
-        "home": 95.4,
-        "away": 4.6,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401925704",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401918458",
-      "kickoff": "2026-12-08T01:00Z",
-      "homeId": "145",
-      "awayId": "2729",
-      "homeName": "Ole Miss Rebels",
-      "awayName": "William & Mary Tribe",
-      "values": {
-        "home": 98.3,
-        "away": 1.7,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401918458",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -627,83 +532,45 @@
       },
       "provider": "ESPN",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920738",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
     {
       "league": "ncaam",
-      "eventId": "401921882",
-      "kickoff": "2026-12-08T00:00Z",
-      "homeId": "2294",
-      "awayId": "84",
-      "homeName": "Iowa Hawkeyes",
-      "awayName": "Indiana Hoosiers",
+      "eventId": "401921724",
+      "kickoff": "2026-12-05T22:00Z",
+      "homeId": "2390",
+      "awayId": "56",
+      "homeName": "Miami Hurricanes",
+      "awayName": "Stetson Hatters",
       "values": {
-        "home": 71.4,
-        "away": 28.6,
+        "home": 99.3,
+        "away": 0.7,
         "draw": 0
       },
       "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921882",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921724",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
     {
       "league": "ncaam",
-      "eventId": "401920684",
-      "kickoff": "2026-12-08T23:30Z",
-      "homeId": "2599",
-      "awayId": "2681",
-      "homeName": "St. John's Red Storm",
-      "awayName": "Wagner Seahawks",
+      "eventId": "401926138",
+      "kickoff": "2026-12-06T04:30Z",
+      "homeId": "26",
+      "awayId": "2250",
+      "homeName": "UCLA Bruins",
+      "awayName": "Gonzaga Bulldogs",
       "values": {
-        "home": 99.2,
-        "away": 0.8,
+        "home": 55.2,
+        "away": 44.8,
         "draw": 0
       },
       "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920684",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401920431",
-      "kickoff": "2026-12-09T00:00Z",
-      "homeId": "258",
-      "awayId": "2065",
-      "homeName": "Virginia Cavaliers",
-      "awayName": "Bethune-Cookman Wildcats",
-      "values": {
-        "home": 97.8,
-        "away": 2.2,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920431",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401921883",
-      "kickoff": "2026-12-09T00:00Z",
-      "homeId": "135",
-      "awayId": "356",
-      "homeName": "Minnesota Golden Gophers",
-      "awayName": "Illinois Fighting Illini",
-      "values": {
-        "home": 11.9,
-        "away": 88.1,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921883",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401926138",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -722,45 +589,102 @@
       },
       "provider": "ESPN",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401906764",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
     {
       "league": "ncaam",
-      "eventId": "401906871",
-      "kickoff": "2026-12-09T01:00Z",
-      "homeId": "251",
-      "awayId": "2296",
-      "homeName": "Texas Longhorns",
-      "awayName": "Jackson State Tigers",
+      "eventId": "401920431",
+      "kickoff": "2026-12-09T00:00Z",
+      "homeId": "258",
+      "awayId": "2065",
+      "homeName": "Virginia Cavaliers",
+      "awayName": "Bethune-Cookman Wildcats",
       "values": {
-        "home": 99.7,
-        "away": 0.3,
+        "home": 97.8,
+        "away": 2.2,
         "draw": 0
       },
       "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401906871",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920431",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
     {
       "league": "ncaam",
-      "eventId": "401921135",
-      "kickoff": "2026-12-09T00:30Z",
-      "homeId": "2641",
-      "awayId": "2437",
-      "homeName": "Texas Tech Red Raiders",
-      "awayName": "Omaha Mavericks",
+      "eventId": "401920684",
+      "kickoff": "2026-12-08T23:30Z",
+      "homeId": "2599",
+      "awayId": "2681",
+      "homeName": "St. John's Red Storm",
+      "awayName": "Wagner Seahawks",
       "values": {
-        "home": 99.5,
-        "away": 0.5,
+        "home": 99.2,
+        "away": 0.8,
         "draw": 0
       },
       "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921135",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920684",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401921880",
+      "kickoff": "2026-12-05T21:00Z",
+      "homeId": "2483",
+      "awayId": "30",
+      "homeName": "Oregon Ducks",
+      "awayName": "USC Trojans",
+      "values": {
+        "home": 41.8,
+        "away": 58.2,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921880",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401925704",
+      "kickoff": "2026-12-05T22:30Z",
+      "homeId": "248",
+      "awayId": "326",
+      "homeName": "Houston Cougars",
+      "awayName": "Texas State Bobcats",
+      "values": {
+        "home": 95.4,
+        "away": 4.6,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401925704",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401921883",
+      "kickoff": "2026-12-09T00:00Z",
+      "homeId": "135",
+      "awayId": "356",
+      "homeName": "Minnesota Golden Gophers",
+      "awayName": "Illinois Fighting Illini",
+      "values": {
+        "home": 11.9,
+        "away": 88.1,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921883",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -779,7 +703,45 @@
       },
       "provider": "ESPN",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920688",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401906871",
+      "kickoff": "2026-12-09T01:00Z",
+      "homeId": "251",
+      "awayId": "2296",
+      "homeName": "Texas Longhorns",
+      "awayName": "Jackson State Tigers",
+      "values": {
+        "home": 99.7,
+        "away": 0.3,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401906871",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401921135",
+      "kickoff": "2026-12-09T00:30Z",
+      "homeId": "2641",
+      "awayId": "2437",
+      "homeName": "Texas Tech Red Raiders",
+      "awayName": "Omaha Mavericks",
+      "values": {
+        "home": 99.5,
+        "away": 0.5,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921135",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -798,26 +760,7 @@
       },
       "provider": "ESPN",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921884",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401917563",
-      "kickoff": "2026-12-09T02:30Z",
-      "homeId": "301",
-      "awayId": "30",
-      "homeName": "San Diego Toreros",
-      "awayName": "USC Trojans",
-      "values": {
-        "home": 9.6,
-        "away": 90.4,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401917563",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -836,7 +779,64 @@
       },
       "provider": "ESPN",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401906786",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401917563",
+      "kickoff": "2026-12-09T02:30Z",
+      "homeId": "301",
+      "awayId": "30",
+      "homeName": "San Diego Toreros",
+      "awayName": "USC Trojans",
+      "values": {
+        "home": 9.6,
+        "away": 90.4,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401917563",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401921882",
+      "kickoff": "2026-12-08T00:00Z",
+      "homeId": "2294",
+      "awayId": "84",
+      "homeName": "Iowa Hawkeyes",
+      "awayName": "Indiana Hoosiers",
+      "values": {
+        "home": 71.4,
+        "away": 28.6,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921882",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401918458",
+      "kickoff": "2026-12-08T01:00Z",
+      "homeId": "145",
+      "awayId": "2729",
+      "homeName": "Ole Miss Rebels",
+      "awayName": "William & Mary Tribe",
+      "values": {
+        "home": 98.3,
+        "away": 1.7,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401918458",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -855,7 +855,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/champions-league/aek-athens-vs-galatasaray_game_264167.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -874,45 +874,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/la-liga/alaves-vs-espanyol_game_264042.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": "Match result over regular time; source rounding retained."
-    },
-    {
-      "league": "ucl",
-      "eventId": "401915286",
-      "kickoff": "2026-12-08T20:00Z",
-      "homeId": "362",
-      "awayId": "160",
-      "homeName": "Aston Villa",
-      "awayName": "Paris Saint-Germain",
-      "values": {
-        "home": 22.88,
-        "away": 57.23,
-        "draw": 19.86
-      },
-      "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/champions-league/aston-villa-vs-psg_game_264162.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": "Match result over regular time; source rounding retained."
-    },
-    {
-      "league": "ucl",
-      "eventId": "401915285",
-      "kickoff": "2026-12-08T20:00Z",
-      "homeId": "83",
-      "awayId": "382",
-      "homeName": "Barcelona",
-      "awayName": "Manchester City",
-      "values": {
-        "home": 57.21,
-        "away": 24.2,
-        "draw": 18.56
-      },
-      "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/champions-league/barcelona-vs-man-city_game_264161.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -931,7 +893,26 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/championship/birmingham-city-vs-watford_game_264160.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "ucl",
+      "eventId": "401915286",
+      "kickoff": "2026-12-08T20:00Z",
+      "homeId": "362",
+      "awayId": "160",
+      "homeName": "Aston Villa",
+      "awayName": "Paris Saint-Germain",
+      "values": {
+        "home": 22.88,
+        "away": 57.23,
+        "draw": 19.86
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/champions-league/aston-villa-vs-psg_game_264162.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -950,26 +931,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/bundesliga/bayer-leverkusen-vs-borussia-monchengladbach_game_263976.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": "Match result over regular time; source rounding retained."
-    },
-    {
-      "league": "ucl",
-      "eventId": "401915284",
-      "kickoff": "2026-12-08T20:00Z",
-      "homeId": "132",
-      "awayId": "494",
-      "homeName": "Bayern Munich",
-      "awayName": "Slavia Prague",
-      "values": {
-        "home": 60.91,
-        "away": 15.55,
-        "draw": 23.52
-      },
-      "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/champions-league/bayern-munich-vs-slavia-prague_game_264164.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -988,7 +950,45 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/premier-league/aston-villa-vs-crystal-palace_game_263981.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "ucl",
+      "eventId": "401915285",
+      "kickoff": "2026-12-08T20:00Z",
+      "homeId": "83",
+      "awayId": "382",
+      "homeName": "Barcelona",
+      "awayName": "Manchester City",
+      "values": {
+        "home": 57.21,
+        "away": 24.2,
+        "draw": 18.56
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/champions-league/barcelona-vs-man-city_game_264161.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "ucl",
+      "eventId": "401915284",
+      "kickoff": "2026-12-08T20:00Z",
+      "homeId": "132",
+      "awayId": "494",
+      "homeName": "Bayern Munich",
+      "awayName": "Slavia Prague",
+      "values": {
+        "home": 60.91,
+        "away": 15.55,
+        "draw": 23.52
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/champions-league/bayern-munich-vs-slavia-prague_game_264164.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1007,7 +1007,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/la-liga/atletico-madrid-vs-betis_game_264040.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1026,7 +1026,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/championship/blackburn-rovers-vs-norwich-city_game_264158.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1045,7 +1045,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/championship/bolton-wanderers-vs-blackburn-rovers_game_263960.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1064,7 +1064,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/la-liga/barcelona-vs-celta-vigo_game_264039.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1083,7 +1083,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/premier-league/brentford-vs-man-city_game_264031.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1102,7 +1102,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/champions-league/man-utd-vs-rb-leipzig_game_264163.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1121,26 +1121,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/champions-league/napoli-vs-club-brugge_game_264166.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": "Match result over regular time; source rounding retained."
-    },
-    {
-      "league": "championship",
-      "eventId": "401880123",
-      "kickoff": "2026-12-05T12:30Z",
-      "homeId": "333",
-      "awayId": "318",
-      "homeName": "Bristol City",
-      "awayName": "Swansea City",
-      "values": {
-        "home": 41.33,
-        "away": 33.38,
-        "draw": 25.33
-      },
-      "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/bristol-city-vs-swansea-city_game_263959.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1159,7 +1140,26 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/bundesliga/eintracht-frankfurt-vs-werder-bremen_game_264011.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "championship",
+      "eventId": "401880123",
+      "kickoff": "2026-12-05T12:30Z",
+      "homeId": "333",
+      "awayId": "318",
+      "homeName": "Bristol City",
+      "awayName": "Swansea City",
+      "values": {
+        "home": 41.33,
+        "away": 33.38,
+        "draw": 25.33
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/bristol-city-vs-swansea-city_game_263959.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1178,7 +1178,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/premier-league/chelsea-vs-liverpool_game_263956.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1197,45 +1197,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/championship/burnley-vs-preston-north-end_game_264067.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": "Match result over regular time; source rounding retained."
-    },
-    {
-      "league": "championship",
-      "eventId": "401880121",
-      "kickoff": "2026-12-05T15:00Z",
-      "homeId": "347",
-      "awayId": "314",
-      "homeName": "Cardiff City",
-      "awayName": "Lincoln City",
-      "values": {
-        "home": 52.69,
-        "away": 23.58,
-        "draw": 23.69
-      },
-      "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/cardiff-city-vs-lincoln-city_game_263992.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": "Match result over regular time; source rounding retained."
-    },
-    {
-      "league": "championship",
-      "eventId": "401880120",
-      "kickoff": "2026-12-05T15:00Z",
-      "homeId": "372",
-      "awayId": "392",
-      "homeName": "Charlton Athletic",
-      "awayName": "Birmingham City",
-      "values": {
-        "home": 31.51,
-        "away": 42.6,
-        "draw": 25.93
-      },
-      "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/charlton-athletic-vs-birmingham-city_game_263991.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1254,26 +1216,26 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/serie-a/ac-milan-vs-parma_game_264125.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
     {
-      "league": "epl",
-      "eventId": "401879212",
-      "kickoff": "2026-12-06T14:00Z",
-      "homeId": "368",
-      "awayId": "370",
-      "homeName": "Everton",
-      "awayName": "Fulham",
+      "league": "championship",
+      "eventId": "401880121",
+      "kickoff": "2026-12-05T15:00Z",
+      "homeId": "347",
+      "awayId": "314",
+      "homeName": "Cardiff City",
+      "awayName": "Lincoln City",
       "values": {
-        "home": 39.4,
-        "away": 32.58,
-        "draw": 28.05
+        "home": 52.69,
+        "away": 23.58,
+        "draw": 23.69
       },
       "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/premier-league/everton-vs-fulham_game_264089.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/cardiff-city-vs-lincoln-city_game_263992.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1292,7 +1254,45 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/la-liga/getafe-vs-valencia_game_264038.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "championship",
+      "eventId": "401880120",
+      "kickoff": "2026-12-05T15:00Z",
+      "homeId": "372",
+      "awayId": "392",
+      "homeName": "Charlton Athletic",
+      "awayName": "Birmingham City",
+      "values": {
+        "home": 31.51,
+        "away": 42.6,
+        "draw": 25.93
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/charlton-athletic-vs-birmingham-city_game_263991.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "epl",
+      "eventId": "401879212",
+      "kickoff": "2026-12-06T14:00Z",
+      "homeId": "368",
+      "awayId": "370",
+      "homeName": "Everton",
+      "awayName": "Fulham",
+      "values": {
+        "home": 39.4,
+        "away": 32.58,
+        "draw": 28.05
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/premier-league/everton-vs-fulham_game_264089.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1311,26 +1311,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/la-liga/osasuna-vs-elche_game_264037.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": "Match result over regular time; source rounding retained."
-    },
-    {
-      "league": "championship",
-      "eventId": "401880119",
-      "kickoff": "2026-12-05T12:30Z",
-      "homeId": "369",
-      "awayId": "374",
-      "homeName": "Middlesbrough",
-      "awayName": "Derby County",
-      "values": {
-        "home": 72.67,
-        "away": 10.41,
-        "draw": 16.96
-      },
-      "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/middlesbrough-vs-derby-county_game_263958.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1349,45 +1330,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/bundesliga/schalke-04-vs-borussia-dortmund_game_264095.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": "Match result over regular time; source rounding retained."
-    },
-    {
-      "league": "laliga",
-      "eventId": "401882779",
-      "kickoff": "2026-12-05T15:15Z",
-      "homeId": "101",
-      "awayId": "1538",
-      "homeName": "Rayo Vallecano",
-      "awayName": "Levante",
-      "values": {
-        "home": 47.63,
-        "away": 26.3,
-        "draw": 26.07
-      },
-      "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/la-liga/rayo-vallecano-vs-levante_game_264035.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": "Match result over regular time; source rounding retained."
-    },
-    {
-      "league": "championship",
-      "eventId": "401880110",
-      "kickoff": "2026-12-08T19:45Z",
-      "homeId": "391",
-      "awayId": "398",
-      "homeName": "Millwall",
-      "awayName": "Sheffield United",
-      "values": {
-        "home": 33.47,
-        "away": 42.01,
-        "draw": 24.56
-      },
-      "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/millwall-vs-sheffield-united_game_264157.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1406,26 +1349,45 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/serie-a/fiorentina-vs-cagliari_game_264140.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
     {
-      "league": "epl",
-      "eventId": "401879211",
-      "kickoff": "2026-12-05T15:00Z",
-      "homeId": "357",
-      "awayId": "373",
-      "homeName": "Leeds United",
-      "awayName": "Ipswich Town",
+      "league": "laliga",
+      "eventId": "401882779",
+      "kickoff": "2026-12-05T15:15Z",
+      "homeId": "101",
+      "awayId": "1538",
+      "homeName": "Rayo Vallecano",
+      "awayName": "Levante",
       "values": {
-        "home": 57.2,
-        "away": 18.68,
-        "draw": 24.12
+        "home": 47.63,
+        "away": 26.3,
+        "draw": 26.07
       },
       "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/premier-league/leeds-united-vs-ipswich-town_game_263980.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/la-liga/rayo-vallecano-vs-levante_game_264035.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "championship",
+      "eventId": "401880119",
+      "kickoff": "2026-12-05T12:30Z",
+      "homeId": "369",
+      "awayId": "374",
+      "homeName": "Middlesbrough",
+      "awayName": "Derby County",
+      "values": {
+        "home": 72.67,
+        "away": 10.41,
+        "draw": 16.96
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/middlesbrough-vs-derby-county_game_263958.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1444,45 +1406,26 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/serie-a/frosinone-vs-inter-milan_game_264005.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
     {
       "league": "championship",
-      "eventId": "401880118",
-      "kickoff": "2026-12-05T15:00Z",
-      "homeId": "381",
-      "awayId": "352",
-      "homeName": "Norwich City",
-      "awayName": "Wrexham",
+      "eventId": "401880110",
+      "kickoff": "2026-12-08T19:45Z",
+      "homeId": "391",
+      "awayId": "398",
+      "homeName": "Millwall",
+      "awayName": "Sheffield United",
       "values": {
-        "home": 47.87,
-        "away": 26.26,
-        "draw": 25.86
+        "home": 33.47,
+        "away": 42.01,
+        "draw": 24.56
       },
       "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/norwich-city-vs-wrexham_game_263990.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": "Match result over regular time; source rounding retained."
-    },
-    {
-      "league": "laliga",
-      "eventId": "401882778",
-      "kickoff": "2026-12-07T20:00Z",
-      "homeId": "243",
-      "awayId": "99",
-      "homeName": "Sevilla",
-      "awayName": "Málaga",
-      "values": {
-        "home": 43.92,
-        "away": 30.01,
-        "draw": 26.11
-      },
-      "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/la-liga/sevilla-vs-malaga_game_264034.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/millwall-vs-sheffield-united_game_264157.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1501,45 +1444,64 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/serie-a/genoa-vs-torino_game_264064.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": "Match result over regular time; source rounding retained."
-    },
-    {
-      "league": "championship",
-      "eventId": "401880117",
-      "kickoff": "2026-12-05T15:00Z",
-      "homeId": "385",
-      "awayId": "383",
-      "homeName": "Portsmouth",
-      "awayName": "West Bromwich Albion",
-      "values": {
-        "home": 32.63,
-        "away": 41.72,
-        "draw": 25.69
-      },
-      "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/portsmouth-vs-west-brom-albion_game_263989.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
     {
       "league": "epl",
-      "eventId": "401879210",
+      "eventId": "401879211",
       "kickoff": "2026-12-05T15:00Z",
-      "homeId": "360",
-      "awayId": "388",
-      "homeName": "Manchester United",
-      "awayName": "Coventry City",
+      "homeId": "357",
+      "awayId": "373",
+      "homeName": "Leeds United",
+      "awayName": "Ipswich Town",
       "values": {
-        "home": 54.9,
-        "away": 22.28,
-        "draw": 22.82
+        "home": 57.2,
+        "away": 18.68,
+        "draw": 24.12
       },
       "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/premier-league/man-utd-vs-coventry-city_game_263979.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/premier-league/leeds-united-vs-ipswich-town_game_263980.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "laliga",
+      "eventId": "401882778",
+      "kickoff": "2026-12-07T20:00Z",
+      "homeId": "243",
+      "awayId": "99",
+      "homeName": "Sevilla",
+      "awayName": "Málaga",
+      "values": {
+        "home": 43.92,
+        "away": 30.01,
+        "draw": 26.11
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/la-liga/sevilla-vs-malaga_game_264034.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "championship",
+      "eventId": "401880118",
+      "kickoff": "2026-12-05T15:00Z",
+      "homeId": "381",
+      "awayId": "352",
+      "homeName": "Norwich City",
+      "awayName": "Wrexham",
+      "values": {
+        "home": 47.87,
+        "away": 26.26,
+        "draw": 25.86
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/norwich-city-vs-wrexham_game_263990.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1558,26 +1520,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/la-liga/villarreal-vs-real-sociedad_game_264033.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": "Match result over regular time; source rounding retained."
-    },
-    {
-      "league": "championship",
-      "eventId": "401880109",
-      "kickoff": "2026-12-08T19:45Z",
-      "homeId": "334",
-      "awayId": "380",
-      "homeName": "Queens Park Rangers",
-      "awayName": "Wolverhampton Wanderers",
-      "values": {
-        "home": 40.12,
-        "away": 32.62,
-        "draw": 27.26
-      },
-      "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/qpr-vs-wolves_game_264156.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1596,45 +1539,64 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/serie-a/juventus-vs-udinese_game_264116.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
     {
       "league": "championship",
-      "eventId": "401880116",
-      "kickoff": "2026-12-04T20:00Z",
-      "homeId": "398",
-      "awayId": "371",
-      "homeName": "Sheffield United",
-      "awayName": "West Ham United",
+      "eventId": "401880117",
+      "kickoff": "2026-12-05T15:00Z",
+      "homeId": "385",
+      "awayId": "383",
+      "homeName": "Portsmouth",
+      "awayName": "West Bromwich Albion",
       "values": {
-        "home": 39.81,
-        "away": 35.49,
-        "draw": 24.7
+        "home": 32.63,
+        "away": 41.72,
+        "draw": 25.69
       },
       "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/sheffield-united-vs-west-ham-united_game_263918.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/portsmouth-vs-west-brom-albion_game_263989.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
     {
       "league": "epl",
-      "eventId": "401878748",
-      "kickoff": "2026-12-06T14:00Z",
-      "homeId": "361",
-      "awayId": "366",
-      "homeName": "Newcastle United",
-      "awayName": "Sunderland",
+      "eventId": "401879210",
+      "kickoff": "2026-12-05T15:00Z",
+      "homeId": "360",
+      "awayId": "388",
+      "homeName": "Manchester United",
+      "awayName": "Coventry City",
       "values": {
-        "home": 46.22,
-        "away": 27.77,
-        "draw": 26.0
+        "home": 54.9,
+        "away": 22.28,
+        "draw": 22.82
       },
       "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/premier-league/newcastle-united-vs-sunderland_game_264088.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/premier-league/man-utd-vs-coventry-city_game_263979.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "championship",
+      "eventId": "401880109",
+      "kickoff": "2026-12-08T19:45Z",
+      "homeId": "334",
+      "awayId": "380",
+      "homeName": "Queens Park Rangers",
+      "awayName": "Wolverhampton Wanderers",
+      "values": {
+        "home": 40.12,
+        "away": 32.62,
+        "draw": 27.26
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/qpr-vs-wolves_game_264156.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1653,26 +1615,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/eredivisie/az-vs-psv-eindhoven_game_264018.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": "Match result over regular time; source rounding retained."
-    },
-    {
-      "league": "epl",
-      "eventId": "401879209",
-      "kickoff": "2026-12-06T16:30Z",
-      "homeId": "367",
-      "awayId": "359",
-      "homeName": "Tottenham Hotspur",
-      "awayName": "Arsenal",
-      "values": {
-        "home": 25.47,
-        "away": 49.22,
-        "draw": 25.31
-      },
-      "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/premier-league/spurs-vs-arsenal_game_264113.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1691,45 +1634,45 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/serie-a/monza-vs-como_game_263965.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "epl",
+      "eventId": "401878748",
+      "kickoff": "2026-12-06T14:00Z",
+      "homeId": "361",
+      "awayId": "366",
+      "homeName": "Newcastle United",
+      "awayName": "Sunderland",
+      "values": {
+        "home": 46.22,
+        "away": 27.77,
+        "draw": 26.0
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/premier-league/newcastle-united-vs-sunderland_game_264088.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
     {
       "league": "championship",
-      "eventId": "401880115",
-      "kickoff": "2026-12-05T15:00Z",
-      "homeId": "336",
-      "awayId": "334",
-      "homeName": "Stoke City",
-      "awayName": "Queens Park Rangers",
+      "eventId": "401880116",
+      "kickoff": "2026-12-04T20:00Z",
+      "homeId": "398",
+      "awayId": "371",
+      "homeName": "Sheffield United",
+      "awayName": "West Ham United",
       "values": {
-        "home": 44.22,
-        "away": 29.81,
-        "draw": 25.94
+        "home": 39.81,
+        "away": 35.49,
+        "draw": 24.7
       },
       "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/stoke-city-vs-qpr_game_263988.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": "Match result over regular time; source rounding retained."
-    },
-    {
-      "league": "ligue1",
-      "eventId": "401876383",
-      "kickoff": "2026-12-06T19:45Z",
-      "homeId": "176",
-      "awayId": "2502",
-      "homeName": "Marseille",
-      "awayName": "Nice",
-      "values": {
-        "home": 52.14,
-        "away": 25.21,
-        "draw": 22.69
-      },
-      "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/ligue-1/marseille-vs-nice_game_264126.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/sheffield-united-vs-west-ham-united_game_263918.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1748,26 +1691,26 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/serie-a/napoli-vs-lecce_game_264022.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
     {
-      "league": "championship",
-      "eventId": "401880108",
-      "kickoff": "2026-12-08T19:45Z",
-      "homeId": "318",
-      "awayId": "358",
-      "homeName": "Swansea City",
-      "awayName": "Bolton Wanderers",
+      "league": "ligue1",
+      "eventId": "401876383",
+      "kickoff": "2026-12-06T19:45Z",
+      "homeId": "176",
+      "awayId": "2502",
+      "homeName": "Marseille",
+      "awayName": "Nice",
       "values": {
-        "home": 43.58,
-        "away": 31.04,
-        "draw": 25.35
+        "home": 52.14,
+        "away": 25.21,
+        "draw": 22.69
       },
       "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/swansea-city-vs-bolton-wanderers_game_264155.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/ligue-1/marseille-vs-nice_game_264126.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1786,45 +1729,45 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/eredivisie/fortuna-sittard-vs-pec-zwolle_game_264030.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
     {
       "league": "championship",
-      "eventId": "401880114",
-      "kickoff": "2026-12-05T12:30Z",
-      "homeId": "395",
-      "awayId": "391",
-      "homeName": "Watford",
-      "awayName": "Millwall",
+      "eventId": "401880115",
+      "kickoff": "2026-12-05T15:00Z",
+      "homeId": "336",
+      "awayId": "334",
+      "homeName": "Stoke City",
+      "awayName": "Queens Park Rangers",
       "values": {
-        "home": 41.07,
-        "away": 33.42,
-        "draw": 25.52
+        "home": 44.22,
+        "away": 29.81,
+        "draw": 25.94
       },
       "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/watford-vs-millwall_game_263957.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/stoke-city-vs-qpr_game_263988.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
     {
-      "league": "championship",
-      "eventId": "401880107",
-      "kickoff": "2026-12-08T19:45Z",
-      "homeId": "383",
-      "awayId": "347",
-      "homeName": "West Bromwich Albion",
-      "awayName": "Cardiff City",
+      "league": "epl",
+      "eventId": "401879209",
+      "kickoff": "2026-12-06T16:30Z",
+      "homeId": "367",
+      "awayId": "359",
+      "homeName": "Tottenham Hotspur",
+      "awayName": "Arsenal",
       "values": {
-        "home": 58.48,
-        "away": 18.53,
-        "draw": 22.98
+        "home": 25.47,
+        "away": 49.22,
+        "draw": 25.31
       },
       "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/west-brom-albion-vs-cardiff-city_game_264154.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/premier-league/spurs-vs-arsenal_game_264113.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1843,7 +1786,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/ligue-1/paris-fc-vs-le-mans_game_264024.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1862,45 +1805,26 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/eredivisie/go-ahead-eagles-vs-fc-twente_game_264079.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
     {
       "league": "championship",
-      "eventId": "401880106",
-      "kickoff": "2026-12-08T20:00Z",
-      "homeId": "371",
-      "awayId": "369",
-      "homeName": "West Ham United",
-      "awayName": "Middlesbrough",
+      "eventId": "401880108",
+      "kickoff": "2026-12-08T19:45Z",
+      "homeId": "318",
+      "awayId": "358",
+      "homeName": "Swansea City",
+      "awayName": "Bolton Wanderers",
       "values": {
-        "home": 38.35,
-        "away": 35.71,
-        "draw": 25.94
+        "home": 43.58,
+        "away": 31.04,
+        "draw": 25.35
       },
       "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/west-ham-united-vs-middlesbrough_game_264159.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": "Match result over regular time; source rounding retained."
-    },
-    {
-      "league": "primeira",
-      "eventId": "401885384",
-      "kickoff": "2026-12-07T20:15Z",
-      "homeId": "21613",
-      "awayId": "3696",
-      "homeName": "Alverca",
-      "awayName": "Moreirense",
-      "values": {
-        "home": 44.92,
-        "away": 27.86,
-        "draw": 27.22
-      },
-      "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/primeira-liga/alverca-vs-moreirense_game_264143.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/swansea-city-vs-bolton-wanderers_game_264155.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1919,7 +1843,26 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/ligue-1/strasbourg-vs-lorient_game_264023.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "championship",
+      "eventId": "401880114",
+      "kickoff": "2026-12-05T12:30Z",
+      "homeId": "395",
+      "awayId": "391",
+      "homeName": "Watford",
+      "awayName": "Millwall",
+      "values": {
+        "home": 41.07,
+        "away": 33.42,
+        "draw": 25.52
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/watford-vs-millwall_game_263957.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1938,26 +1881,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/ligue-1/toulouse-vs-psg_game_263917.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": "Match result over regular time; source rounding retained."
-    },
-    {
-      "league": "championship",
-      "eventId": "401880113",
-      "kickoff": "2026-12-05T15:00Z",
-      "homeId": "380",
-      "awayId": "376",
-      "homeName": "Wolverhampton Wanderers",
-      "awayName": "Southampton",
-      "values": {
-        "home": 45.87,
-        "away": 30.16,
-        "draw": 24.01
-      },
-      "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/wolves-vs-southampton_game_263987.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1976,64 +1900,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/ligue-1/troyes-vs-lyon_game_264087.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": "Match result over regular time; source rounding retained."
-    },
-    {
-      "league": "championship",
-      "eventId": "401880105",
-      "kickoff": "2026-12-08T19:45Z",
-      "homeId": "352",
-      "awayId": "372",
-      "homeName": "Wrexham",
-      "awayName": "Charlton Athletic",
-      "values": {
-        "home": 53.93,
-        "away": 21.82,
-        "draw": 24.21
-      },
-      "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/wrexham-vs-charlton-athletic_game_264153.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": "Match result over regular time; source rounding retained."
-    },
-    {
-      "league": "scottish",
-      "eventId": "401878320",
-      "kickoff": "2026-12-05T15:00Z",
-      "homeId": "263",
-      "awayId": "264",
-      "homeName": "Aberdeen",
-      "awayName": "Dundee United",
-      "values": {
-        "home": 42.25,
-        "away": 33.56,
-        "draw": 24.16
-      },
-      "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/scottish-premiership/aberdeen-vs-dundee-united_game_263986.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": "Match result over regular time; source rounding retained."
-    },
-    {
-      "league": "primeira",
-      "eventId": "401885382",
-      "kickoff": "2026-12-05T20:30Z",
-      "homeId": "2994",
-      "awayId": "15784",
-      "homeName": "Braga",
-      "awayName": "Arouca",
-      "values": {
-        "home": 64.52,
-        "away": 14.27,
-        "draw": 21.18
-      },
-      "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/primeira-liga/braga-vs-arouca_game_264032.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -2052,45 +1919,64 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/serie-a/venezia-vs-sassuolo_game_264133.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
     {
-      "league": "mls",
-      "eventId": "401937455",
-      "kickoff": "2026-12-06T17:00Z",
-      "homeId": "21300",
-      "awayId": "18267",
-      "homeName": "Charlotte FC",
-      "awayName": "FC Cincinnati",
+      "league": "championship",
+      "eventId": "401880107",
+      "kickoff": "2026-12-08T19:45Z",
+      "homeId": "383",
+      "awayId": "347",
+      "homeName": "West Bromwich Albion",
+      "awayName": "Cardiff City",
       "values": {
-        "home": 47.06,
-        "away": 29.47,
-        "draw": 23.46
+        "home": 58.48,
+        "away": 18.53,
+        "draw": 22.98
       },
       "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/mls/charlotte-fc-vs-fc-cincinnati_game_271282.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/west-brom-albion-vs-cardiff-city_game_264154.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
     {
-      "league": "mls",
-      "eventId": "401937601",
-      "kickoff": "2026-12-06T00:30Z",
-      "homeId": "189",
-      "awayId": "183",
-      "homeName": "New England Revolution",
-      "awayName": "Columbus Crew",
+      "league": "scottish",
+      "eventId": "401878320",
+      "kickoff": "2026-12-05T15:00Z",
+      "homeId": "263",
+      "awayId": "264",
+      "homeName": "Aberdeen",
+      "awayName": "Dundee United",
       "values": {
-        "home": 38.4,
-        "away": 38.69,
-        "draw": 22.91
+        "home": 42.25,
+        "away": 33.56,
+        "draw": 24.16
       },
       "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/mls/new-england-revolution-vs-columbus-crew_game_271333.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/scottish-premiership/aberdeen-vs-dundee-united_game_263986.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "primeira",
+      "eventId": "401885384",
+      "kickoff": "2026-12-07T20:15Z",
+      "homeId": "21613",
+      "awayId": "3696",
+      "homeName": "Alverca",
+      "awayName": "Moreirense",
+      "values": {
+        "home": 44.92,
+        "away": 27.86,
+        "draw": 27.22
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/primeira-liga/alverca-vs-moreirense_game_264143.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -2109,26 +1995,26 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/j1-league/cerezo-osaka-vs-mito-hollyhock_game_263948.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
     {
-      "league": "mls",
-      "eventId": "401937447",
-      "kickoff": "2026-12-06T23:30Z",
-      "homeId": "9727",
-      "awayId": "191",
-      "homeName": "Vancouver Whitecaps",
-      "awayName": "San Jose Earthquakes",
+      "league": "championship",
+      "eventId": "401880106",
+      "kickoff": "2026-12-08T20:00Z",
+      "homeId": "371",
+      "awayId": "369",
+      "homeName": "West Ham United",
+      "awayName": "Middlesbrough",
       "values": {
-        "home": 63.49,
-        "away": 18.19,
-        "draw": 18.32
+        "home": 38.35,
+        "away": 35.71,
+        "draw": 25.94
       },
       "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/mls/vancouver-whitecaps-vs-san-jose-earthquakes_game_271281.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/west-ham-united-vs-middlesbrough_game_264159.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -2147,7 +2033,45 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/scottish-premiership/celtic-vs-st-johnstone_game_263985.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "primeira",
+      "eventId": "401885382",
+      "kickoff": "2026-12-05T20:30Z",
+      "homeId": "2994",
+      "awayId": "15784",
+      "homeName": "Braga",
+      "awayName": "Arouca",
+      "values": {
+        "home": 64.52,
+        "away": 14.27,
+        "draw": 21.18
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/primeira-liga/braga-vs-arouca_game_264032.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "championship",
+      "eventId": "401880113",
+      "kickoff": "2026-12-05T15:00Z",
+      "homeId": "380",
+      "awayId": "376",
+      "homeName": "Wolverhampton Wanderers",
+      "awayName": "Southampton",
+      "values": {
+        "home": 45.87,
+        "away": 30.16,
+        "draw": 24.01
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/wolves-vs-southampton_game_263987.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -2166,26 +2090,83 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/j1-league/gamba-osaka-vs-yokohama-marinos_game_264057.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
     {
-      "league": "scottish",
-      "eventId": "401878318",
-      "kickoff": "2026-12-05T15:00Z",
-      "homeId": "261",
-      "awayId": "254",
-      "homeName": "Dundee",
-      "awayName": "Falkirk",
+      "league": "mls",
+      "eventId": "401937455",
+      "kickoff": "2026-12-06T17:00Z",
+      "homeId": "21300",
+      "awayId": "18267",
+      "homeName": "Charlotte FC",
+      "awayName": "FC Cincinnati",
       "values": {
-        "home": 33.23,
-        "away": 42.88,
-        "draw": 23.89
+        "home": 47.06,
+        "away": 29.47,
+        "draw": 23.46
       },
       "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/scottish-premiership/dundee-vs-falkirk_game_263984.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/mls/charlotte-fc-vs-fc-cincinnati_game_271282.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "mls",
+      "eventId": "401937601",
+      "kickoff": "2026-12-06T00:30Z",
+      "homeId": "189",
+      "awayId": "183",
+      "homeName": "New England Revolution",
+      "awayName": "Columbus Crew",
+      "values": {
+        "home": 38.4,
+        "away": 38.69,
+        "draw": 22.91
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/mls/new-england-revolution-vs-columbus-crew_game_271333.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "championship",
+      "eventId": "401880105",
+      "kickoff": "2026-12-08T19:45Z",
+      "homeId": "352",
+      "awayId": "372",
+      "homeName": "Wrexham",
+      "awayName": "Charlton Athletic",
+      "values": {
+        "home": 53.93,
+        "away": 21.82,
+        "draw": 24.21
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/wrexham-vs-charlton-athletic_game_264153.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "mls",
+      "eventId": "401937447",
+      "kickoff": "2026-12-06T23:30Z",
+      "homeId": "9727",
+      "awayId": "191",
+      "homeName": "Vancouver Whitecaps",
+      "awayName": "San Jose Earthquakes",
+      "values": {
+        "home": 63.49,
+        "away": 18.19,
+        "draw": 18.32
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/mls/vancouver-whitecaps-vs-san-jose-earthquakes_game_271281.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -2204,7 +2185,26 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/j1-league/kashiwa-reysol-vs-avispa-fukuoka_game_264060.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "scottish",
+      "eventId": "401878318",
+      "kickoff": "2026-12-05T15:00Z",
+      "homeId": "261",
+      "awayId": "254",
+      "homeName": "Dundee",
+      "awayName": "Falkirk",
+      "values": {
+        "home": 33.23,
+        "away": 42.88,
+        "draw": 23.89
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/scottish-premiership/dundee-vs-falkirk_game_263984.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -2223,7 +2223,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/j1-league/machida-zelvia-vs-fagiano-okayama_game_264059.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -2242,7 +2242,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/scottish-premiership/hibernian-vs-rangers_game_264142.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -2261,26 +2261,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/j1-league/sanfrecce-hiroshima-vs-vissel-kobe_game_264056.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": "Match result over regular time; source rounding retained."
-    },
-    {
-      "league": "primeira",
-      "eventId": "401885378",
-      "kickoff": "2026-12-06T15:30Z",
-      "homeId": "3822",
-      "awayId": "21581",
-      "homeName": "Rio Ave",
-      "awayName": "Casa Pia",
-      "values": {
-        "home": 28.78,
-        "away": 44.79,
-        "draw": 26.42
-      },
-      "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/primeira-liga/rio-ave-vs-casa-pia_game_264099.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -2299,26 +2280,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/j1-league/urawa-red-diamonds-vs-nagoya-grampus_game_263946.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
-      "kind": "published-model",
-      "note": "Match result over regular time; source rounding retained."
-    },
-    {
-      "league": "scottish",
-      "eventId": "401878316",
-      "kickoff": "2026-12-05T15:00Z",
-      "homeId": "266",
-      "awayId": "260",
-      "homeName": "Motherwell",
-      "awayName": "Kilmarnock",
-      "values": {
-        "home": 52.05,
-        "away": 25.18,
-        "draw": 22.77
-      },
-      "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/scottish-premiership/motherwell-vs-kilmarnock_game_263983.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -2337,7 +2299,45 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/j1-league/v-varen-nagasaki-vs-shimizu-s-pulse_game_263947.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "scottish",
+      "eventId": "401878316",
+      "kickoff": "2026-12-05T15:00Z",
+      "homeId": "266",
+      "awayId": "260",
+      "homeName": "Motherwell",
+      "awayName": "Kilmarnock",
+      "values": {
+        "home": 52.05,
+        "away": 25.18,
+        "draw": 22.77
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/scottish-premiership/motherwell-vs-kilmarnock_game_263983.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "primeira",
+      "eventId": "401885378",
+      "kickoff": "2026-12-06T15:30Z",
+      "homeId": "3822",
+      "awayId": "21581",
+      "homeName": "Rio Ave",
+      "awayName": "Casa Pia",
+      "values": {
+        "home": 28.78,
+        "away": 44.79,
+        "draw": 26.42
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/primeira-liga/rio-ave-vs-casa-pia_game_264099.html",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -2356,7 +2356,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/primeira-liga/sporting-lisbon-vs-maritimo_game_263920.html",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -2375,7 +2375,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2394,7 +2394,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2413,7 +2413,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2432,7 +2432,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2451,7 +2451,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2470,7 +2470,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2489,7 +2489,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2508,7 +2508,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2527,7 +2527,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2546,7 +2546,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2565,7 +2565,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2584,7 +2584,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2603,7 +2603,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2622,7 +2622,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2641,7 +2641,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2660,7 +2660,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2679,7 +2679,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2698,7 +2698,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2717,7 +2717,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2736,7 +2736,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2755,7 +2755,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2774,7 +2774,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2793,7 +2793,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2812,7 +2812,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=KHL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2831,7 +2831,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=KHL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2850,7 +2850,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=KHL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2869,7 +2869,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=KHL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2888,7 +2888,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=KHL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2907,7 +2907,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=KHL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2926,7 +2926,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=KHL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2945,7 +2945,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=KHL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2964,7 +2964,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=KHL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2983,7 +2983,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=WKBL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -3002,7 +3002,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=WKBL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -3021,7 +3021,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=WKBL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -3040,7 +3040,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=WKBL&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -3059,7 +3059,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=K_LEAGUE_1&days=7&limit=100",
-      "checkedAt": "2026-12-04T19:30:25.624294+00:00",
+      "checkedAt": "2026-12-04T19:55:19.119873+00:00",
       "kind": "published-model",
       "note": ""
     }

@@ -1144,7 +1144,7 @@ def kbl_projected_lineups(detail, names):
             continue
         players = []
         for row in re.findall(r'<tr[^>]*>(.*?)</tr>', body.group(1), re.S):
-            name_match = re.search(r'<span class="flex items-center gap-1\.5 whitespace-nowrap font-medium">([^<]+)</span>', row)
+            name_match = re.search(r'<span class="[^"]*font-medium[^"]*">([^<]+)</span>', row)
             cells = re.findall(r'<td[^>]*>(.*?)</td>', row, re.S)
             if not name_match or len(cells) < 2 or minute_column >= len(cells):
                 continue
@@ -1499,6 +1499,56 @@ def scrape_kovo_bkvolley():
             'lineups': lineups, 'injuries': {}, 'statuses': kovo_statuses,
             'note': 'KOVO 당일 1세트 공식 선발 6인' if both_kovo_confirmed else '등록 선수 명단과 포지션을 기준으로 구성한 6인 예상 라인업', 'source': url}
         events.append({'event': {'id': path.rsplit('/', 1)[-1], 'date': kickoff, 'competitions': [{'competitors': competitors}]}, 'prediction': prediction, 'confirmed': both_kovo_confirmed})
+    if not events:
+        try:
+            import urllib.parse, urllib.request
+            now_kst = datetime.now(ZoneInfo('Asia/Seoul'))
+            season_year = now_kst.year if now_kst.month >= 7 else now_kst.year - 1
+            def _kovo_get(u):
+                req = urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'})
+                with urllib.request.urlopen(req, timeout=15) as resp:
+                    return json.loads(resp.read().decode('utf-8'))
+            sp = _kovo_get('https://user-api.kovo.co.kr/stat/season-list?gcode=001')
+            season = next((it for it in (sp.get('payload') or []) if str(it.get('ryear') or '').startswith(f'{season_year}-')), None)
+            if season:
+                q = urllib.parse.urlencode({'gcode': '001', 'seasonCode': season['seasonCode'], 'leagueCode': '201'})
+                sch = _kovo_get('https://user-api.kovo.co.kr/stat/game-schedule?' + q)
+                end_day = today.fromordinal(today.toordinal() + WINDOW_DAYS)
+                for row in (sch.get('payload') or {}).get('content') or []:
+                    if row.get('result') in ('W', 'L'):
+                        continue
+                    try:
+                        ko_local = datetime.strptime(f"{row['gdate']} {row['gstime']}", '%Y-%m-%d %H:%M').replace(tzinfo=ZoneInfo('Asia/Seoul'))
+                    except (KeyError, TypeError, ValueError):
+                        continue
+                    if not (today <= ko_local.date() < end_day):
+                        continue
+                    home = str(row.get('hname') or '').strip()
+                    away = str(row.get('aname') or '').strip()
+                    if not home or not away:
+                        continue
+                    ko_utc = ko_local.astimezone(timezone.utc)
+                    ko_iso = ko_utc.isoformat().replace('+00:00', 'Z')
+                    hcode = str(row.get('hcode') or '')
+                    division = 'women' if hcode.startswith('2') else 'men'
+                    logos = {'home': logo(home), 'away': logo(away)}
+                    recent_form, records = kovo_records_before(official_games, home, away, ko_utc)
+                    competitors = [
+                        {'homeAway': 'home', 'team': {'id': home, 'displayName': home, 'shortDisplayName': home, 'abbreviation': home, 'logo': logos['home']}},
+                        {'homeAway': 'away', 'team': {'id': away, 'displayName': away, 'shortDisplayName': away, 'abbreviation': away, 'logo': logos['away']}},
+                    ]
+                    gid = f"kovo-{season['seasonCode']}-{row.get('gnum') or row.get('gdate')}"
+                    prediction = {
+                        'league': 'kovo', 'division': division, 'kickoff': ko_iso,
+                        'names': {'home': home, 'away': away}, 'teams': {'home': home, 'away': away}, 'logos': logos,
+                        'recentForm': recent_form, 'records': records,
+                        'lineups': {'home': [], 'away': []}, 'injuries': {},
+                        'statuses': {'home': 'pending', 'away': 'pending'},
+                        'note': 'KOVO 공식 경기 일정 (선발 명단 발표 대기)', 'source': 'https://kovo.co.kr',
+                    }
+                    events.append({'event': {'id': gid, 'date': ko_iso, 'competitions': [{'competitors': competitors}]}, 'prediction': prediction, 'confirmed': False})
+        except Exception as err:
+            print('KOVO official upcoming fallback unavailable:', err)
     return events
 
 

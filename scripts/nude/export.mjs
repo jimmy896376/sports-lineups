@@ -130,7 +130,8 @@ export function buildFeed(snapshot,catalog,teams,config,revision,scorebase={matc
   }
   match.matchStatus=matchState(match);
  }
- const published=model.matches.filter(match=>match.teams.some(team=>team.players.length));
+ const domesticKeep=new Set(['kbl','wkbl','v_league','v_league_w','kbo']);
+ const published=model.matches.filter(match=>match.teams.some(team=>team.players.length)||domesticKeep.has(match.league));
  if(!published.length&&!config.allowEmptyFeed)throw Error('Empty feed blocked. Review collection or deliberately set allowEmptyFeed.');
  const feed={schemaVersion:1,asOf:model.asOf,pollSeconds:config.pollSeconds,revision,removalPolicy:'finished',
   leagues:scorebase.leagues||{},matches:published};

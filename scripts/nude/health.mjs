@@ -40,7 +40,7 @@ export function inspect(feed,snapshot,now=Date.now()){
   for(const team of match.teams){
    if(!/[가-힣]/.test(team.name))nonKoreanTeams++;
    if(!team.logo||!/^https:\/\/[^\s]+$/.test(team.logo)){missingLogos++;if(!isCup)issues.push(`missing or invalid logo: ${match.id} ${team.side}`);}
-   if(!team.players.length){emptyLineups++;issues.push(`empty lineup: ${match.id} ${team.side}`);}
+   if(!team.players.length&&!(team.status==='pending'&&['v_league','v_league_w','kbl','wkbl','kbo'].includes(match.league))){emptyLineups++;issues.push(`empty lineup: ${match.id} ${team.side}`);}
    latinPlayers+=team.players.filter(player=>/[A-Za-z]/.test(player.name)).length;
    nonKoreanPlayers+=team.players.filter(player=>/\p{L}/u.test(player.name.replace(/\p{Script=Hangul}/gu,''))).length;
   }

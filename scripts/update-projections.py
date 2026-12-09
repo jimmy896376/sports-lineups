@@ -1865,8 +1865,15 @@ def main():
                          ('kleague1', lambda: scrape_fotmob_kleague(9080, 'kleague1')),
                          ('kleague2', lambda: scrape_fotmob_kleague(9116, 'kleague2')), ('khl', scrape_khl)):
         try:
-            payload['domestic'][key] = scraper()
-            source_status[key] = {'fresh': True, 'checkedAt': datetime.now(timezone.utc).isoformat().replace('+00:00', 'Z')}
+            scraped = scraper()
+            prev_valid = [entry for entry in previous.get('domestic', {}).get(key, []) if within_window(entry.get('event', {}), 'date')]
+            if not scraped and prev_valid and key in ('kbl', 'wkbl', 'kovo', 'kbo'):
+                print(f'{key}: scraper returned 0 matches; preserving {len(prev_valid)} previous upcoming matches')
+                payload['domestic'][key] = prev_valid
+                source_status[key] = {'fresh': False, 'checkedAt': previous.get('sourceStatus', {}).get(key, {}).get('checkedAt')}
+            else:
+                payload['domestic'][key] = scraped
+                source_status[key] = {'fresh': True, 'checkedAt': datetime.now(timezone.utc).isoformat().replace('+00:00', 'Z')}
             print(key + ('-statgg' if key == 'kbl' else '-official'), len(payload['domestic'][key]))
         except Exception as error:
             print(key + ' source unavailable:', error)

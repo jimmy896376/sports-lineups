@@ -19,6 +19,10 @@
     if(t.players.length>100||t.injuries.length>100)fail('too many players');
     if(!t.players.length&&t.status!=='pending')fail('empty roster must be pending');
     for(const p of t.players)if(!str(p.name)||typeof p.position!=='string'||typeof p.number!=='string'||typeof p.flag!=='string'||[p.position,p.number,p.flag].some(v=>v.length>240))fail('invalid player');
+    if(t.bench!==undefined){
+     if(!Array.isArray(t.bench)||t.bench.length>100)fail('invalid bench');
+     for(const p of t.bench)if(!str(p.name)||typeof p.position!=='string'||typeof p.number!=='string'||typeof p.flag!=='string'||[p.position,p.number,p.flag].some(v=>v.length>240))fail('invalid bench player');
+    }
     for(const p of t.injuries)if(!str(p.name)||typeof p.status!=='string'||typeof p.detail!=='string'||p.detail.length>1000)fail('invalid injury');
     if(t.pitcher!=null&&typeof t.pitcher!=='string'&&!(typeof t.pitcher==='object'&&str(t.pitcher.name)))fail('invalid pitcher');
    }

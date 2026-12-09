@@ -22,12 +22,13 @@
     const name=text(p.names?.[side]||eventTeam?.displayName||teamFull(code));
     const playerName=value=>text(catalog.playerTeamNames?.[JSON.stringify([league,name,value])])||translated(value,catalog.players);
     const players=(Array.isArray(p.lineups?.[side])?p.lineups[side]:[]).filter(x=>text(x?.name)).map(x=>({name:playerName(x.name),originalName:text(x.name),position:text(x.position),number:text(String(x.number??x.jersey??'')),flag:text(x.flag)}));
+    const bench=(Array.isArray(p.benches?.[side])?p.benches[side]:[]).filter(x=>text(x?.name)).map(x=>({name:playerName(x.name),originalName:text(x.name),position:text(x.position),number:text(String(x.number??x.jersey??'')),flag:text(x.flag)}));
     const detailed=Array.isArray(p.injuryDetails?.[side])?p.injuryDetails[side]:[];
     const injuries=detailed.length?detailed:(Array.isArray(p.injuries?.[side])?p.injuries[side].map(name=>({name})):[]);
     const pitcher=p.startingPitchers?.[side];
     const hex=v=>{const s=String(v||'').trim().replace(/^#/,'');return /^[0-9a-fA-F]{6}$/.test(s)?'#'+s.toLowerCase():'';};
     const color=hex(p.colors?.[side]||eventTeam?.color),altColor=hex(p.altColors?.[side]||eventTeam?.alternateColor);
-    return {side,id:text(String(p.teams?.[side]||eventTeam?.id||name)),name:translated(teamFull(name),{...catalog.teams,...teamNames}),logo:text(p.logos?.[side]||eventTeam?.logo),...(color?{color}:{}),...(altColor?{altColor}:{}),players,status:players.length?(p.statuses?.[side]==='confirmed'?'confirmed':'predicted'):'pending',injuries:injuries.filter(x=>text(x?.name)).map(x=>({name:playerName(x.name),status:text(x.status),detail:text(x.detail||x.description||x.injury)})),pitcher:typeof pitcher==='string'?playerName(pitcher):pitcher?.name?{...pitcher,name:playerName(pitcher.name)}:null};
+    return {side,id:text(String(p.teams?.[side]||eventTeam?.id||name)),name:translated(teamFull(name),{...catalog.teams,...teamNames}),logo:text(p.logos?.[side]||eventTeam?.logo),...(color?{color}:{}),...(altColor?{altColor}:{}),players,...(bench.length?{bench}:{}),status:players.length?(p.statuses?.[side]==='confirmed'?'confirmed':'predicted'):'pending',injuries:injuries.filter(x=>text(x?.name)).map(x=>({name:playerName(x.name),status:text(x.status),detail:text(x.detail||x.description||x.injury)})),pitcher:typeof pitcher==='string'?playerName(pitcher):pitcher?.name?{...pitcher,name:playerName(pitcher.name)}:null};
    });
    if(teams.some(t=>!t.name)){rejected++;continue;}
    // Names/translation changes do not change the identity; home and away remain ordered.

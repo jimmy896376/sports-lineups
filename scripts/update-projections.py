@@ -275,11 +275,12 @@ def international_item(event, summary, league, previous_starters=None):
     roster_by_side = {entry.get('homeAway'): entry for entry in rosters}
     if set(by_side) != {'home', 'away'}:
         return None
-    names, teams, logos, lineups, statuses = {}, {}, {}, {}, {}
+    names, teams, logos, lineups, benches, statuses = {}, {}, {}, {}, {}, {}
     for side in ('home', 'away'):
         team = by_side[side].get('team') or {}
         name = team.get('displayName') or ''
-        players = [row for row in roster_by_side.get(side, {}).get('roster', []) if row.get('starter') is True]
+        roster_rows = roster_by_side.get(side, {}).get('roster', [])
+        players = [row for row in roster_rows if row.get('starter') is True]
         confirmed = len(players) == 11
         if not confirmed:
             players = (previous_starters or {}).get(str(team.get('id')), [])
@@ -290,8 +291,17 @@ def international_item(event, summary, league, previous_starters=None):
         logos[side] = team.get('logo') or ''
         statuses[side] = 'confirmed' if confirmed else 'predicted'
         lineups[side] = [{'name': row['athlete']['displayName'],
-                          'position': (row.get('position') or {}).get('abbreviation', '')}
+                          'position': (row.get('position') or {}).get('abbreviation', ''),
+                          'number': str(row.get('jersey') or '')}
                          for row in players if (row.get('athlete') or {}).get('displayName')]
+        if confirmed:
+            subs = [row for row in roster_rows if row.get('starter') is False]
+            parsed_bench = [{'name': row['athlete']['displayName'],
+                             'position': (row.get('position') or {}).get('abbreviation', ''),
+                             'number': str(row.get('jersey') or '')}
+                            for row in subs if (row.get('athlete') or {}).get('displayName')]
+            if parsed_bench:
+                benches[side] = parsed_bench
         if len(lineups[side]) != 11:
             return None
     status = (event.get('status') or {}).get('type') or {}
@@ -299,6 +309,7 @@ def international_item(event, summary, league, previous_starters=None):
     return {'league': league, 'kickoff': event['date'], 'espnEventId': str(event['id']),
             'matchStatus': match_status,
             'teams': teams, 'names': names, 'logos': logos, 'lineups': lineups,
+            **({'benches': benches} if benches else {}),
             'injuries': {}, 'statuses': statuses,
             'note': '직전 경기 선발 11명 기준 예상' if 'predicted' in statuses.values() else '',
             'source': 'https://www.espn.com/soccer/match/_/gameId/' + str(event['id'])}
@@ -588,6 +599,13 @@ def scrape_fotmob_kleague(league_id, key):
                 if player.get('name'):
                     result.append({'name': player['name'], 'number': player.get('shirtNumber', ''), 'position': row.get('position', ''), 'flag': ''})
             return result[:11]
+        def bench_players(team):
+            result = []
+            for row in (team.get('subs') or team.get('bench') or []):
+                player = row.get('player', row) if isinstance(row, dict) else {}
+                if player.get('name'):
+                    result.append({'name': player['name'], 'number': str(player.get('shirtNumber', '') or ''), 'position': row.get('position', '') or '', 'flag': ''})
+            return result
         rosters = {'home': players(lineup.get('homeTeam', {})), 'away': players(lineup.get('awayTeam', {}))}
         names = {'home': home.get('name', ''), 'away': away.get('name', '')}
         logos = {side: next((team.get('imageUrl', '') for team in detail.get('header', {}).get('teams', [])
@@ -600,8 +618,11 @@ def scrape_fotmob_kleague(league_id, key):
         ]
         started = bool(status.get('started'))
         is_confirmed = len(rosters['home']) == 11 and len(rosters['away']) == 11 and (started or lineup.get('lineupType') in ('confirmed', 'official'))
+        benches = ({'home': bench_players(lineup.get('homeTeam', {})), 'away': bench_players(lineup.get('awayTeam', {}))}
+                   if is_confirmed else {})
+        benches = {k: v for k, v in benches.items() if v}
         prediction = {'league': key, 'kickoff': utc, 'names': names, 'teams': {'home': str(home['id']), 'away': str(away['id'])},
-            'logos': logos, 'lineups': rosters, 'injuries': {},
+            'logos': logos, 'lineups': rosters, **({'benches': benches} if benches else {}), 'injuries': {},
             'statuses': {'home': 'confirmed' if is_confirmed else 'predicted', 'away': 'confirmed' if is_confirmed else 'predicted'},
             'note': 'FotMob 공식 선발 11명' if is_confirmed else 'FotMob 최근 선발 11명 기준 예상', 'source': 'https://www.fotmob.com'}
         prediction['recentForm'], prediction['records'] = fotmob_records(fixture_list, match)

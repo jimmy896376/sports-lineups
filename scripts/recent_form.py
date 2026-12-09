@@ -678,8 +678,11 @@ def enrich_confirmed_lineups(payload, fetch_json, now=None, log=print):
         if not (path.startswith('soccer/') or path in ('basketball/nba', 'hockey/nhl')):
             continue
         statuses = item.setdefault('statuses', {})
+        benches = item.setdefault('benches', {})
+        is_soccer = path.startswith('soccer/')
         if statuses.get('home') == 'confirmed' and statuses.get('away') == 'confirmed':
-            continue
+            if not is_soccer or (benches.get('home') and benches.get('away')):
+                continue
         try:
             kickoff = datetime.fromisoformat(item['kickoff'].replace('Z', '+00:00')).timestamp()
         except (KeyError, TypeError, ValueError):
@@ -694,22 +697,34 @@ def enrich_confirmed_lineups(payload, fetch_json, now=None, log=print):
             continue
         lineups = item.setdefault('lineups', {})
         changed_any = False
-        if path.startswith('soccer/'):
+        if is_soccer:
             roster_by_side = {entry.get('homeAway'): entry for entry in (summary.get('rosters') or []) if isinstance(entry, dict)}
             for side in ('home', 'away'):
-                if statuses.get(side) == 'confirmed':
-                    continue
-                starters = [row for row in (roster_by_side.get(side, {}).get('roster') or []) if row.get('starter') is True]
+                roster_rows = roster_by_side.get(side, {}).get('roster') or []
+                starters = [row for row in roster_rows if row.get('starter') is True]
                 parsed = [
                     {'name': (row.get('athlete') or {}).get('displayName', ''),
                      'position': (row.get('position') or {}).get('abbreviation', ''),
+                     'number': str(row.get('jersey') or ''),
                      'flag': ''}
                     for row in starters if (row.get('athlete') or {}).get('displayName')
                 ]
-                if len(parsed) == 11:
+                if statuses.get(side) != 'confirmed' and len(parsed) == 11:
                     lineups[side] = parsed
                     statuses[side] = 'confirmed'
                     changed_any = True
+                if (statuses.get(side) == 'confirmed' or len(parsed) == 11) and not benches.get(side):
+                    subs = [row for row in roster_rows if row.get('starter') is False]
+                    parsed_bench = [
+                        {'name': (row.get('athlete') or {}).get('displayName', ''),
+                         'position': (row.get('position') or {}).get('abbreviation', ''),
+                         'number': str(row.get('jersey') or ''),
+                         'flag': ''}
+                        for row in subs if (row.get('athlete') or {}).get('displayName')
+                    ]
+                    if parsed_bench:
+                        benches[side] = parsed_bench
+                        changed_any = True
         elif path == 'basketball/nba':
             comp = ((summary.get('header') or {}).get('competitions') or [{}])[0]
             id_to_side = {str((c.get('team') or {}).get('id') or ''): c.get('homeAway')

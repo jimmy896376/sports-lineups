@@ -53,7 +53,7 @@ export function buildFeed(snapshot,catalog,teams,config,revision,scorebase={matc
   else if(!reviewed.has(key))reviewed.set(key,korean);
  }
  const projections=[...(snapshot.items||[]),...Object.values(snapshot.domestic||{}).flat().map(row=>row.prediction||{})];
- const observed=projections.flatMap(row=>Object.values(row.lineups||{}).flat().map(player=>player?.name||player));
+ const observed=projections.flatMap(row=>[...Object.values(row.lineups||{}),...Object.values(row.benches||{})].flat().map(player=>player?.name||player));
  for(const name of observed)if(typeof name==='string'&&!Object.hasOwn(playerNames,name)){
   const korean=reviewed.get(nameKey(name));
   if(korean)playerNames[name]=korean;
@@ -96,6 +96,7 @@ export function buildFeed(snapshot,catalog,teams,config,revision,scorebase={matc
   if(team.logo&&!logoByTeam.has(team.name))logoByTeam.set(team.name,team.logo);
   if(team.color&&!colorByTeam.has(team.name))colorByTeam.set(team.name,[team.color,team.altColor||'']);
   for(const player of team.players)player.name=fallback(player.name);
+  for(const player of team.bench||[])player.name=fallback(player.name);
   for(const player of team.injuries||[]){
    player.name=fallback(player.name);
    if((!player.statusLabel||!player.statusKind)&&player.status){

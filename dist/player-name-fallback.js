@@ -11,6 +11,7 @@ function hangulizeLatin(value) {
   const compose=(a,v,b)=>String.fromCharCode(0xac00+((initialIndex[a]??11)*21+(vowelIndex[v]??20))*28+(finalIndex[b]||0));
   return String(value).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[A-Za-z]+/g,word=>{
     let text=word.toLowerCase();
+    text=text.replace(/qu(?=[ei])/g,'k');
     for(const [from,to] of clusters) text=text.replaceAll(from,to);
     text=text.replace(/c(?=[eiy])/g,'s');
     if(text.length>3&&/[^aeiou]e$/.test(text)) text=text.slice(0,-1);
@@ -20,15 +21,25 @@ function hangulizeLatin(value) {
       else if(initial[char]) pending+=char;
     }
     if(!nuclei.length) return [...word].map(char=>initial[char.toLowerCase()]?compose('ㅇ','ㅡ','')+compose(initial[char.toLowerCase()],'ㅣ',''):char).join('');
+    let prefix='';
     for(let i=0;i<nuclei.length;i++){
       const run=nuclei[i].onset;
       if(!run) { nuclei[i].onset=''; continue; }
-      if(i===0){nuclei[i].onset=run.length>1?run[0]:run.at(-1); if(run.length>1) nuclei[i].coda=final[run[0]]||'';}
+      if(i===0){
+        if(run.length>1){
+          prefix=[...run.slice(0,-1)].map(c=>compose(initial[c]||'ㅇ','ㅡ','')).join('');
+          nuclei[i].onset=run.at(-1);
+        }else{
+          nuclei[i].onset=run;
+        }
+      }
       else if(run.length>1){
         const stopLiquid=run.length===2&&['k','p','t','b','g','d'].includes(run[0])&&['l','r'].includes(run[1]);
-        nuclei[i-1].coda=stopLiquid||run==='rn'||run==='rs'?'':final[run[0]]||'';
+        const sibilant=run[0]==='s'||run[0]==='z';
+        nuclei[i-1].coda=stopLiquid||sibilant||run==='rn'||run==='rs'?'':final[run[0]]||'';
         nuclei[i].onset=run.at(-1);
-        if(stopLiquid) nuclei[i-1].insert=compose(initial[run[0]],'ㅡ','');
+        if(stopLiquid||sibilant) nuclei[i-1].insert=compose(initial[run[0]],'ㅡ','');
+        else if(run.length>2) nuclei[i-1].insert=[...run.slice(1,-1)].map(c=>compose(initial[c]||'ㅇ','ㅡ','')).join('');
       }
       else nuclei[i].onset=run;
     }
@@ -36,11 +47,15 @@ function hangulizeLatin(value) {
     let suffix='';
     if(tail){
       const last=nuclei.at(-1);
-      if(tail==='r') suffix=compose('ㄹ','ㅡ','');
-      else if(tail.length>1){last.coda=tail[0]==='r'?'':final[tail[0]]||'';suffix=[...tail.slice(1)].map(char=>compose(initial[char]||'ㅇ','ㅡ','')).join('');}
+      const openTail=new Set(['r','s','z','t','d','f','v','j']);
+      if(tail.length===1&&openTail.has(tail)) suffix=compose(initial[tail]||'ㅇ','ㅡ','');
+      else if(tail.length>1){
+        if(tail[0]==='r'||tail[0]==='s'||tail[0]==='z'){last.coda='';suffix=[...tail].map(char=>compose(initial[char]||'ㅇ','ㅡ','')).join('');}
+        else{last.coda=final[tail[0]]||'';suffix=[...tail.slice(1)].map(char=>compose(initial[char]||'ㅇ','ㅡ','')).join('');}
+      }
       else last.coda=final[tail[0]]||'';
     }
-  return nuclei.map(part=>compose(initial[part.onset]||'ㅇ',part.vowel,part.coda)+(part.insert||'')).join('')+suffix;
+  return prefix+nuclei.map(part=>compose(initial[part.onset]||'ㅇ',part.vowel,part.coda)+(part.insert||'')).join('')+suffix;
   });
 }
 function createPlayerNameFallback(reviewed){

@@ -24560,7 +24560,7 @@
       "checkedAt": "2026-11-29T08:41:47.749291+00:00",
       "nextCheckAt": "2026-11-29T14:41:47.749291+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-06T19:40:51.967314+00:00"
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "daichi kamada": {
       "status": "verified",
@@ -24949,7 +24949,7 @@
       "checkedAt": "2026-11-29T08:41:47.749291+00:00",
       "nextCheckAt": "2026-11-29T14:41:47.749291+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-06T19:40:51.967314+00:00"
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "jaskin dmitrij": {
       "nextBulkCheckAt": "2026-10-31T15:35:09.726491+00:00",
@@ -25337,7 +25337,7 @@
       "checkedAt": "2026-11-29T08:41:47.749291+00:00",
       "nextCheckAt": "2026-11-29T14:41:47.749291+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-06T19:40:51.967314+00:00"
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "leo ostigard": {
       "nextBulkCheckAt": "2026-11-01T20:04:50.504128+00:00",
@@ -26102,7 +26102,7 @@
       "nextBulkCheckAt": "2026-10-25T17:42:47.084380+00:00",
       "bulkPolicy": "wikipedia-exact-sports-v4",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-06T19:40:51.967314+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:21:06.931565+00:00",
       "searches": {
@@ -34597,7 +34597,10 @@
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Owen+Tippett+Philadelphia+Flyers+-site%3Awikipedia.org&hl=ko",
-          "status": "disabled-after-block"
+          "status": "unavailable",
+          "reason": "ValueError",
+          "detail": "search-results-unavailable",
+          "httpStatus": null
         },
         "daum": {
           "url": "https://search.daum.net/search?w=tot&q=Owen+Tippett",
@@ -34611,10 +34614,10 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-14T22:56:35.241063+00:00",
-      "nextCheckAt": "2026-11-15T04:56:35.241063+00:00",
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-30T23:07:58.529605+00:00"
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "pavel mintyukov": {
       "nextBulkCheckAt": "2026-11-01T20:36:37.715678+00:00",
@@ -44183,18 +44186,30 @@
       "bulkPolicy": "wikipedia-exact-sports-v4",
       "searches": {
         "google": {
-          "url": "https://www.google.com/search?q=Yudai+Shimamoto+Shimizu+S-Pulse&hl=ko",
+          "url": "https://www.google.com/search?q=Yudai+Shimamoto+Shimizu+S-Pulse+-site%3Awikipedia.org&hl=ko",
           "status": "unavailable",
-          "reason": "ValueError"
+          "reason": "ValueError",
+          "detail": "search-results-unavailable",
+          "httpStatus": null
+        },
+        "daum": {
+          "url": "https://search.daum.net/search?w=tot&q=Yudai+Shimamoto",
+          "status": "no-readable-trusted-results"
+        },
+        "bing": {
+          "url": "https://www.bing.com/search?q=Yudai+Shimamoto+%ED%95%9C%EA%B8%80+%EC%9D%B4%EB%A6%84+-site%3Awikipedia.org&setlang=ko",
+          "status": "no-readable-trusted-results"
         }
       },
       "sourceErrors": [],
       "status": "needs-verification",
-      "policy": "precollect-names-v3",
-      "checkedAt": "2026-10-29T12:15:20.635526+00:00",
-      "nextCheckAt": "2026-10-29T18:15:20.635526+00:00",
+      "policy": "precollect-names-v6",
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-05T01:18:22.386892+00:00"
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
+      "scorebasePolicy": "scorebase-club-punctuation-v2",
+      "nextScorebaseCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "caetano": {
       "nextBulkCheckAt": "2026-10-29T18:15:46.794318+00:00",
@@ -44272,12 +44287,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T11:18:28.035590+00:00",
-      "nextCheckAt": "2026-11-26T17:18:28.035590+00:00",
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-08T17:00:43.333627+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
-      "nextScorebaseCheckAt": "2026-12-07T01:15:35.289491+00:00"
+      "nextScorebaseCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "yuma suzuki": {
       "status": "verified",
@@ -49045,7 +49060,7 @@
       "checkedAt": "2026-11-29T08:41:47.749291+00:00",
       "nextCheckAt": "2026-11-30T08:41:47.749291+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-06T19:40:51.967314+00:00"
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "sebastian otoa": {
       "bulkPolicy": "wikipedia-exact-sports-v4",
@@ -57262,7 +57277,7 @@
       "checkedAt": "2026-12-01T17:39:26.319399+00:00",
       "nextCheckAt": "2026-12-01T23:39:26.319399+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-01T23:39:26.319399+00:00"
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "jair cunha": {
       "bulkPolicy": "wikipedia-exact-sports-v4",
@@ -58669,7 +58684,7 @@
       "checkedAt": "2026-11-30T01:54:29.343215+00:00",
       "nextCheckAt": "2026-11-30T07:54:29.343215+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-12-01T01:54:29.343215+00:00"
     },
@@ -64856,7 +64871,7 @@
       "checkedAt": "2026-12-09T15:29:35.155550+00:00",
       "nextCheckAt": "2026-12-09T21:29:35.155550+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T21:29:35.155550+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-12-10T15:29:35.155550+00:00"
     },
@@ -65554,7 +65569,7 @@
       "checkedAt": "2026-12-09T15:29:35.155550+00:00",
       "nextCheckAt": "2026-12-09T21:29:35.155550+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T21:29:35.155550+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-12-10T15:29:35.155550+00:00"
     },
@@ -66275,7 +66290,7 @@
       "checkedAt": "2026-12-09T15:29:35.155550+00:00",
       "nextCheckAt": "2026-12-09T21:29:35.155550+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T21:29:35.155550+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-12-10T15:29:35.155550+00:00"
     },
@@ -67935,7 +67950,7 @@
       "bulkPolicy": "wikipedia-exact-sports-v4",
       "nextBulkCheckAt": "2026-11-02T16:09:26.846307+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Manu+Silva+Benfica+-site%3Awikipedia.org&hl=ko",
@@ -68670,7 +68685,7 @@
       "bulkPolicy": "wikipedia-exact-sports-v4",
       "nextBulkCheckAt": "2026-11-02T16:09:26.846307+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Souffian+El+Karouani+Benfica+-site%3Awikipedia.org&hl=ko",
@@ -75329,7 +75344,7 @@
     },
     "dodi lukebakio": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Dodi+Luk%C3%A9bakio+Benfica+-site%3Awikipedia.org&hl=ko",
@@ -80162,7 +80177,7 @@
       "checkedAt": "2026-12-09T15:29:35.155550+00:00",
       "nextCheckAt": "2026-12-09T21:29:35.155550+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T21:29:35.155550+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-12-10T15:29:35.155550+00:00"
     },
@@ -80274,7 +80289,7 @@
       "checkedAt": "2026-12-09T15:29:35.155550+00:00",
       "nextCheckAt": "2026-12-09T21:29:35.155550+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T21:29:35.155550+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-12-10T15:29:35.155550+00:00"
     },
@@ -80412,7 +80427,7 @@
       "checkedAt": "2026-12-09T15:29:35.155550+00:00",
       "nextCheckAt": "2026-12-09T21:29:35.155550+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T21:29:35.155550+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-12-10T15:29:35.155550+00:00"
     },
@@ -80838,7 +80853,7 @@
       "checkedAt": "2026-12-09T15:29:35.155550+00:00",
       "nextCheckAt": "2026-12-09T21:29:35.155550+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T21:29:35.155550+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-12-10T15:29:35.155550+00:00"
     },
@@ -80846,7 +80861,7 @@
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T02:26:41.310302+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Daniel+Banjaqui+Benfica+-site%3Awikipedia.org&hl=ko",
@@ -82334,9 +82349,9 @@
     },
     "tomoya fujii": {
       "scorebasePolicy": "scorebase-club-punctuation-v2",
-      "nextScorebaseCheckAt": "2026-11-20T14:30:10.257308+00:00",
+      "nextScorebaseCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-05T01:18:22.386892+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Tomoya+Fujii+Shimizu+S-Pulse+-site%3Awikipedia.org&hl=ko",
@@ -82354,8 +82369,8 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-19T10:23:01.187370+00:00",
-      "nextCheckAt": "2026-11-19T16:23:01.187370+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "noah browne": {
       "scorebasePolicy": "scorebase-club-punctuation-v2",
@@ -90533,9 +90548,9 @@
     },
     "satoki uejo": {
       "scorebasePolicy": "scorebase-club-punctuation-v2",
-      "nextScorebaseCheckAt": "2026-11-24T21:35:30.442169+00:00",
+      "nextScorebaseCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-25T16:24:39.797892+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Satoki+Uejo+Cerezo+Osaka+-site%3Awikipedia.org&hl=ko",
@@ -90553,8 +90568,8 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-23T21:35:30.442169+00:00",
-      "nextCheckAt": "2026-11-24T03:35:30.442169+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "soromon sakuragawa": {
       "scorebasePolicy": "scorebase-club-punctuation-v2",
@@ -91106,7 +91121,7 @@
       "checkedAt": "2026-11-29T08:41:47.749291+00:00",
       "nextCheckAt": "2026-11-29T14:41:47.749291+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-06T19:40:51.967314+00:00"
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "stuart findlay": {
       "searches": {
@@ -91129,7 +91144,7 @@
       "checkedAt": "2026-11-29T08:41:47.749291+00:00",
       "nextCheckAt": "2026-11-29T14:41:47.749291+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-06T19:40:51.967314+00:00"
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "yan dhanda": {
       "searches": {
@@ -96028,7 +96043,7 @@
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-12-10T02:38:13.778419+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00"
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "filippo fabbri": {
       "searches": {
@@ -96352,7 +96367,7 @@
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-12-10T02:38:13.778419+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00"
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "milos brnovic": {
       "searches": {
@@ -96538,7 +96553,7 @@
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-12-10T02:38:13.778419+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00"
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "rey manaj": {
       "searches": {
@@ -97003,7 +97018,7 @@
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-16T08:55:19.143952+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:10:21.616523+00:00"
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "danil krugovoi": {
       "searches": {
@@ -98008,7 +98023,7 @@
       "checkedAt": "2026-12-09T02:38:13.778419+00:00",
       "nextCheckAt": "2026-12-09T08:38:13.778419+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:10:21.616523+00:00"
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "david ruiz": {
       "searches": {
@@ -99636,7 +99651,7 @@
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-12-10T02:38:13.778419+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00"
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "biel borra": {
       "searches": {
@@ -99779,7 +99794,7 @@
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-12-10T02:38:13.778419+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00"
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "daniel naumov": {
       "searches": {
@@ -100102,7 +100117,7 @@
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-17T14:28:30.471457+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:10:21.616523+00:00"
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "fabio notaro": {
       "searches": {
@@ -100650,7 +100665,7 @@
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-12-10T02:38:13.778419+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00"
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "kristiyan balov": {
       "searches": {
@@ -100931,7 +100946,7 @@
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-16T06:39:57.618784+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00"
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "mattias lamhauge": {
       "searches": {
@@ -101756,7 +101771,7 @@
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-12-10T02:38:13.778419+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00"
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "victor palsson": {
       "searches": {
@@ -106138,7 +106153,7 @@
       "checkedAt": "2026-12-09T02:38:13.778419+00:00",
       "nextCheckAt": "2026-12-09T08:38:13.778419+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:10:21.616523+00:00"
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "vladislav kolyachonok": {
       "namuPolicy": "namuwiki-team-roster-v2",
@@ -106939,7 +106954,7 @@
       "checkedAt": "2026-12-09T02:38:13.778419+00:00",
       "nextCheckAt": "2026-12-09T08:38:13.778419+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00"
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "tomas svedkauskas": {
       "scorebasePolicy": "scorebase-club-punctuation-v2",
@@ -106964,7 +106979,7 @@
       "checkedAt": "2026-12-09T02:38:13.778419+00:00",
       "nextCheckAt": "2026-12-09T08:38:13.778419+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00"
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "vilius armalas": {
       "scorebasePolicy": "scorebase-club-punctuation-v2",
@@ -107012,7 +107027,7 @@
       "checkedAt": "2026-12-09T02:38:13.778419+00:00",
       "nextCheckAt": "2026-12-09T08:38:13.778419+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00"
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "aikhan guseynov": {
       "scorebasePolicy": "scorebase-club-punctuation-v2",
@@ -109723,7 +109738,7 @@
       "checkedAt": "2026-12-09T02:38:13.778419+00:00",
       "nextCheckAt": "2026-12-09T08:38:13.778419+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00"
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "james mcgarry": {
       "scorebasePolicy": "scorebase-club-punctuation-v2",
@@ -111093,7 +111108,7 @@
       "checkedAt": "2026-12-09T02:38:13.778419+00:00",
       "nextCheckAt": "2026-12-09T08:38:13.778419+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00"
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "sael kumbedi": {
       "scorebasePolicy": "scorebase-club-punctuation-v2",
@@ -112280,7 +112295,7 @@
       "checkedAt": "2026-12-09T02:38:13.778419+00:00",
       "nextCheckAt": "2026-12-09T08:38:13.778419+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00"
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "plamen andreev": {
       "searches": {
@@ -112726,7 +112741,7 @@
       "checkedAt": "2026-12-09T02:38:13.778419+00:00",
       "nextCheckAt": "2026-12-09T08:38:13.778419+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00"
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "isaac schmidt": {
       "searches": {
@@ -116109,7 +116124,7 @@
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-18T22:43:50.651195+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Nils+Reichmuth+FC+Thun+-site%3Awikipedia.org&hl=ko",
@@ -119278,7 +119293,7 @@
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-29T03:18:06.018919+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-02T08:09:39.528721+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Georginio+Rutter+Brighton+%26+Hove+Albion+-site%3Awikipedia.org&hl=ko",
@@ -120462,9 +120477,9 @@
     },
     "reiya sakata": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-05T01:18:22.386892+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
-      "nextScorebaseCheckAt": "2026-11-24T09:20:50.240209+00:00",
+      "nextScorebaseCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Reiya+Sakata+Cerezo+Osaka+-site%3Awikipedia.org&hl=ko",
@@ -120482,8 +120497,8 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-23T21:35:30.442169+00:00",
-      "nextCheckAt": "2026-11-24T03:35:30.442169+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "mojmir chytil": {
       "namuPolicy": "namuwiki-team-roster-v2",
@@ -121430,16 +121445,13 @@
     },
     "jelani sumiyoshi": {
       "scorebasePolicy": "scorebase-club-punctuation-v2",
-      "nextScorebaseCheckAt": "2026-11-27T11:18:28.035590+00:00",
+      "nextScorebaseCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T11:18:28.035590+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Jelani+Sumiyoshi+Shimizu+S-Pulse+-site%3Awikipedia.org&hl=ko",
-          "status": "unavailable",
-          "reason": "ValueError",
-          "detail": "search-results-unavailable",
-          "httpStatus": null
+          "status": "disabled-after-block"
         },
         "daum": {
           "url": "https://search.daum.net/search?w=tot&q=Jelani+Sumiyoshi",
@@ -121453,8 +121465,8 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-25T09:40:22.096155+00:00",
-      "nextCheckAt": "2026-11-25T15:40:22.096155+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "kohei okuno": {
       "scorebasePolicy": "scorebase-club-punctuation-v2",
@@ -121603,9 +121615,9 @@
     },
     "koto abe": {
       "scorebasePolicy": "scorebase-club-punctuation-v2",
-      "nextScorebaseCheckAt": "2026-11-27T11:18:28.035590+00:00",
+      "nextScorebaseCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-05T01:18:22.386892+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Koto+Abe+Cerezo+Osaka+-site%3Awikipedia.org&hl=ko",
@@ -121623,12 +121635,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-25T09:40:22.096155+00:00",
-      "nextCheckAt": "2026-11-25T15:40:22.096155+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "thiago": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-05T01:18:22.386892+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Thiago+Cerezo+Osaka+-site%3Awikipedia.org&hl=ko",
@@ -121646,8 +121658,8 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-25T09:40:22.096155+00:00",
-      "nextCheckAt": "2026-11-25T15:40:22.096155+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "pavel buchnevich": {
       "namuPolicy": "namuwiki-team-roster-v2",
@@ -123492,7 +123504,7 @@
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:10:21.616523+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:10:21.616523+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Ahmed+Kendouci+FC+Lugano+-site%3Awikipedia.org&hl=ko",
@@ -123515,16 +123527,13 @@
     },
     "akram bouras": {
       "scorebasePolicy": "scorebase-club-punctuation-v2",
-      "nextScorebaseCheckAt": "2026-11-27T20:10:21.616523+00:00",
+      "nextScorebaseCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
       "nextNamuCheckAt": "2026-12-10T15:29:35.155550+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Akram+Bouras+Levski+Sofia+-site%3Awikipedia.org&hl=ko",
-          "status": "unavailable",
-          "reason": "ValueError",
-          "detail": "search-results-unavailable",
-          "httpStatus": null
+          "status": "disabled-after-block"
         },
         "daum": {
           "url": "https://search.daum.net/search?w=tot&q=Akram+Bouras",
@@ -123538,14 +123547,14 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "albano aleksi": {
       "scorebasePolicy": "scorebase-club-punctuation-v2",
-      "nextScorebaseCheckAt": "2026-11-27T20:10:21.616523+00:00",
+      "nextScorebaseCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:10:21.616523+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Albano+Aleksi+Egnatia+-site%3Awikipedia.org&hl=ko",
@@ -123563,8 +123572,8 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "alberto risco": {
       "scorebasePolicy": "scorebase-club-punctuation-v2",
@@ -123580,7 +123589,7 @@
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:10:21.616523+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:10:21.616523+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Albian+Ajeti+FC+Lugano+-site%3Awikipedia.org&hl=ko",
@@ -123603,9 +123612,9 @@
     },
     "aldayr hernandez": {
       "scorebasePolicy": "scorebase-club-punctuation-v2",
-      "nextScorebaseCheckAt": "2026-11-27T20:10:21.616523+00:00",
+      "nextScorebaseCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Aldayr+Hern%C3%A1ndez+Kauno+Zalgiris+-site%3Awikipedia.org&hl=ko",
@@ -123623,14 +123632,14 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "aleksandre amisulashvili": {
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:10:21.616523+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Aleksandre+Amisulashvili+Iberia+1999+-site%3Awikipedia.org&hl=ko",
@@ -123653,9 +123662,9 @@
     },
     "alessandro albanese": {
       "scorebasePolicy": "scorebase-club-punctuation-v2",
-      "nextScorebaseCheckAt": "2026-11-27T20:10:21.616523+00:00",
+      "nextScorebaseCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:10:21.616523+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Alessandro+Albanese+Egnatia+-site%3Awikipedia.org&hl=ko",
@@ -123673,12 +123682,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "alex centelles": {
       "scorebasePolicy": "scorebase-club-punctuation-v2",
-      "nextScorebaseCheckAt": "2026-11-27T20:10:21.616523+00:00",
+      "nextScorebaseCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
       "nextNamuCheckAt": "2026-12-10T15:29:35.155550+00:00",
       "searches": {
@@ -123698,8 +123707,8 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "alioune ndour": {
       "scorebasePolicy": "scorebase-club-punctuation-v2",
@@ -123730,7 +123739,7 @@
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:10:21.616523+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:10:21.616523+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Altin+Kryeziu+Egnatia+-site%3Awikipedia.org&hl=ko",
@@ -123748,14 +123757,14 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "alvaro romero": {
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:10:21.616523+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=%C3%81lvaro+Romero+Lincoln+Red+Imps+-site%3Awikipedia.org&hl=ko",
@@ -123780,7 +123789,7 @@
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:10:21.616523+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Amiran+Dzagania+Iberia+1999+-site%3Awikipedia.org&hl=ko",
@@ -123805,7 +123814,7 @@
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:10:21.616523+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:10:21.616523+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Anderson+Silva+Pafos+-site%3Awikipedia.org&hl=ko",
@@ -123823,14 +123832,14 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "andrey yago": {
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:10:21.616523+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:10:21.616523+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Andrey+Yago+Egnatia+-site%3Awikipedia.org&hl=ko",
@@ -123848,14 +123857,14 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "anthony kalik": {
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:10:21.616523+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Anthony+Kalik+Kauno+Zalgiris+-site%3Awikipedia.org&hl=ko",
@@ -123873,8 +123882,8 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "antonios papadopoulos": {
       "scorebasePolicy": "scorebase-club-punctuation-v2",
@@ -123944,14 +123953,14 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "baba musah": {
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:10:21.616523+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Baba+Musah+Riga+FC+-site%3Awikipedia.org&hl=ko",
@@ -123976,7 +123985,7 @@
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:10:21.616523+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Bakar+Kardava+Iberia+1999+-site%3Awikipedia.org&hl=ko",
@@ -124001,7 +124010,7 @@
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:10:21.616523+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:10:21.616523+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Beckham+Castro+FC+Lugano+-site%3Awikipedia.org&hl=ko",
@@ -124047,7 +124056,7 @@
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:10:21.616523+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Caio+Martins+Riga+FC+-site%3Awikipedia.org&hl=ko",
@@ -124072,7 +124081,7 @@
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:10:21.616523+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-06T19:40:51.967314+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Christian+Borchgrevink+Heart+of+Midlothian+-site%3Awikipedia.org&hl=ko",
@@ -124118,7 +124127,7 @@
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:10:21.616523+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Christian+Rutjens+Lincoln+Red+Imps+-site%3Awikipedia.org&hl=ko",
@@ -124143,7 +124152,7 @@
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:10:21.616523+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Colin+R%C3%B6sler+AGF+-site%3Awikipedia.org&hl=ko",
@@ -124161,8 +124170,8 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "daley blind": {
       "scorebasePolicy": "scorebase-club-punctuation-v2",
@@ -124274,8 +124283,10 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00",
+      "scorebasePolicy": "scorebase-club-punctuation-v2",
+      "nextScorebaseCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "mads bech sørensen": {
       "namuPolicy": "namuwiki-team-roster-v2",
@@ -124297,8 +124308,10 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00",
+      "scorebasePolicy": "scorebase-club-punctuation-v2",
+      "nextScorebaseCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "mileta rajovic": {
       "namuPolicy": "namuwiki-team-roster-v2",
@@ -124320,8 +124333,10 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00",
+      "scorebasePolicy": "scorebase-club-punctuation-v2",
+      "nextScorebaseCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "pedro bravo": {
       "namuPolicy": "namuwiki-team-roster-v2",
@@ -124398,7 +124413,7 @@
     },
     "david von ballmoos": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:10:21.616523+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=David+Von+Ballmoos+FC+Lugano+-site%3Awikipedia.org&hl=ko",
@@ -124421,7 +124436,7 @@
     },
     "elias pihlstrom": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:10:21.616523+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Elias+Pihlstr%C3%B6m+FC+Lugano+-site%3Awikipedia.org&hl=ko",
@@ -124444,7 +124459,7 @@
     },
     "joel bichsel": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:10:21.616523+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Joel+Bichsel+FC+Lugano+-site%3Awikipedia.org&hl=ko",
@@ -124462,12 +124477,14 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00",
+      "scorebasePolicy": "scorebase-club-punctuation-v2",
+      "nextScorebaseCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "lukas mai": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:10:21.616523+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Lukas+Mai+FC+Lugano+-site%3Awikipedia.org&hl=ko",
@@ -124485,12 +124502,14 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00",
+      "scorebasePolicy": "scorebase-club-punctuation-v2",
+      "nextScorebaseCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "uran bislimi": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:10:21.616523+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Uran+Bislimi+FC+Lugano+-site%3Awikipedia.org&hl=ko",
@@ -124538,7 +124557,7 @@
     },
     "daniel claude junior adjessa": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:10:21.616523+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Daniel+Claude+Junior+Adjessa+Egnatia+-site%3Awikipedia.org&hl=ko",
@@ -124556,12 +124575,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "fernando medeiros": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:10:21.616523+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Fernando+Medeiros+Egnatia+-site%3Awikipedia.org&hl=ko",
@@ -124579,12 +124598,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "guillem jaime": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:10:21.616523+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Guillem+Jaime+Egnatia+-site%3Awikipedia.org&hl=ko",
@@ -124602,12 +124621,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "ildi gruda": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:10:21.616523+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Ildi+Gruda+Egnatia+-site%3Awikipedia.org&hl=ko",
@@ -124625,12 +124644,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "karim loukili": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:10:21.616523+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Karim+Loukili+Egnatia+-site%3Awikipedia.org&hl=ko",
@@ -124648,12 +124667,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "mario dajsinani": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:10:21.616523+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Mario+Dajsinani+Egnatia+-site%3Awikipedia.org&hl=ko",
@@ -124671,12 +124690,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "numan ajetovikj": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:10:21.616523+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:21:06.931565+00:00",
       "searches": {
@@ -124709,7 +124728,7 @@
     },
     "gabriel debeljuh": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Gabriel+Debeljuh+Kauno+Zalgiris+-site%3Awikipedia.org&hl=ko",
@@ -124727,12 +124746,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "joris moutachy": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Joris+Moutachy+Kauno+Zalgiris+-site%3Awikipedia.org&hl=ko",
@@ -124750,12 +124769,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "leon krekovic": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Leon+Krekovic+Kauno+Zalgiris+-site%3Awikipedia.org&hl=ko",
@@ -124773,12 +124792,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "nosa iyobosa edokpolor": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:21:06.931565+00:00",
       "searches": {
@@ -124803,7 +124822,7 @@
     },
     "yukiyoshi karashima": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Yukiyoshi+Karashima+Kauno+Zalgiris+-site%3Awikipedia.org&hl=ko",
@@ -124826,7 +124845,7 @@
     },
     "georgi makaridze": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Georgi+Makaridze+Iberia+1999+-site%3Awikipedia.org&hl=ko",
@@ -124849,7 +124868,7 @@
     },
     "giorgi kobuladze": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Giorgi+Kobuladze+Iberia+1999+-site%3Awikipedia.org&hl=ko",
@@ -124872,7 +124891,7 @@
     },
     "giorgi kutsia": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Giorgi+Kutsia+Iberia+1999+-site%3Awikipedia.org&hl=ko",
@@ -124895,7 +124914,7 @@
     },
     "jemali giorgi jinjolava": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Jemali-Giorgi+Jinjolava+Iberia+1999+-site%3Awikipedia.org&hl=ko",
@@ -124918,7 +124937,7 @@
     },
     "lucas brune": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Lucas+Brune+Iberia+1999+-site%3Awikipedia.org&hl=ko",
@@ -124936,12 +124955,14 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00",
+      "scorebasePolicy": "scorebase-club-punctuation-v2",
+      "nextScorebaseCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "nika sikharulashvili": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:21:06.931565+00:00",
       "searches": {
@@ -124966,7 +124987,7 @@
     },
     "nikoloz dadiani": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:21:06.931565+00:00",
       "searches": {
@@ -124991,7 +125012,7 @@
     },
     "enrique gomez": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Enrique+G%C3%B3mez+Lincoln+Red+Imps+-site%3Awikipedia.org&hl=ko",
@@ -125014,7 +125035,7 @@
     },
     "gabri cardozo": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Gabri+Cardozo+Lincoln+Red+Imps+-site%3Awikipedia.org&hl=ko",
@@ -125037,7 +125058,7 @@
     },
     "julliani eersteling": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Julliani+Eersteling+Lincoln+Red+Imps+-site%3Awikipedia.org&hl=ko",
@@ -125055,12 +125076,14 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00",
+      "scorebasePolicy": "scorebase-club-punctuation-v2",
+      "nextScorebaseCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "mandi": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Mandi+Lincoln+Red+Imps+-site%3Awikipedia.org&hl=ko",
@@ -125078,12 +125101,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "nano gonzalez": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Nano+Gonz%C3%A1lez+Lincoln+Red+Imps+-site%3Awikipedia.org&hl=ko",
@@ -125101,21 +125124,20 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00",
+      "scorebasePolicy": "scorebase-club-punctuation-v2",
+      "nextScorebaseCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "nauzet santana": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:21:06.931565+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Nauzet+Santana+Lincoln+Red+Imps+-site%3Awikipedia.org&hl=ko",
-          "status": "unavailable",
-          "reason": "ValueError",
-          "detail": "search-results-unavailable",
-          "httpStatus": null
+          "status": "disabled-after-block"
         },
         "daum": {
           "url": "https://search.daum.net/search?w=tot&q=Nauzet+Santana",
@@ -125129,12 +125151,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "toni": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Toni+Lincoln+Red+Imps+-site%3Awikipedia.org&hl=ko",
@@ -125157,7 +125179,7 @@
     },
     "david goldar": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:10:21.616523+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=David+Goldar+Pafos+-site%3Awikipedia.org&hl=ko",
@@ -125175,8 +125197,8 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "david luiz": {
       "namuPolicy": "namuwiki-team-roster-v2",
@@ -125218,7 +125240,7 @@
     },
     "joao correia": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:10:21.616523+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Jo%C3%A3o+Correia+Pafos+-site%3Awikipedia.org&hl=ko",
@@ -125236,12 +125258,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "nicholas ioannou": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:10:21.616523+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:21:06.931565+00:00",
       "searches": {
@@ -125266,7 +125288,7 @@
     },
     "radoslaw majecki": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:10:21.616523+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:21:06.931565+00:00",
       "searches": {
@@ -125291,7 +125313,7 @@
     },
     "samy mmaee": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:10:21.616523+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:21:06.931565+00:00",
       "searches": {
@@ -125316,7 +125338,7 @@
     },
     "iago siqueira": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Iago+Siqueira+Riga+FC+-site%3Awikipedia.org&hl=ko",
@@ -125339,7 +125361,7 @@
     },
     "karl wassom": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Karl+Wassom+Riga+FC+-site%3Awikipedia.org&hl=ko",
@@ -125357,12 +125379,14 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00",
+      "scorebasePolicy": "scorebase-club-punctuation-v2",
+      "nextScorebaseCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "kenan piric": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Kenan+Piric+Riga+FC+-site%3Awikipedia.org&hl=ko",
@@ -125380,12 +125404,14 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00",
+      "scorebasePolicy": "scorebase-club-punctuation-v2",
+      "nextScorebaseCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "maksims tonisevs": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Maksims+Tonisevs+Riga+FC+-site%3Awikipedia.org&hl=ko",
@@ -125403,12 +125429,14 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00",
+      "scorebasePolicy": "scorebase-club-punctuation-v2",
+      "nextScorebaseCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "orlando galo": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:21:06.931565+00:00",
       "searches": {
@@ -125433,7 +125461,7 @@
     },
     "raki aouani": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:21:06.931565+00:00",
       "searches": {
@@ -125458,7 +125486,7 @@
     },
     "reginaldo ramires": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:21:06.931565+00:00",
       "searches": {
@@ -125483,7 +125511,7 @@
     },
     "salah eddine oulad": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:21:06.931565+00:00",
       "searches": {
@@ -125532,7 +125560,7 @@
     },
     "fabio fehr": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Fabio+Fehr+FC+Thun+-site%3Awikipedia.org&hl=ko",
@@ -125550,12 +125578,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "furkan dursun": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Furkan+Dursun+FC+Thun+-site%3Awikipedia.org&hl=ko",
@@ -125573,12 +125601,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "jan bamert": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Jan+Bamert+FC+Thun+-site%3Awikipedia.org&hl=ko",
@@ -125596,12 +125624,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "justin roth": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Justin+Roth+FC+Thun+-site%3Awikipedia.org&hl=ko",
@@ -125619,12 +125647,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "marco burki": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Marco+B%C3%BCrki+FC+Thun+-site%3Awikipedia.org&hl=ko",
@@ -125642,8 +125670,8 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "nico mai": {
       "namuPolicy": "namuwiki-team-roster-v2",
@@ -125670,7 +125698,7 @@
     },
     "niklas steffen": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Niklas+Steffen+FC+Thun+-site%3Awikipedia.org&hl=ko",
@@ -125693,7 +125721,7 @@
     },
     "olivier mambwa": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Olivier+Mambwa+FC+Thun+-site%3Awikipedia.org&hl=ko",
@@ -125716,7 +125744,7 @@
     },
     "matthew gillies": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:10:21.616523+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Matthew+Gillies+Heart+of+Midlothian+-site%3Awikipedia.org&hl=ko",
@@ -125734,12 +125762,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "leart kabashi": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-06T19:40:51.967314+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-28T16:42:02.555460+00:00",
       "searches": {
@@ -125783,7 +125811,7 @@
     },
     "gift links": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Gift+Links+AGF+-site%3Awikipedia.org&hl=ko",
@@ -125801,12 +125829,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "jacob andersen": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Jacob+Andersen+AGF+-site%3Awikipedia.org&hl=ko",
@@ -125824,12 +125852,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "kristian malt arnstad": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Kristian+Malt+Arnstad+AGF+-site%3Awikipedia.org&hl=ko",
@@ -125847,12 +125875,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "mads hedenstad christiansen": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Mads+Hedenstad+Christiansen+AGF+-site%3Awikipedia.org&hl=ko",
@@ -125870,12 +125898,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "magnus knudsen": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Magnus+Knudsen+AGF+-site%3Awikipedia.org&hl=ko",
@@ -125893,12 +125921,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "stefen tchamche": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Stefen+Tchamche+AGF+-site%3Awikipedia.org&hl=ko",
@@ -125921,7 +125949,7 @@
     },
     "tobias bech": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Tobias+Bech+AGF+-site%3Awikipedia.org&hl=ko",
@@ -125944,7 +125972,7 @@
     },
     "tobias henriksen": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T08:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Tobias+Henriksen+AGF+-site%3Awikipedia.org&hl=ko",
@@ -125988,7 +126016,7 @@
     },
     "dominik holly": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Dominik+Holly+Jablonec+-site%3Awikipedia.org&hl=ko",
@@ -126011,7 +126039,7 @@
     },
     "dusan pavlovic": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Dusan+Pavlovic+Jablonec+-site%3Awikipedia.org&hl=ko",
@@ -126034,7 +126062,7 @@
     },
     "klemen mihelak": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Klemen+Mihelak+Jablonec+-site%3Awikipedia.org&hl=ko",
@@ -126052,12 +126080,14 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00",
+      "scorebasePolicy": "scorebase-club-punctuation-v2",
+      "nextScorebaseCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "lamin jawo": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Lamin+Jawo+Jablonec+-site%3Awikipedia.org&hl=ko",
@@ -126075,12 +126105,14 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00",
+      "scorebasePolicy": "scorebase-club-punctuation-v2",
+      "nextScorebaseCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "martin cedidla": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Martin+Cedidla+Jablonec+-site%3Awikipedia.org&hl=ko",
@@ -126098,21 +126130,20 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00",
+      "scorebasePolicy": "scorebase-club-punctuation-v2",
+      "nextScorebaseCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "nelson okeke": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:21:06.931565+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Nelson+Okeke+Jablonec+-site%3Awikipedia.org&hl=ko",
-          "status": "unavailable",
-          "reason": "ValueError",
-          "detail": "search-results-unavailable",
-          "httpStatus": null
+          "status": "disabled-after-block"
         },
         "daum": {
           "url": "https://search.daum.net/search?w=tot&q=Nelson+Okeke",
@@ -126126,21 +126157,18 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "nemanja tekijaski": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:21:06.931565+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Nemanja+Tekijaski+Jablonec+-site%3Awikipedia.org&hl=ko",
-          "status": "unavailable",
-          "reason": "ValueError",
-          "detail": "search-results-unavailable",
-          "httpStatus": null
+          "status": "disabled-after-block"
         },
         "daum": {
           "url": "https://search.daum.net/search?w=tot&q=Nemanja+Tekijaski",
@@ -126154,12 +126182,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "richard sedlacek": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:21:06.931565+00:00",
       "searches": {
@@ -126184,7 +126212,7 @@
     },
     "saidou alioum moubarak": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:21:06.931565+00:00",
       "searches": {
@@ -126209,7 +126237,7 @@
     },
     "vakhtang chanturishvili": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Vakhtang+Chanturishvili+Jablonec+-site%3Awikipedia.org&hl=ko",
@@ -126251,7 +126279,7 @@
     },
     "jakub kaminski": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Jakub+Kaminski+Benfica+-site%3Awikipedia.org&hl=ko",
@@ -126269,12 +126297,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "fredrik knudsen": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Fredrik+Knudsen+SK+Brann+-site%3Awikipedia.org&hl=ko",
@@ -126297,7 +126325,7 @@
     },
     "joachim soltvedt": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Joachim+Soltvedt+SK+Brann+-site%3Awikipedia.org&hl=ko",
@@ -126320,7 +126348,7 @@
     },
     "jonas torsvik": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Jonas+Torsvik+SK+Brann+-site%3Awikipedia.org&hl=ko",
@@ -126338,12 +126366,14 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00",
+      "scorebasePolicy": "scorebase-club-punctuation-v2",
+      "nextScorebaseCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "leo cornic": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Leo+Cornic+SK+Brann+-site%3Awikipedia.org&hl=ko",
@@ -126361,12 +126391,14 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00",
+      "scorebasePolicy": "scorebase-club-punctuation-v2",
+      "nextScorebaseCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "matias dyngeland": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Matias+Dyngeland+SK+Brann+-site%3Awikipedia.org&hl=ko",
@@ -126384,12 +126416,14 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00",
+      "scorebasePolicy": "scorebase-club-punctuation-v2",
+      "nextScorebaseCheckAt": "2026-12-11T05:57:17.137048+00:00"
     },
     "neraysho kasanwirjo": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:21:06.931565+00:00",
       "searches": {
@@ -126409,12 +126443,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "niklas castro": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:21:06.931565+00:00",
       "searches": {
@@ -126439,7 +126473,7 @@
     },
     "niklas jensen": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:21:06.931565+00:00",
       "searches": {
@@ -126464,7 +126498,7 @@
     },
     "noah holm": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:21:06.931565+00:00",
       "searches": {
@@ -126489,7 +126523,7 @@
     },
     "ulrick mathisen": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Ulrick+Mathisen+SK+Brann+-site%3Awikipedia.org&hl=ko",
@@ -126512,7 +126546,7 @@
     },
     "gustaf beggren": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:10:21.616523+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Gustaf+Beggren+Lech+Poznan+-site%3Awikipedia.org&hl=ko",
@@ -126530,8 +126564,8 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "leo bengtsson": {
       "namuPolicy": "namuwiki-team-roster-v2",
@@ -126559,7 +126593,7 @@
     },
     "ibrahim osman": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T02:10:21.616523+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Ibrahim+Osman+Brighton+%26+Hove+Albion+-site%3Awikipedia.org&hl=ko",
@@ -126577,12 +126611,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "jason steele": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T02:10:21.616523+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Jason+Steele+Brighton+%26+Hove+Albion+-site%3Awikipedia.org&hl=ko",
@@ -126600,12 +126634,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "matt o riley": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-02T08:09:39.528721+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Matt+O%27Riley+Brighton+%26+Hove+Albion+-site%3Awikipedia.org&hl=ko",
@@ -126623,12 +126657,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "michael svoboda": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-02T08:09:39.528721+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Michael+Svoboda+Brighton+%26+Hove+Albion+-site%3Awikipedia.org&hl=ko",
@@ -126651,11 +126685,11 @@
     },
     "malick yalcouye": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-02T08:09:39.528721+00:00"
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "jesper lindstrom": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T21:29:35.155550+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Jesper+Lindstrom+RB+Salzburg+-site%3Awikipedia.org&hl=ko",
@@ -126673,12 +126707,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:10:21.616523+00:00",
-      "nextCheckAt": "2026-11-27T02:10:21.616523+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "soumaila diabate": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-09T21:29:35.155550+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T20:21:06.931565+00:00",
       "searches": {
@@ -127125,7 +127159,7 @@
     },
     "adriano jagusic": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:21:06.931565+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Adriano+Jagusic+Panathinaikos+-site%3Awikipedia.org&hl=ko",
@@ -127143,8 +127177,8 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "andrews tetteh": {
       "namuPolicy": "namuwiki-team-roster-v2",
@@ -127180,7 +127214,7 @@
     },
     "georgios katris": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T20:21:06.931565+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Georgios+Katris+Panathinaikos+-site%3Awikipedia.org&hl=ko",
@@ -127198,8 +127232,8 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "inaki pena": {
       "namuPolicy": "namuwiki-team-roster-v2",
@@ -127235,7 +127269,7 @@
     },
     "alex sanchez": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T02:21:06.931565+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=%C3%81lex+S%C3%A1nchez+Inter+D%27Escaldes+-site%3Awikipedia.org&hl=ko",
@@ -127253,12 +127287,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "anwar hernandez": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T02:21:06.931565+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Anwar+Hern%C3%A1ndez+Inter+D%27Escaldes+-site%3Awikipedia.org&hl=ko",
@@ -127276,12 +127310,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "david lopez": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T02:21:06.931565+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=David+L%C3%B3pez+Inter+D%27Escaldes+-site%3Awikipedia.org&hl=ko",
@@ -127299,12 +127333,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "faysal choaib": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T02:21:06.931565+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Faysal+Choaib+Inter+D%27Escaldes+-site%3Awikipedia.org&hl=ko",
@@ -127322,12 +127356,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "javier diaz": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T02:21:06.931565+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Javier+D%C3%ADaz+Inter+D%27Escaldes+-site%3Awikipedia.org&hl=ko",
@@ -127345,12 +127379,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "jilmar torres": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T02:21:06.931565+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Jilmar+Torres+Inter+D%27Escaldes+-site%3Awikipedia.org&hl=ko",
@@ -127368,12 +127402,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "juan camara": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T02:21:06.931565+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Juan+C%C3%A1mara+Inter+D%27Escaldes+-site%3Awikipedia.org&hl=ko",
@@ -127391,12 +127425,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "maurizio pochettino": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T02:21:06.931565+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Maurizio+Pochettino+Inter+D%27Escaldes+-site%3Awikipedia.org&hl=ko",
@@ -127414,12 +127448,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "pablo molina": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T02:21:06.931565+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Pablo+Molina+Inter+D%27Escaldes+-site%3Awikipedia.org&hl=ko",
@@ -127442,7 +127476,7 @@
     },
     "soule": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T02:21:06.931565+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Soule+Inter+D%27Escaldes+-site%3Awikipedia.org&hl=ko",
@@ -127465,7 +127499,7 @@
     },
     "victor alonso": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T02:21:06.931565+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T21:05:28.987508+00:00",
       "searches": {
@@ -127885,8 +127919,8 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "chibuike nwaiwu": {
       "namuPolicy": "namuwiki-team-roster-v2",
@@ -127916,8 +127950,8 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "noah saviolo": {
       "namuPolicy": "namuwiki-team-roster-v2",
@@ -127966,7 +128000,7 @@
     },
     "angelo martino": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=%C3%81ngelo+Martino+CSKA+Sofia+-site%3Awikipedia.org&hl=ko",
@@ -127984,8 +128018,8 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "bruno jordao": {
       "namuPolicy": "namuwiki-team-roster-v2",
@@ -128008,7 +128042,7 @@
     },
     "dinis almeida": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Dinis+Almeida+CSKA+Sofia+-site%3Awikipedia.org&hl=ko",
@@ -128026,12 +128060,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "facundo rodriguez": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Facundo+Rodr%C3%ADguez+CSKA+Sofia+-site%3Awikipedia.org&hl=ko",
@@ -128049,12 +128083,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "jean philippe gbamin": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Jean-Philippe+Gbamin+CSKA+Sofia+-site%3Awikipedia.org&hl=ko",
@@ -128072,8 +128106,8 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "joel zwarts": {
       "namuPolicy": "namuwiki-team-roster-v2",
@@ -128096,7 +128130,7 @@
     },
     "santiago godoy": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T21:05:28.987508+00:00",
       "searches": {
@@ -128121,7 +128155,7 @@
     },
     "stefano sensi": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T21:05:28.987508+00:00",
       "searches": {
@@ -128146,7 +128180,7 @@
     },
     "tamimou ouorou": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T21:05:28.987508+00:00",
       "searches": {
@@ -128171,7 +128205,7 @@
     },
     "arttu lotjonen": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T02:21:06.931565+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Arttu+Lotjonen+KuPS+Kuopio+-site%3Awikipedia.org&hl=ko",
@@ -128189,12 +128223,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "ayman aiki": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T02:21:06.931565+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Ayman+Aiki+KuPS+Kuopio+-site%3Awikipedia.org&hl=ko",
@@ -128212,12 +128246,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "jaime moreno": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T02:21:06.931565+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Jaime+Moreno+KuPS+Kuopio+-site%3Awikipedia.org&hl=ko",
@@ -128235,12 +128269,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "johannes kreidl": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T02:21:06.931565+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Johannes+Kreidl+KuPS+Kuopio+-site%3Awikipedia.org&hl=ko",
@@ -128258,12 +128292,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "julius eskesen": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T02:21:06.931565+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Julius+Eskesen+KuPS+Kuopio+-site%3Awikipedia.org&hl=ko",
@@ -128281,12 +128315,12 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "niilo kujasalo": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T02:21:06.931565+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Niilo+Kujasalo+KuPS+Kuopio+-site%3Awikipedia.org&hl=ko",
@@ -128309,7 +128343,7 @@
     },
     "petteri pennanen": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T02:21:06.931565+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T21:05:28.987508+00:00",
       "searches": {
@@ -128337,7 +128371,7 @@
     },
     "saku savolainen": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T02:21:06.931565+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T21:05:28.987508+00:00",
       "searches": {
@@ -128362,7 +128396,7 @@
     },
     "samuel pasanen": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T02:21:06.931565+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T21:05:28.987508+00:00",
       "searches": {
@@ -128387,7 +128421,7 @@
     },
     "taneli hamalainen": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T02:21:06.931565+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T21:05:28.987508+00:00",
       "searches": {
@@ -128412,7 +128446,7 @@
     },
     "valentin gasc": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-11-27T02:21:06.931565+00:00",
+      "nextNamuCheckAt": "2026-12-10T11:57:17.137048+00:00",
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-27T21:05:28.987508+00:00",
       "searches": {
@@ -128533,8 +128567,8 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "mads emil madsen": {
       "namuPolicy": "namuwiki-team-roster-v2",
@@ -128556,8 +128590,8 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "maher carrizo": {
       "namuPolicy": "namuwiki-team-roster-v2",
@@ -128579,8 +128613,8 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "mohamed elyounoussi": {
       "namuPolicy": "namuwiki-team-roster-v2",
@@ -128695,8 +128729,8 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "mahmudu bajo": {
       "namuPolicy": "namuwiki-team-roster-v2",
@@ -128718,8 +128752,8 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "matheus": {
       "namuPolicy": "namuwiki-team-roster-v2",
@@ -128741,8 +128775,8 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "mirko ivanic": {
       "namuPolicy": "namuwiki-team-roster-v2",
@@ -128764,8 +128798,8 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "mohammad abu fani": {
       "namuPolicy": "namuwiki-team-roster-v2",
@@ -128787,8 +128821,8 @@
       "sourceErrors": [],
       "status": "needs-verification",
       "policy": "precollect-names-v6",
-      "checkedAt": "2026-11-26T20:21:06.931565+00:00",
-      "nextCheckAt": "2026-11-27T02:21:06.931565+00:00"
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "rade krunic": {
       "namuPolicy": "namuwiki-team-roster-v2",
@@ -131145,7 +131179,7 @@
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-11-30T17:11:14.060360+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-08T17:00:43.333627+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Jean+Patric+Vissel+Kobe+-site%3Awikipedia.org&hl=ko",
@@ -145202,7 +145236,7 @@
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-12-05T01:18:22.386892+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-05T01:18:22.386892+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Koya+Kitagawa+Shimizu+S-Pulse+-site%3Awikipedia.org&hl=ko",
@@ -145237,7 +145271,7 @@
       "scorebasePolicy": "scorebase-club-punctuation-v2",
       "nextScorebaseCheckAt": "2026-12-05T01:18:22.386892+00:00",
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-05T01:18:22.386892+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Shinnosuke+Hatanaka+Cerezo+Osaka+-site%3Awikipedia.org&hl=ko",
@@ -145853,7 +145887,7 @@
     },
     "porter martone": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-08T05:12:40.760393+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Porter+Martone+Philadelphia+Flyers+-site%3Awikipedia.org&hl=ko",
@@ -160405,7 +160439,7 @@
     },
     "nico maier": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-10T02:38:13.778419+00:00",
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
       "searches": {
         "google": {
           "url": "https://www.google.com/search?q=Nico+Maier+FC+Thun+-site%3Awikipedia.org&hl=ko",
@@ -160544,7 +160578,31 @@
     },
     "issei takahashi": {
       "namuPolicy": "namuwiki-team-roster-v2",
-      "nextNamuCheckAt": "2026-12-08T17:00:43.333627+00:00"
+      "nextNamuCheckAt": "2026-12-11T05:57:17.137048+00:00",
+      "scorebasePolicy": "scorebase-club-punctuation-v2",
+      "nextScorebaseCheckAt": "2026-12-11T05:57:17.137048+00:00",
+      "searches": {
+        "google": {
+          "url": "https://www.google.com/search?q=Issei+Takahashi+Vissel+Kobe+-site%3Awikipedia.org&hl=ko",
+          "status": "unavailable",
+          "reason": "ValueError",
+          "detail": "search-results-unavailable",
+          "httpStatus": null
+        },
+        "daum": {
+          "url": "https://search.daum.net/search?w=tot&q=Issei+Takahashi",
+          "status": "no-readable-trusted-results"
+        },
+        "bing": {
+          "url": "https://www.bing.com/search?q=Issei+Takahashi+%ED%95%9C%EA%B8%80+%EC%9D%B4%EB%A6%84+-site%3Awikipedia.org&setlang=ko",
+          "status": "no-readable-trusted-results"
+        }
+      },
+      "sourceErrors": [],
+      "status": "needs-verification",
+      "policy": "precollect-names-v6",
+      "checkedAt": "2026-12-10T05:57:17.137048+00:00",
+      "nextCheckAt": "2026-12-10T11:57:17.137048+00:00"
     },
     "ryosuke shirai": {
       "namuPolicy": "namuwiki-team-roster-v2",

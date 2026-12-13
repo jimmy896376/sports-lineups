@@ -411,6 +411,70 @@ class RecentForm(TestCase):
         self.assertEqual(item['records']['home'], {'record': '1-1-0', 'sideRecord': '1-0-0'})
         self.assertEqual(item['records']['away'], {'record': '1-0-1', 'sideRecord': '1-0-0'})
 
+    def test_khl_and_wkbl_and_kbo_standings_ranks(self):
+        khl_tables = [{
+            'season': '2026/2027',
+            'stages': [{
+                'type': 'regular',
+                'regular': [
+                    {'name': 'CSKA', 'conference_key': 'west'},
+                    {'name': 'Metallurg Mg', 'conference_key': 'east'},
+                    {'name': 'Lokomotiv', 'conference_key': 'west'},
+                    {'name': 'Avangard', 'conference_key': 'east'},
+                ],
+            }],
+        }]
+        khl_ranks = module._khl_ranks_from_tables(
+            lambda _: khl_tables,
+            now=module.datetime(2026, 12, 14, tzinfo=module.ZoneInfo('Asia/Seoul')),
+        )
+        self.assertEqual(khl_ranks, {
+            'CSKA': '서부 1위',
+            'Lokomotiv': '서부 2위',
+            'Metallurg Mg': '동부 1위',
+            'Avangard': '동부 2위',
+        })
+
+        wkbl_ajax = (
+            '<tr class="team_rnak_table"><td>1</td><td><span class="language" data-kr="삼성생명 블루밍스">삼성생명 블루밍스</span></td></tr>'
+            '<tr class="team_rnak_table"><td>1</td><td><span class="language" data-kr="신한은행 에스버드">신한은행 에스버드</span></td></tr>'
+            '<tr class="team_rnak_table"><td>4</td><td><span class="language" data-kr="BNK 썸">BNK 썸</span></td></tr>'
+        )
+        self.assertEqual(module._wkbl_ranks_from_ajax_html(wkbl_ajax), {
+            '삼성생명 블루밍스': '1위',
+            '신한은행 에스버드': '1위',
+            'BNK 썸': '4위',
+        })
+
+        kbo_html = (
+            '<table><tr><td>1</td><td>KT</td><td>144</td><td>90</td><td>49</td><td>5</td></tr>'
+            '<tr><td>2</td><td>삼성</td><td>144</td><td>83</td><td>58</td><td>3</td></tr></table>'
+        )
+        self.assertEqual(module._kbo_ranks_from_html(kbo_html), {'KT': '1위', '삼성': '2위'})
+
+        payload = {
+            'items': [],
+            'domestic': {
+                'khl': [{'prediction': {'names': {'home': 'CSKA', 'away': 'Avangard'}}}],
+                'kbo': [{'prediction': {'names': {'home': '삼성', 'away': 'KT'}}}],
+            },
+        }
+        stats = module.enrich_standings_ranks(
+            payload,
+            fetch_json=lambda url: khl_tables if 'tables_v2.json' in url else {},
+            fetch_text=lambda url: kbo_html if 'TeamRankDaily' in url else '',
+            log=lambda *args: None,
+        )
+        self.assertEqual(stats['teams'], 4)
+        self.assertEqual(payload['domestic']['khl'][0]['prediction']['records'], {
+            'home': {'rank': '서부 1위'},
+            'away': {'rank': '동부 2위'},
+        })
+        self.assertEqual(payload['domestic']['kbo'][0]['prediction']['records'], {
+            'home': {'rank': '2위'},
+            'away': {'rank': '1위'},
+        })
+
 
 if __name__ == '__main__':
     main()

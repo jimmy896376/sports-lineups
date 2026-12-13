@@ -1914,7 +1914,6 @@ def main():
         recent_form = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(recent_form)
         print('recent form', recent_form.enrich_recent_form(payload, previous, fetch_json))
-        print('standings ranks', recent_form.enrich_standings_ranks(payload, fetch_json, fetch_text))
         print('match status', recent_form.refresh_match_status(payload, fetch_json))
         print('confirmed lineups', recent_form.enrich_confirmed_lineups(payload, fetch_json))
         print('KBO recent form', recent_form.enrich_kbo_form(
@@ -1923,6 +1922,7 @@ def main():
                                   {'leId': 1, 'srId': '0,1,3,4,5,6,7,8,9', 'date': day},
                                   f'https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate={day}').get('game', []),
             fetch_text))
+        print('standings ranks', recent_form.enrich_standings_ranks(payload, fetch_json, fetch_text))
     except Exception as error:
         print('recent form unavailable:', error)
     share_known_team_logos(payload)

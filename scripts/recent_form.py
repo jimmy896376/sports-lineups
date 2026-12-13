@@ -907,6 +907,90 @@ def _kovo_ranks_from_schedule(fetch_json):
     return ranks
 
 
+def _khl_ranks_from_tables(fetch_json, now=None):
+    """Read official KHL regular-season conference ranks ('서부 1위', '동부 1위', ...) from KHL mobile API."""
+    today = (now or datetime.now(ZoneInfo('Asia/Seoul'))).date()
+    season = f'{today.year}/{today.year + 1}' if today.month >= 7 else f'{today.year - 1}/{today.year}'
+    tables = fetch_json('https://khl.api.webcaster.pro/api/khl_mobile/tables_v2.json?locale=en')
+    stage = next(
+        (st for yr in (tables if isinstance(tables, list) else []) if yr.get('season') == season
+         for st in (yr.get('stages') or []) if st.get('type') == 'regular'),
+        None,
+    )
+    if not stage:
+        return {}
+    conf_counts = {'west': 0, 'east': 0}
+    ranks = {}
+    for idx, row in enumerate(stage.get('regular') or [], start=1):
+        name = str(row.get('name') or '').strip()
+        if not name:
+            continue
+        ckey = str(row.get('conference_key') or '').strip().lower()
+        if ckey in conf_counts:
+            conf_counts[ckey] += 1
+            prefix = '서부 ' if ckey == 'west' else '동부 '
+            ranks[name] = f'{prefix}{conf_counts[ckey]}위'
+        else:
+            ranks[name] = f'{idx}위'
+    return ranks
+
+
+def _wkbl_ranks_from_ajax_html(page):
+    """Parse official WKBL ajax_team_rank.asp table rows into {team_name: 'N위'}."""
+    import html as _html
+    ranks = {}
+    for row in re.findall(r'<tr[^>]*>(.*?)</tr>', page or '', re.S):
+        cells = re.findall(r'<td[^>]*>(.*?)</td>', row, re.S)
+        if len(cells) < 2:
+            continue
+        num_txt = _html.unescape(re.sub(r'<[^>]+>', '', cells[0])).strip()
+        if not num_txt.isdigit():
+            continue
+        num = int(num_txt)
+        m_kr = re.search(r'data-kr="([^"]+)"', cells[1])
+        team = _html.unescape(m_kr.group(1) if m_kr else re.sub(r'<[^>]+>', '', cells[1])).strip()
+        if team and 1 <= num <= 20:
+            ranks[team] = f'{num}위'
+    return ranks
+
+
+def _wkbl_ranks_from_official(fetch_text):
+    """Fetch current-season official WKBL team standings via wkbl.or.kr AJAX endpoint."""
+    import urllib.parse
+    import urllib.request
+    landing = fetch_text('https://www.wkbl.or.kr/game/team_rank.asp')
+    m = re.search(r"fnTeamRank\(\s*'([^']+)'", landing or '')
+    if not m:
+        return {}
+    body = urllib.parse.urlencode({'season_gu': m.group(1), 'gun': '1'}).encode('utf-8')
+    req = urllib.request.Request(
+        'https://www.wkbl.or.kr/game/ajax/ajax_team_rank.asp',
+        data=body,
+        headers={
+            'User-Agent': 'Mozilla/5.0',
+            'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8',
+            'Referer': 'https://www.wkbl.or.kr/game/team_rank.asp',
+            'X-Requested-With': 'XMLHttpRequest',
+        },
+    )
+    with urllib.request.urlopen(req, timeout=15) as resp:
+        ajax_html = resp.read().decode('utf-8', 'ignore')
+    return _wkbl_ranks_from_ajax_html(ajax_html)
+
+
+def _kbo_ranks_from_html(html_text):
+    """Read official daily team rank ('1위'..'10위') from KBO TeamRankDaily.aspx."""
+    parser = _KboRows()
+    parser.feed(html_text or '')
+    ranks = {}
+    for row in parser.rows:
+        if len(row) >= 5 and row[0].isdigit() and row[1] and row[3].isdigit() and row[4].isdigit():
+            num = int(row[0])
+            if 1 <= num <= 20:
+                ranks[row[1].strip()] = f'{num}위'
+    return ranks
+
+
 def enrich_standings_ranks(payload, fetch_json, fetch_text=None, log=print):
     """Attach official current-season league standing ('1위', '동부 3위', etc.) to every team across all sports."""
     stats = {'leagues': 0, 'teams': 0, 'failed': 0}
@@ -944,6 +1028,7 @@ def enrich_standings_ranks(payload, fetch_json, fetch_text=None, log=print):
             return
         stats['leagues'] += 1
         norm_map = {str(k).strip(): v for k, v in rank_map.items() if k and v}
+        compact_map = {re.sub(r'\s+', '', k): v for k, v in norm_map.items()}
         for entry in domestic.get(league_key) or []:
             pred = entry.get('prediction') or {}
             names = pred.get('names') or pred.get('teams') or {}
@@ -951,10 +1036,11 @@ def enrich_standings_ranks(payload, fetch_json, fetch_text=None, log=print):
                 tname = str(names.get(side) or '').strip()
                 if not tname:
                     continue
-                hit = norm_map.get(tname)
+                tcompact = re.sub(r'\s+', '', tname)
+                hit = norm_map.get(tname) or compact_map.get(tcompact)
                 if not hit:
-                    for rk_name, rk_val in norm_map.items():
-                        if len(rk_name) >= 2 and (rk_name in tname or tname in rk_name):
+                    for rk_name, rk_val in compact_map.items():
+                        if len(rk_name) >= 2 and (rk_name in tcompact or tcompact in rk_name):
                             hit = rk_val
                             break
                 if hit:
@@ -1013,16 +1099,38 @@ def enrich_standings_ranks(payload, fetch_json, fetch_text=None, log=print):
             stats['failed'] += 1
             log('standings rank', kl_key, 'unavailable:', error)
 
-    # 5) Scorebase standings for WKBL, KBO, NPB, KHL (when fetch_text is provided)
-    if fetch_text:
-        for dom_key, sb_code in (('wkbl', 'WKBL'), ('kbo', 'KBO'), ('npb', 'NPB'), ('khl', 'KHL')):
-            if not domestic.get(dom_key):
-                continue
-            try:
-                page = fetch_text(f'https://www.xn--hy1bm7m1yevrd8pq.kr/leagues/{sb_code}')
-                _apply_domestic_map(dom_key, _scorebase_ranks_from_html(page))
-            except Exception as error:
-                stats['failed'] += 1
-                log('standings rank', dom_key, 'unavailable:', error)
+    # 5) KHL official mobile standings API (East/West conference ranks)
+    if domestic.get('khl'):
+        try:
+            _apply_domestic_map('khl', _khl_ranks_from_tables(fetch_json))
+        except Exception as error:
+            stats['failed'] += 1
+            log('standings rank khl unavailable:', error)
+
+    # 6) WKBL official team rank AJAX endpoint
+    if domestic.get('wkbl') and fetch_text:
+        try:
+            _apply_domestic_map('wkbl', _wkbl_ranks_from_official(fetch_text))
+        except Exception as error:
+            stats['failed'] += 1
+            log('standings rank wkbl unavailable:', error)
+
+    # 7) KBO official daily team rank page
+    if domestic.get('kbo') and fetch_text:
+        try:
+            page = fetch_text('https://www.koreabaseball.com/Record/TeamRank/TeamRankDaily.aspx')
+            _apply_domestic_map('kbo', _kbo_ranks_from_html(page))
+        except Exception as error:
+            stats['failed'] += 1
+            log('standings rank kbo unavailable:', error)
+
+    # 8) NPB via Scorebase standings (when active)
+    if domestic.get('npb') and fetch_text:
+        try:
+            page = fetch_text('https://www.scorebase.kr/leagues/NPB')
+            _apply_domestic_map('npb', _scorebase_ranks_from_html(page))
+        except Exception as error:
+            stats['failed'] += 1
+            log('standings rank npb unavailable:', error)
 
     return stats

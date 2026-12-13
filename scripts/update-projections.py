@@ -1914,6 +1914,7 @@ def main():
         recent_form = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(recent_form)
         print('recent form', recent_form.enrich_recent_form(payload, previous, fetch_json))
+        print('standings ranks', recent_form.enrich_standings_ranks(payload, fetch_json, fetch_text))
         print('match status', recent_form.refresh_match_status(payload, fetch_json))
         print('confirmed lineups', recent_form.enrich_confirmed_lineups(payload, fetch_json))
         print('KBO recent form', recent_form.enrich_kbo_form(

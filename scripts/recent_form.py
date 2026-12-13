@@ -781,3 +781,248 @@ def enrich_confirmed_lineups(payload, fetch_json, now=None, log=print):
             if statuses.get('home') == 'confirmed' and statuses.get('away') == 'confirmed':
                 item['note'] = ''
     return {'checked': checked, 'upgraded': upgraded}
+
+
+def _short_group_prefix(league, group_name):
+    """Map ESPN conference/league group name to a short Korean prefix for multi-conference leagues."""
+    if league not in ('nba', 'wnba', 'nhl', 'mls', 'mlb'):
+        return ''
+    name = str(group_name or '').strip()
+    low = name.lower()
+    if 'eastern' in low or 'east' == low:
+        return '동부 '
+    if 'western' in low or 'west' == low:
+        return '서부 '
+    if 'american league' in low or low == 'al':
+        return 'AL '
+    if 'national league' in low or low == 'nl':
+        return 'NL '
+    return ''
+
+
+def _collect_espn_standing_entries(node, league, prefix=''):
+    """Flatten ESPN standings tree into (team_dict, rank_label) pairs."""
+    out = []
+    if not isinstance(node, dict):
+        return out
+    cur_prefix = _short_group_prefix(league, node.get('name') or node.get('abbreviation')) or prefix
+    entries = (node.get('standings') or {}).get('entries') or []
+    if entries:
+        # Sort entries by explicit rank/playoffSeed when present; otherwise keep ESPN order.
+        def _rank_num(entry):
+            for stat_name in ('rank', 'playoffSeed', 'seed'):
+                for s in entry.get('stats') or []:
+                    if s.get('name') == stat_name:
+                        try:
+                            val = int(float(s.get('value') if s.get('value') is not None else s.get('displayValue')))
+                            if 1 <= val <= 99:
+                                return val
+                        except (TypeError, ValueError):
+                            pass
+            return None
+        for idx, entry in enumerate(entries, start=1):
+            team = entry.get('team') or {}
+            num = _rank_num(entry) or idx
+            out.append((team, f'{cur_prefix}{num}위'))
+    for child in node.get('children') or []:
+        out.extend(_collect_espn_standing_entries(child, league, cur_prefix))
+    return out
+
+
+def _scorebase_ranks_from_html(page):
+    """Extract team -> 'N위' map from a Scorebase league standings table."""
+    import html as _html
+    table = re.search(r'팀 통계</h2>.*?<table[^>]*>(.*?)</table>', page or '', re.S)
+    if not table:
+        return {}
+    rows = re.findall(r'<tr[^>]*>(.*?)</tr>', table.group(1), re.S)
+    ranks = {}
+    for pos, row in enumerate(rows[1:], start=1):
+        name = re.search(r'<a\b[^>]*>(.*?)</a>', row, re.S)
+        if not name:
+            continue
+        raw = _html.unescape(re.sub(r'<[^>]+>', '', name.group(1))).strip()
+        m_num = re.match(r'^(\d+)\s*(.+)$', raw)
+        num = int(m_num.group(1)) if m_num else pos
+        team = (m_num.group(2) if m_num else raw).strip()
+        if team and 1 <= num <= 99:
+            ranks[team] = f'{num}위'
+    return ranks
+
+
+def _kovo_ranks_from_schedule(fetch_json):
+    """Compute official V-League men/women standings ('1위'..'7위') from KOVO regular-season results."""
+    now = datetime.now(ZoneInfo('Asia/Seoul'))
+    season_year = now.year if now.month >= 7 else now.year - 1
+    season_payload = fetch_json('https://user-api.kovo.co.kr/stat/season-list?gcode=001')
+    season = next((item for item in (season_payload.get('payload') or [])
+                   if str(item.get('ryear') or '').startswith(f'{season_year}-')), None)
+    if not season:
+        return {}
+    schedule = fetch_json(
+        f"https://user-api.kovo.co.kr/stat/game-schedule?gcode=001&seasonCode={season['seasonCode']}&leagueCode=201"
+    )
+    men_keys = ('대한항공', '삼성화재', 'KB손해보험', '현대캐피탈', '한국전력', 'OK저축은행', '우리카드')
+    women_keys = ('현대건설', '한국도로공사', '정관장', '흥국생명', 'GS칼텍스', 'IBK기업은행', 'SOOP', '페퍼저축은행')
+    def _canon(name):
+        t = str(name or '').strip()
+        for k in men_keys + women_keys:
+            if k in t:
+                return '페퍼저축은행' if k == 'SOOP' else k
+        return t
+    stats_by_div = {'men': {}, 'women': {}}
+    for row in (schedule.get('payload') or {}).get('content') or []:
+        if row.get('result') not in ('W', 'L'):
+            continue
+        try:
+            hs, as_ = int(row['hspoint']), int(row['aspoint'])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if hs == as_:
+            continue
+        h, a = _canon(row.get('hname')), _canon(row.get('aname'))
+        div = 'men' if h in men_keys else ('women' if h in women_keys or h == '페퍼저축은행' else '')
+        if not div:
+            continue
+        bucket = stats_by_div[div]
+        for team, own, opp in ((h, hs, as_), (a, as_, hs)):
+            rec = bucket.setdefault(team, {'pts': 0, 'w': 0, 'sw': 0, 'sl': 0})
+            rec['sw'] += own
+            rec['sl'] += opp
+            if own > opp:
+                rec['w'] += 1
+                rec['pts'] += 3 if opp <= 1 else 2
+            elif own == 2:
+                rec['pts'] += 1
+    ranks = {}
+    for div, bucket in stats_by_div.items():
+        ordered = sorted(
+            bucket.items(),
+            key=lambda kv: (-kv[1]['pts'], -kv[1]['w'], -(kv[1]['sw'] / max(1, kv[1]['sl'])), kv[0]),
+        )
+        for idx, (team, _) in enumerate(ordered, start=1):
+            ranks[team] = f'{idx}위'
+            if team == '페퍼저축은행':
+                ranks['SOOP'] = f'{idx}위'
+    return ranks
+
+
+def enrich_standings_ranks(payload, fetch_json, fetch_text=None, log=print):
+    """Attach official current-season league standing ('1위', '동부 3위', etc.) to every team across all sports."""
+    stats = {'leagues': 0, 'teams': 0, 'failed': 0}
+
+    # 1) ESPN leagues (football, basketball, baseball, hockey) — 1 standings call per active league
+    espn_leagues = sorted({
+        item.get('league') for item in payload.get('items', [])
+        if item.get('league') in ESPN_PATHS
+    })
+    for league in espn_leagues:
+        path = ESPN_PATHS[league]
+        try:
+            data = fetch_json(f'https://site.web.api.espn.com/apis/v2/sports/{path}/standings')
+            pairs = _collect_espn_standing_entries(data, league)
+            if not pairs:
+                continue
+            stats['leagues'] += 1
+            for item in payload.get('items', []):
+                if item.get('league') != league:
+                    continue
+                for side in ('home', 'away'):
+                    matched = [rank_lbl for team_dict, rank_lbl in pairs
+                               if side_matches(item, side, {'team': team_dict})]
+                    if len(matched) == 1:
+                        item.setdefault('records', {}).setdefault(side, {})['rank'] = matched[0]
+                        stats['teams'] += 1
+        except Exception as error:
+            stats['failed'] += 1
+            log('standings rank', league, 'unavailable:', error)
+
+    domestic = payload.get('domestic') or {}
+
+    def _apply_domestic_map(league_key, rank_map):
+        if not rank_map:
+            return
+        stats['leagues'] += 1
+        norm_map = {str(k).strip(): v for k, v in rank_map.items() if k and v}
+        for entry in domestic.get(league_key) or []:
+            pred = entry.get('prediction') or {}
+            names = pred.get('names') or pred.get('teams') or {}
+            for side in ('home', 'away'):
+                tname = str(names.get(side) or '').strip()
+                if not tname:
+                    continue
+                hit = norm_map.get(tname)
+                if not hit:
+                    for rk_name, rk_val in norm_map.items():
+                        if len(rk_name) >= 2 and (rk_name in tname or tname in rk_name):
+                            hit = rk_val
+                            break
+                if hit:
+                    pred.setdefault('records', {}).setdefault(side, {})['rank'] = hit
+                    stats['teams'] += 1
+
+    # 2) KBL official ranking API
+    if domestic.get('kbl'):
+        try:
+            import urllib.request
+            req = urllib.request.Request('https://api.kbl.or.kr/league/rank/team', headers={
+                'User-Agent': 'Mozilla/5.0', 'Origin': 'https://kbl.or.kr', 'Channel': 'WEB',
+                'TeamCode': 'XX', 'lang': 'ko', 'X-Requested-With': 'XMLHttpRequest'})
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                import json as _json
+                rows = _json.load(resp)
+            kbl_map = {}
+            for idx, row in enumerate(rows if isinstance(rows, list) else [], start=1):
+                name = str(row.get('tname') or '').strip()
+                rnum = row.get('rank') or row.get('ranking') or idx
+                try:
+                    rnum = int(rnum)
+                except (TypeError, ValueError):
+                    rnum = idx
+                if name and 1 <= rnum <= 20:
+                    kbl_map[name] = f'{rnum}위'
+            _apply_domestic_map('kbl', kbl_map)
+        except Exception as error:
+            stats['failed'] += 1
+            log('standings rank kbl unavailable:', error)
+
+    # 3) KOVO V-League (men & women) official regular-season schedule standings
+    if domestic.get('kovo'):
+        try:
+            _apply_domestic_map('kovo', _kovo_ranks_from_schedule(fetch_json))
+        except Exception as error:
+            stats['failed'] += 1
+            log('standings rank kovo unavailable:', error)
+
+    # 4) K League 1 & 2 via FotMob official table
+    for kl_key, fotmob_id in (('kleague1', 9080), ('kleague2', 9116)):
+        if not domestic.get(kl_key):
+            continue
+        try:
+            fm = fetch_json(f'https://www.fotmob.com/api/leagues?id={fotmob_id}')
+            tables = fm.get('table') or []
+            rows = (((tables[0].get('data') or {}).get('table') or {}).get('all') or []) if tables else []
+            kl_map = {}
+            for idx, r in enumerate(rows, start=1):
+                name = str(r.get('name') or r.get('shortName') or '').strip()
+                num = r.get('idx') or idx
+                if name and isinstance(num, int) and 1 <= num <= 30:
+                    kl_map[name] = f'{num}위'
+            _apply_domestic_map(kl_key, kl_map)
+        except Exception as error:
+            stats['failed'] += 1
+            log('standings rank', kl_key, 'unavailable:', error)
+
+    # 5) Scorebase standings for WKBL, KBO, NPB, KHL (when fetch_text is provided)
+    if fetch_text:
+        for dom_key, sb_code in (('wkbl', 'WKBL'), ('kbo', 'KBO'), ('npb', 'NPB'), ('khl', 'KHL')):
+            if not domestic.get(dom_key):
+                continue
+            try:
+                page = fetch_text(f'https://www.xn--hy1bm7m1yevrd8pq.kr/leagues/{sb_code}')
+                _apply_domestic_map(dom_key, _scorebase_ranks_from_html(page))
+            except Exception as error:
+                stats['failed'] += 1
+                log('standings rank', dom_key, 'unavailable:', error)
+
+    return stats

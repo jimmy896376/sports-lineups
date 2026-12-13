@@ -48,7 +48,7 @@ def parse_kbl_results(payload, start, now, checked_at):
             continue
         event_id = str(match.get('gmkey') or match.get('gameId') or '')
         date = re.sub(r'[^0-9]', '', str(match.get('gameDate') or ''))[:8]
-        time = re.sub(r'[^0-9]', '', str(match.get('gameTime') or match.get('startTime') or ''))[:4].ljust(4, '0')
+        time = re.sub(r'[^0-9]', '', str(match.get('gameStart') or match.get('startTime') or match.get('gameTime') or ''))[:4].ljust(4, '0')
         try:
             kickoff = datetime.strptime(date + time, '%Y%m%d%H%M').replace(tzinfo=ZoneInfo('Asia/Seoul')).astimezone(timezone.utc)
             home_score, away_score = int(match['scoreH']), int(match['scoreA'])

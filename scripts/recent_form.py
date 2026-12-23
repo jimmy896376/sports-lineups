@@ -40,7 +40,8 @@ ESPN_PATHS = {
     'uefa_nl': 'soccer/uefa.nations', 'intl_friendly': 'soccer/fifa.friendly',
     'fifa_world': 'soccer/fifa.world', 'afc_asian_cup': 'soccer/afc.asian.cup',
     'caf_nations': 'soccer/caf.nations', 'uefa_euro': 'soccer/uefa.euro',
-    'uefa_u21': 'soccer/uefa.euro_u21',
+    'uefa_u21': 'soccer/uefa.euro_u21', 'super_lig': 'soccer/tur.1',
+    'brasileirao': 'soccer/bra.1',
 }
 REFRESH_SECONDS = 3 * 3600      # form and records only change after a game; 3 hours keeps calls low
 KEEP_STALE_SECONDS = 12 * 3600  # if ESPN fails, previous values younger than this are kept (they were read, not guessed)

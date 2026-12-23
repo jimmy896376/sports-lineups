@@ -172,14 +172,84 @@ def parse_wkbl_schedule(page, year_month, start, now, checked_at):
     return results
 
 
+ESPN_LEAGUE_ALIASES = {
+    'afcon': 'caf_nations',
+    'liga_mx': 'ligamx',
+    'spl': 'scottish',
+}
+CORE_ESPN_LEAGUES = {
+    'nba', 'wnba', 'mlb', 'nhl',
+    'epl', 'championship', 'laliga', 'bundesliga', 'seriea', 'ligue1',
+    'eredivisie', 'jupiler', 'primeira', 'scottish', 'j1', 'mls', 'ligamx',
+    'ucl', 'uel', 'uecl', 'acle', 'fa_cup', 'efl_cup',
+    'copa_del_rey', 'dfb_pokal', 'coppa_italia', 'coupe_de_france', 'caf_nations',
+}
+
+
+def parse_espn_event(event, league, start, now):
+    """Convert one completed/cancelled/postponed ESPN scoreboard event into a verified result row."""
+    competition = (event.get('competitions') or [{}])[0]
+    status = competition.get('status', {}).get('type', {})
+    name = str(status.get('name') or '').upper()
+    state = 'postponed' if 'POSTPON' in name else 'cancelled' if 'CANCEL' in name else 'final' if status.get('completed') else ''
+    if not state:
+        return None
+    kickoff = str(event.get('date') or '')
+    try:
+        played = datetime.fromisoformat(kickoff.replace('Z', '+00:00'))
+    except ValueError:
+        return None
+    if not start <= played <= now:
+        return None
+    competitors = competition.get('competitors', [])
+    home = next((team for team in competitors if team.get('homeAway') == 'home'), None)
+    away = next((team for team in competitors if team.get('homeAway') == 'away'), None)
+    if not home or not away:
+        return None
+    home_logo = str((home.get('team') or {}).get('logo') or '').strip()
+    away_logo = str((away.get('team') or {}).get('logo') or '').strip()
+    row = {'eventId': str(event.get('id') or ''), 'league': league, 'kickoff': kickoff,
+           'status': state, 'homeId': str(home.get('id') or (home.get('team') or {}).get('id') or ''),
+           'awayId': str(away.get('id') or (away.get('team') or {}).get('id') or ''),
+           'homeName': str((home.get('team') or {}).get('displayName') or ''),
+           'awayName': str((away.get('team') or {}).get('displayName') or ''),
+           'checkedAt': now.isoformat(), 'note': ''}
+    if home_logo.startswith('https://'):
+        row['homeLogo'] = home_logo
+    if away_logo.startswith('https://'):
+        row['awayLogo'] = away_logo
+    if state == 'final':
+        try:
+            hs, aws = int(home['score']), int(away['score'])
+        except (KeyError, TypeError, ValueError):
+            return None
+        row.update(homeScore=hs, awayScore=aws)
+        winner = next((team for team in competitors if team.get('winner') is True), None)
+        if winner:
+            row['winner'] = 'home' if winner.get('homeAway') == 'home' else 'away'
+        elif hs == aws and 'PENALT' not in name and 'SHOOTOUT' not in name:
+            row['winner'] = 'draw'
+        else:
+            return None
+    return row if row['eventId'] else None
+
+
 def main():
     now = datetime.now(timezone.utc)
     start = now - timedelta(days=3)
     feed = json.loads((ROOT / 'dist/nude-feed.json').read_text())
     previous_path = ROOT / 'dist/results.json'
     previous = json.loads(previous_path.read_text()) if previous_path.exists() else {'items': []}
-    leagues = {str(match.get('league')) for match in feed.get('matches', []) if match.get('league') in ESPN_PATHS}
-    leagues.update(str(item.get('league')) for item in previous.get('items', []) if item.get('league') in ESPN_PATHS)
+    active_leagues = set()
+    for match in feed.get('matches', []):
+        lg = ESPN_LEAGUE_ALIASES.get(str(match.get('league') or ''), str(match.get('league') or ''))
+        if lg in ESPN_PATHS:
+            active_leagues.add(lg)
+    for item in previous.get('items', []):
+        lg = ESPN_LEAGUE_ALIASES.get(str(item.get('league') or ''), str(item.get('league') or ''))
+        if lg in ESPN_PATHS:
+            active_leagues.add(lg)
+    leagues = active_leagues | (CORE_ESPN_LEAGUES & set(ESPN_PATHS))
     dates = [(now.date() - timedelta(days=offset)).strftime('%Y%m%d') for offset in range(4)]
     supported = set(ESPN_PATHS) | {'kbl', 'khl', 'v_league', 'v_league_w', 'wkbl', 'kleague1', 'kleague2'}
     items = {str(item.get('eventId')): item for item in previous.get('items', [])
@@ -187,7 +257,8 @@ def main():
              start <= datetime.fromisoformat(item['kickoff'].replace('Z', '+00:00')) <= now}
     for league in sorted(leagues):
         path = ESPN_PATHS[league]
-        for day in dates:
+        league_dates = dates if league in active_leagues else dates[:2]
+        for day in league_dates:
             url = BASE + path + '/scoreboard?' + urllib.parse.urlencode({'dates': day, 'limit': 500})
             try:
                 events = fetch(url).get('events', [])
@@ -195,50 +266,8 @@ def main():
                 print(f'ESPN results unavailable: {league} {day}: {error}')
                 continue
             for event in events:
-                competition = (event.get('competitions') or [{}])[0]
-                status = competition.get('status', {}).get('type', {})
-                name = str(status.get('name') or '').upper()
-                state = 'postponed' if 'POSTPON' in name else 'cancelled' if 'CANCEL' in name else 'final' if status.get('completed') else ''
-                if not state:
-                    continue
-                kickoff = str(event.get('date') or '')
-                try:
-                    played = datetime.fromisoformat(kickoff.replace('Z', '+00:00'))
-                except ValueError:
-                    continue
-                if not start <= played <= now:
-                    continue
-                competitors = competition.get('competitors', [])
-                home = next((team for team in competitors if team.get('homeAway') == 'home'), None)
-                away = next((team for team in competitors if team.get('homeAway') == 'away'), None)
-                if not home or not away:
-                    continue
-                home_logo = str((home.get('team') or {}).get('logo') or '').strip()
-                away_logo = str((away.get('team') or {}).get('logo') or '').strip()
-                row = {'eventId': str(event.get('id') or ''), 'league': league, 'kickoff': kickoff,
-                       'status': state, 'homeId': str(home.get('id') or (home.get('team') or {}).get('id') or ''),
-                       'awayId': str(away.get('id') or (away.get('team') or {}).get('id') or ''),
-                       'homeName': str((home.get('team') or {}).get('displayName') or ''),
-                       'awayName': str((away.get('team') or {}).get('displayName') or ''),
-                       'checkedAt': now.isoformat(), 'note': ''}
-                if home_logo.startswith('https://'):
-                    row['homeLogo'] = home_logo
-                if away_logo.startswith('https://'):
-                    row['awayLogo'] = away_logo
-                if state == 'final':
-                    try:
-                        hs, aws = int(home['score']), int(away['score'])
-                    except (KeyError, TypeError, ValueError):
-                        continue
-                    row.update(homeScore=hs, awayScore=aws)
-                    winner = next((team for team in competitors if team.get('winner') is True), None)
-                    if winner:
-                        row['winner'] = 'home' if winner.get('homeAway') == 'home' else 'away'
-                    elif hs == aws and league not in ('ucl', 'uel'):
-                        row['winner'] = 'draw'
-                    else:
-                        continue
-                if row['eventId']:
+                row = parse_espn_event(event, league, start, now)
+                if row:
                     items[row['eventId']] = row
     # KBL's official API returns match ID, game date and final scores together.
     kst = ZoneInfo('Asia/Seoul')

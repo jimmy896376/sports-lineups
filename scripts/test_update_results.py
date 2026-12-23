@@ -73,5 +73,38 @@ class KovoResults(TestCase):
         self.assertEqual((rows[1]['homeScore'], rows[1]['awayScore'], rows[1]['league']), (2, 3, 'v_league_w'))
 
 
+class EspnResults(TestCase):
+    def test_ucl_league_phase_draw_is_recorded_while_unsettled_shootout_is_skipped(self):
+        start = datetime(2026, 12, 9, tzinfo=timezone.utc)
+        now = datetime(2026, 12, 11, tzinfo=timezone.utc)
+        draw_event = {
+            'id': '401800001',
+            'date': '2026-12-10T20:00Z',
+            'competitions': [{
+                'status': {'type': {'name': 'STATUS_FULL_TIME', 'completed': True}},
+                'competitors': [
+                    {'homeAway': 'home', 'score': '2', 'team': {'id': '1', 'displayName': 'Arsenal'}},
+                    {'homeAway': 'away', 'score': '2', 'team': {'id': '2', 'displayName': 'Bayern Munich'}},
+                ],
+            }],
+        }
+        row = module.parse_espn_event(draw_event, 'ucl', start, now)
+        self.assertIsNotNone(row)
+        self.assertEqual((row['homeScore'], row['awayScore'], row['winner']), (2, 2, 'draw'))
+
+        pen_missing_winner = {
+            'id': '401800002',
+            'date': '2026-12-10T20:00Z',
+            'competitions': [{
+                'status': {'type': {'name': 'STATUS_FINAL_PENALTIES', 'completed': True}},
+                'competitors': [
+                    {'homeAway': 'home', 'score': '1', 'team': {'id': '1', 'displayName': 'Arsenal'}},
+                    {'homeAway': 'away', 'score': '1', 'team': {'id': '2', 'displayName': 'Bayern Munich'}},
+                ],
+            }],
+        }
+        self.assertIsNone(module.parse_espn_event(pen_missing_winner, 'ucl', start, now))
+
+
 if __name__ == '__main__':
     main()

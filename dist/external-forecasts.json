@@ -1,44 +1,82 @@
 {
   "schemaVersion": 1,
-  "asOf": "2027-01-01T08:05:24.061935+00:00",
-  "windowStart": "2027-01-01T00:00:00+09:00",
-  "windowEnd": "2027-01-06T00:00:00+09:00",
+  "asOf": "2027-01-01T16:41:25.630943+00:00",
+  "windowStart": "2027-01-02T00:00:00+09:00",
+  "windowEnd": "2027-01-07T00:00:00+09:00",
   "items": [
     {
       "league": "nba",
-      "eventId": "401910238",
-      "kickoff": "2027-01-02T01:00Z",
-      "homeId": "15",
-      "awayId": "20",
-      "homeName": "Milwaukee Bucks",
-      "awayName": "Philadelphia 76ers",
+      "eventId": "401910236",
+      "kickoff": "2027-01-02T09:30:00+09:00",
+      "homeId": "DET",
+      "awayId": "ORL",
+      "homeName": "디트로이트 피스턴스",
+      "awayName": "올랜도 매직",
       "values": {
-        "home": 17.2,
-        "away": 82.8,
-        "draw": 0
+        "home": 67.0,
+        "away": 33.0,
+        "draw": 0.0
       },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910238",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "provider": "Scorebase",
+      "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NBA&days=7&limit=100",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401910239",
+      "kickoff": "2027-01-02T10:30:00+09:00",
+      "homeId": "HOU",
+      "awayId": "DAL",
+      "homeName": "휴스턴 로키츠",
+      "awayName": "댈러스 매버릭스",
+      "values": {
+        "home": 62.0,
+        "away": 38.0,
+        "draw": 0.0
+      },
+      "provider": "Scorebase",
+      "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NBA&days=7&limit=100",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401910240",
+      "kickoff": "2027-01-02T11:30:00+09:00",
+      "homeId": "UTA",
+      "awayId": "BOS",
+      "homeName": "유타 재즈",
+      "awayName": "보스턴 셀틱스",
+      "values": {
+        "home": 12.0,
+        "away": 88.0,
+        "draw": 0.0
+      },
+      "provider": "Scorebase",
+      "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NBA&days=7&limit=100",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
     {
       "league": "nba",
       "eventId": "401910235",
-      "kickoff": "2027-01-01T22:00Z",
-      "homeId": "27",
-      "awayId": "24",
-      "homeName": "Washington Wizards",
-      "awayName": "San Antonio Spurs",
+      "kickoff": "2027-01-02T07:00:00+09:00",
+      "homeId": "WAS",
+      "awayId": "SAS",
+      "homeName": "워싱턴 위저즈",
+      "awayName": "샌안토니오 스퍼스",
       "values": {
-        "home": 12.1,
-        "away": 87.9,
-        "draw": 0
+        "home": 12.0,
+        "away": 88.0,
+        "draw": 0.0
       },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910235",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "provider": "Scorebase",
+      "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NBA&days=7&limit=100",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -51,412 +89,13 @@
       "homeName": "Toronto Raptors",
       "awayName": "LA Clippers",
       "values": {
-        "home": 62.5,
-        "away": 37.5,
+        "home": 61.8,
+        "away": 38.2,
         "draw": 0
       },
       "provider": "ESPN",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910237",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "nba",
-      "eventId": "401910239",
-      "kickoff": "2027-01-02T01:30Z",
-      "homeId": "10",
-      "awayId": "6",
-      "homeName": "Houston Rockets",
-      "awayName": "Dallas Mavericks",
-      "values": {
-        "home": 77.8,
-        "away": 22.2,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910239",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "nba",
-      "eventId": "401910236",
-      "kickoff": "2027-01-02T00:30Z",
-      "homeId": "8",
-      "awayId": "19",
-      "homeName": "Detroit Pistons",
-      "awayName": "Orlando Magic",
-      "values": {
-        "home": 77.0,
-        "away": 23.0,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910236",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "nba",
-      "eventId": "401910240",
-      "kickoff": "2027-01-02T02:30Z",
-      "homeId": "26",
-      "awayId": "2",
-      "homeName": "Utah Jazz",
-      "awayName": "Boston Celtics",
-      "values": {
-        "home": 20.8,
-        "away": 79.2,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910240",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "nba",
-      "eventId": "401910251",
-      "kickoff": "2027-01-03T22:00Z",
-      "homeId": "7",
-      "awayId": "8",
-      "homeName": "Denver Nuggets",
-      "awayName": "Detroit Pistons",
-      "values": {
-        "home": 43.8,
-        "away": 56.2,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910251",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "nba",
-      "eventId": "401910252",
-      "kickoff": "2027-01-03T22:30Z",
-      "homeId": "15",
-      "awayId": "30",
-      "homeName": "Milwaukee Bucks",
-      "awayName": "Charlotte Hornets",
-      "values": {
-        "home": 34.3,
-        "away": 65.7,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910252",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "nba",
-      "eventId": "401910253",
-      "kickoff": "2027-01-03T23:00Z",
-      "homeId": "19",
-      "awayId": "29",
-      "homeName": "Orlando Magic",
-      "awayName": "Memphis Grizzlies",
-      "values": {
-        "home": 46.8,
-        "away": 53.2,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910253",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "nba",
-      "eventId": "401910254",
-      "kickoff": "2027-01-04T00:00Z",
-      "homeId": "28",
-      "awayId": "13",
-      "homeName": "Toronto Raptors",
-      "awayName": "Los Angeles Lakers",
-      "values": {
-        "home": 31.4,
-        "away": 68.6,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910254",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "nba",
-      "eventId": "401910255",
-      "kickoff": "2027-01-04T00:00Z",
-      "homeId": "27",
-      "awayId": "12",
-      "homeName": "Washington Wizards",
-      "awayName": "LA Clippers",
-      "values": {
-        "home": 53.0,
-        "away": 47.0,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910255",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "nba",
-      "eventId": "401910256",
-      "kickoff": "2027-01-04T00:00Z",
-      "homeId": "10",
-      "awayId": "5",
-      "homeName": "Houston Rockets",
-      "awayName": "Cleveland Cavaliers",
-      "values": {
-        "home": 70.3,
-        "away": 29.7,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910256",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "nba",
-      "eventId": "401910241",
-      "kickoff": "2027-01-02T18:00Z",
-      "homeId": "30",
-      "awayId": "5",
-      "homeName": "Charlotte Hornets",
-      "awayName": "Cleveland Cavaliers",
-      "values": {
-        "home": 42.7,
-        "away": 57.3,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910241",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "nba",
-      "eventId": "401910242",
-      "kickoff": "2027-01-02T22:00Z",
-      "homeId": "7",
-      "awayId": "18",
-      "homeName": "Denver Nuggets",
-      "awayName": "New York Knicks",
-      "values": {
-        "home": 51.3,
-        "away": 48.7,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910242",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "nba",
-      "eventId": "401910258",
-      "kickoff": "2027-01-04T01:00Z",
-      "homeId": "25",
-      "awayId": "23",
-      "homeName": "Oklahoma City Thunder",
-      "awayName": "Sacramento Kings",
-      "values": {
-        "home": 90.2,
-        "away": 9.8,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910258",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "nba",
-      "eventId": "401910257",
-      "kickoff": "2027-01-04T00:00Z",
-      "homeId": "16",
-      "awayId": "24",
-      "homeName": "Minnesota Timberwolves",
-      "awayName": "San Antonio Spurs",
-      "values": {
-        "home": 35.8,
-        "away": 64.2,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910257",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "nba",
-      "eventId": "401910243",
-      "kickoff": "2027-01-03T00:00Z",
-      "homeId": "11",
-      "awayId": "16",
-      "homeName": "Indiana Pacers",
-      "awayName": "Minnesota Timberwolves",
-      "values": {
-        "home": 32.9,
-        "away": 67.1,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910243",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "nba",
-      "eventId": "401910244",
-      "kickoff": "2027-01-03T00:00Z",
-      "homeId": "3",
-      "awayId": "14",
-      "homeName": "New Orleans Pelicans",
-      "awayName": "Miami Heat",
-      "values": {
-        "home": 24.7,
-        "away": 75.3,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910244",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "nba",
-      "eventId": "401910246",
-      "kickoff": "2027-01-03T01:00Z",
-      "homeId": "4",
-      "awayId": "13",
-      "homeName": "Chicago Bulls",
-      "awayName": "Los Angeles Lakers",
-      "values": {
-        "home": 33.1,
-        "away": 66.9,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910246",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "nba",
-      "eventId": "401910247",
-      "kickoff": "2027-01-03T01:00Z",
-      "homeId": "25",
-      "awayId": "26",
-      "homeName": "Oklahoma City Thunder",
-      "awayName": "Utah Jazz",
-      "values": {
-        "home": 76.2,
-        "away": 23.8,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910247",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "nba",
-      "eventId": "401910248",
-      "kickoff": "2027-01-03T01:30Z",
-      "homeId": "9",
-      "awayId": "17",
-      "homeName": "Golden State Warriors",
-      "awayName": "Brooklyn Nets",
-      "values": {
-        "home": 60.2,
-        "away": 39.8,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910248",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "nba",
-      "eventId": "401910249",
-      "kickoff": "2027-01-03T02:00Z",
-      "homeId": "21",
-      "awayId": "23",
-      "homeName": "Phoenix Suns",
-      "awayName": "Sacramento Kings",
-      "values": {
-        "home": 84.3,
-        "away": 15.7,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910249",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "nba",
-      "eventId": "401910245",
-      "kickoff": "2027-01-03T00:30Z",
-      "homeId": "1",
-      "awayId": "6",
-      "homeName": "Atlanta Hawks",
-      "awayName": "Dallas Mavericks",
-      "values": {
-        "home": 64.6,
-        "away": 35.4,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910245",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "nba",
-      "eventId": "401910250",
-      "kickoff": "2027-01-03T03:00Z",
-      "homeId": "22",
-      "awayId": "2",
-      "homeName": "Portland Trail Blazers",
-      "awayName": "Boston Celtics",
-      "values": {
-        "home": 39.9,
-        "away": 60.1,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910250",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -469,70 +108,13 @@
       "homeName": "Indiana Pacers",
       "awayName": "Chicago Bulls",
       "values": {
-        "home": 58.2,
-        "away": 41.8,
+        "home": 58.1,
+        "away": 41.9,
         "draw": 0
       },
       "provider": "ESPN",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910259",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "nba",
-      "eventId": "401910262",
-      "kickoff": "2027-01-05T02:00Z",
-      "homeId": "21",
-      "awayId": "2",
-      "homeName": "Phoenix Suns",
-      "awayName": "Boston Celtics",
-      "values": {
-        "home": 27.0,
-        "away": 73.0,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910262",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "nba",
-      "eventId": "401910261",
-      "kickoff": "2027-01-05T01:00Z",
-      "homeId": "3",
-      "awayId": "6",
-      "homeName": "New Orleans Pelicans",
-      "awayName": "Dallas Mavericks",
-      "values": {
-        "home": 32.1,
-        "away": 67.9,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910261",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "nba",
-      "eventId": "401910264",
-      "kickoff": "2027-01-05T03:00Z",
-      "homeId": "22",
-      "awayId": "18",
-      "homeName": "Portland Trail Blazers",
-      "awayName": "New York Knicks",
-      "values": {
-        "home": 52.7,
-        "away": 47.3,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910264",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -545,13 +127,51 @@
       "homeName": "Philadelphia 76ers",
       "awayName": "Atlanta Hawks",
       "values": {
-        "home": 57.7,
-        "away": 42.3,
+        "home": 57.4,
+        "away": 42.6,
         "draw": 0
       },
       "provider": "ESPN",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910260",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401910261",
+      "kickoff": "2027-01-05T01:00Z",
+      "homeId": "3",
+      "awayId": "6",
+      "homeName": "New Orleans Pelicans",
+      "awayName": "Dallas Mavericks",
+      "values": {
+        "home": 32.7,
+        "away": 67.3,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910261",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401910238",
+      "kickoff": "2027-01-02T01:00Z",
+      "homeId": "15",
+      "awayId": "20",
+      "homeName": "Milwaukee Bucks",
+      "awayName": "Philadelphia 76ers",
+      "values": {
+        "home": 17.1,
+        "away": 82.9,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910238",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -570,26 +190,558 @@
       },
       "provider": "ESPN",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910263",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
     {
-      "league": "ncaam",
-      "eventId": "401911410",
-      "kickoff": "2027-01-04T23:00Z",
-      "homeId": "163",
-      "awayId": "219",
-      "homeName": "Princeton Tigers",
-      "awayName": "Pennsylvania Quakers",
+      "league": "nba",
+      "eventId": "401910262",
+      "kickoff": "2027-01-05T02:00Z",
+      "homeId": "21",
+      "awayId": "2",
+      "homeName": "Phoenix Suns",
+      "awayName": "Boston Celtics",
       "values": {
-        "home": 63.0,
-        "away": 37.0,
+        "home": 27.1,
+        "away": 72.9,
         "draw": 0
       },
       "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401911410",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910262",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401910264",
+      "kickoff": "2027-01-05T03:00Z",
+      "homeId": "22",
+      "awayId": "18",
+      "homeName": "Portland Trail Blazers",
+      "awayName": "New York Knicks",
+      "values": {
+        "home": 52.7,
+        "away": 47.3,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910264",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401910265",
+      "kickoff": "2027-01-06T00:00Z",
+      "homeId": "30",
+      "awayId": "1",
+      "homeName": "Charlotte Hornets",
+      "awayName": "Atlanta Hawks",
+      "values": {
+        "home": 47.0,
+        "away": 53.0,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910265",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401910266",
+      "kickoff": "2027-01-06T00:00Z",
+      "homeId": "5",
+      "awayId": "28",
+      "homeName": "Cleveland Cavaliers",
+      "awayName": "Toronto Raptors",
+      "values": {
+        "home": 71.0,
+        "away": 29.0,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910266",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401910267",
+      "kickoff": "2027-01-06T00:00Z",
+      "homeId": "19",
+      "awayId": "12",
+      "homeName": "Orlando Magic",
+      "awayName": "LA Clippers",
+      "values": {
+        "home": 75.5,
+        "away": 24.5,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910267",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401910269",
+      "kickoff": "2027-01-06T00:30Z",
+      "homeId": "14",
+      "awayId": "29",
+      "homeName": "Miami Heat",
+      "awayName": "Memphis Grizzlies",
+      "values": {
+        "home": 57.2,
+        "away": 42.8,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910269",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401910271",
+      "kickoff": "2027-01-06T01:00Z",
+      "homeId": "10",
+      "awayId": "16",
+      "homeName": "Houston Rockets",
+      "awayName": "Minnesota Timberwolves",
+      "values": {
+        "home": 60.0,
+        "away": 40.0,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910271",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401910272",
+      "kickoff": "2027-01-06T03:00Z",
+      "homeId": "7",
+      "awayId": "21",
+      "homeName": "Denver Nuggets",
+      "awayName": "Phoenix Suns",
+      "values": {
+        "home": 65.7,
+        "away": 34.3,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910272",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401910242",
+      "kickoff": "2027-01-02T22:00Z",
+      "homeId": "7",
+      "awayId": "18",
+      "homeName": "Denver Nuggets",
+      "awayName": "New York Knicks",
+      "values": {
+        "home": 51.3,
+        "away": 48.7,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910242",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401910241",
+      "kickoff": "2027-01-02T18:00Z",
+      "homeId": "30",
+      "awayId": "5",
+      "homeName": "Charlotte Hornets",
+      "awayName": "Cleveland Cavaliers",
+      "values": {
+        "home": 43.4,
+        "away": 56.6,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910241",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401910243",
+      "kickoff": "2027-01-03T00:00Z",
+      "homeId": "11",
+      "awayId": "16",
+      "homeName": "Indiana Pacers",
+      "awayName": "Minnesota Timberwolves",
+      "values": {
+        "home": 32.9,
+        "away": 67.1,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910243",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401910273",
+      "kickoff": "2027-01-06T03:00Z",
+      "homeId": "23",
+      "awayId": "8",
+      "homeName": "Sacramento Kings",
+      "awayName": "Detroit Pistons",
+      "values": {
+        "home": 12.0,
+        "away": 88.0,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910273",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401910245",
+      "kickoff": "2027-01-03T00:30Z",
+      "homeId": "1",
+      "awayId": "6",
+      "homeName": "Atlanta Hawks",
+      "awayName": "Dallas Mavericks",
+      "values": {
+        "home": 65.1,
+        "away": 34.9,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910245",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401910247",
+      "kickoff": "2027-01-03T01:00Z",
+      "homeId": "25",
+      "awayId": "26",
+      "homeName": "Oklahoma City Thunder",
+      "awayName": "Utah Jazz",
+      "values": {
+        "home": 76.5,
+        "away": 23.5,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910247",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401910244",
+      "kickoff": "2027-01-03T00:00Z",
+      "homeId": "3",
+      "awayId": "14",
+      "homeName": "New Orleans Pelicans",
+      "awayName": "Miami Heat",
+      "values": {
+        "home": 24.6,
+        "away": 75.4,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910244",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401910268",
+      "kickoff": "2027-01-06T00:00Z",
+      "homeId": "27",
+      "awayId": "13",
+      "homeName": "Washington Wizards",
+      "awayName": "Los Angeles Lakers",
+      "values": {
+        "home": 22.1,
+        "away": 77.9,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910268",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401910246",
+      "kickoff": "2027-01-03T01:00Z",
+      "homeId": "4",
+      "awayId": "13",
+      "homeName": "Chicago Bulls",
+      "awayName": "Los Angeles Lakers",
+      "values": {
+        "home": 34.0,
+        "away": 66.0,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910246",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401910270",
+      "kickoff": "2027-01-06T01:00Z",
+      "homeId": "4",
+      "awayId": "15",
+      "homeName": "Chicago Bulls",
+      "awayName": "Milwaukee Bucks",
+      "values": {
+        "home": 75.3,
+        "away": 24.7,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910270",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401910249",
+      "kickoff": "2027-01-03T02:00Z",
+      "homeId": "21",
+      "awayId": "23",
+      "homeName": "Phoenix Suns",
+      "awayName": "Sacramento Kings",
+      "values": {
+        "home": 84.6,
+        "away": 15.4,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910249",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401910248",
+      "kickoff": "2027-01-03T01:30Z",
+      "homeId": "9",
+      "awayId": "17",
+      "homeName": "Golden State Warriors",
+      "awayName": "Brooklyn Nets",
+      "values": {
+        "home": 60.6,
+        "away": 39.4,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910248",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401910250",
+      "kickoff": "2027-01-03T03:00Z",
+      "homeId": "22",
+      "awayId": "2",
+      "homeName": "Portland Trail Blazers",
+      "awayName": "Boston Celtics",
+      "values": {
+        "home": 40.1,
+        "away": 59.9,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910250",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401910251",
+      "kickoff": "2027-01-03T22:00Z",
+      "homeId": "7",
+      "awayId": "8",
+      "homeName": "Denver Nuggets",
+      "awayName": "Detroit Pistons",
+      "values": {
+        "home": 43.8,
+        "away": 56.2,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910251",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401910252",
+      "kickoff": "2027-01-03T22:30Z",
+      "homeId": "15",
+      "awayId": "30",
+      "homeName": "Milwaukee Bucks",
+      "awayName": "Charlotte Hornets",
+      "values": {
+        "home": 33.7,
+        "away": 66.3,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910252",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401910253",
+      "kickoff": "2027-01-03T23:00Z",
+      "homeId": "19",
+      "awayId": "29",
+      "homeName": "Orlando Magic",
+      "awayName": "Memphis Grizzlies",
+      "values": {
+        "home": 47.1,
+        "away": 52.9,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910253",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401910254",
+      "kickoff": "2027-01-04T00:00Z",
+      "homeId": "28",
+      "awayId": "13",
+      "homeName": "Toronto Raptors",
+      "awayName": "Los Angeles Lakers",
+      "values": {
+        "home": 31.6,
+        "away": 68.4,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910254",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401910256",
+      "kickoff": "2027-01-04T00:00Z",
+      "homeId": "10",
+      "awayId": "5",
+      "homeName": "Houston Rockets",
+      "awayName": "Cleveland Cavaliers",
+      "values": {
+        "home": 70.7,
+        "away": 29.3,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910256",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401910255",
+      "kickoff": "2027-01-04T00:00Z",
+      "homeId": "27",
+      "awayId": "12",
+      "homeName": "Washington Wizards",
+      "awayName": "LA Clippers",
+      "values": {
+        "home": 53.1,
+        "away": 46.9,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910255",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401910257",
+      "kickoff": "2027-01-04T00:00Z",
+      "homeId": "16",
+      "awayId": "24",
+      "homeName": "Minnesota Timberwolves",
+      "awayName": "San Antonio Spurs",
+      "values": {
+        "home": 36.3,
+        "away": 63.7,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910257",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "nba",
+      "eventId": "401910258",
+      "kickoff": "2027-01-04T01:00Z",
+      "homeId": "25",
+      "awayId": "23",
+      "homeName": "Oklahoma City Thunder",
+      "awayName": "Sacramento Kings",
+      "values": {
+        "home": 90.4,
+        "away": 9.6,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910258",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -608,368 +760,7 @@
       },
       "provider": "ESPN",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401929294",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401925669",
-      "kickoff": "2027-01-05T00:00Z",
-      "homeId": "2011",
-      "awayId": "2029",
-      "homeName": "Alabama State Hornets",
-      "awayName": "Arkansas-Pine Bluff Golden Lions",
-      "values": {
-        "home": 73.4,
-        "away": 26.6,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401925669",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401920244",
-      "kickoff": "2027-01-04T23:30Z",
-      "homeId": "159",
-      "awayId": "108",
-      "homeName": "Dartmouth Big Green",
-      "awayName": "Harvard Crimson",
-      "values": {
-        "home": 56.1,
-        "away": 43.9,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920244",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401920825",
-      "kickoff": "2027-01-05T00:00Z",
-      "homeId": "2320",
-      "awayId": "2545",
-      "homeName": "Lamar Cardinals",
-      "awayName": "SE Louisiana Lions",
-      "values": {
-        "home": 82.6,
-        "away": 17.4,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920825",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401919794",
-      "kickoff": "2027-01-05T00:00Z",
-      "homeId": "2330",
-      "awayId": "2385",
-      "homeName": "Le Moyne Dolphins",
-      "awayName": "Mercyhurst Lakers",
-      "values": {
-        "home": 67.8,
-        "away": 32.2,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401919794",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401924997",
-      "kickoff": "2027-01-05T00:00Z",
-      "homeId": "2916",
-      "awayId": "292",
-      "homeName": "Incarnate Word Cardinals",
-      "awayName": "UT Rio Grande Valley Vaqueros",
-      "values": {
-        "home": 36.9,
-        "away": 63.1,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401924997",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401919815",
-      "kickoff": "2027-01-05T00:00Z",
-      "homeId": "2441",
-      "awayId": "112358",
-      "homeName": "New Haven Chargers",
-      "awayName": "Long Island University Sharks",
-      "values": {
-        "home": 52.1,
-        "away": 47.9,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401919815",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401911319",
-      "kickoff": "2027-01-05T00:00Z",
-      "homeId": "43",
-      "awayId": "225",
-      "homeName": "Yale Bulldogs",
-      "awayName": "Brown Bears",
-      "values": {
-        "home": 80.9,
-        "away": 19.1,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401911319",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401919768",
-      "kickoff": "2027-01-05T00:00Z",
-      "homeId": "284",
-      "awayId": "161",
-      "homeName": "Stonehill Skyhawks",
-      "awayName": "Fairleigh Dickinson Knights",
-      "values": {
-        "home": 58.7,
-        "away": 41.3,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401919768",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401925071",
-      "kickoff": "2027-01-05T00:30Z",
-      "homeId": "2447",
-      "awayId": "2466",
-      "homeName": "Nicholls Colonels",
-      "awayName": "Northwestern State Demons",
-      "values": {
-        "home": 38.5,
-        "away": 61.5,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401925071",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401919597",
-      "kickoff": "2027-01-05T00:00Z",
-      "homeId": "2115",
-      "awayId": "2681",
-      "homeName": "Central Connecticut Blue Devils",
-      "awayName": "Wagner Seahawks",
-      "values": {
-        "home": 63.9,
-        "away": 36.1,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401919597",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401922531",
-      "kickoff": "2027-01-05T00:30Z",
-      "homeId": "71",
-      "awayId": "93",
-      "homeName": "Bradley Braves",
-      "awayName": "Murray State Racers",
-      "values": {
-        "home": 11.0,
-        "away": 89.0,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401922531",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401920989",
-      "kickoff": "2027-01-05T00:30Z",
-      "homeId": "2837",
-      "awayId": "2443",
-      "homeName": "East Texas A&M Lions",
-      "awayName": "LSU New Orleans Privateers",
-      "values": {
-        "home": 72.1,
-        "away": 27.9,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920989",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401926123",
-      "kickoff": "2027-01-05T01:00Z",
-      "homeId": "2504",
-      "awayId": "2582",
-      "homeName": "Prairie View A&M Panthers",
-      "awayName": "Southern Jaguars",
-      "values": {
-        "home": 57.2,
-        "away": 42.8,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401926123",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401924960",
-      "kickoff": "2027-01-05T01:00Z",
-      "homeId": "357",
-      "awayId": "2277",
-      "homeName": "Texas A&M-Corpus Christi Islanders",
-      "awayName": "Houston Christian Huskies",
-      "values": {
-        "home": 69.0,
-        "away": 31.0,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401924960",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401922774",
-      "kickoff": "2027-01-02T17:00Z",
-      "homeId": "2132",
-      "awayId": "2641",
-      "homeName": "Cincinnati Bearcats",
-      "awayName": "Texas Tech Red Raiders",
-      "values": {
-        "home": 49.2,
-        "away": 50.8,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401922774",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401902308",
-      "kickoff": "2027-01-02T18:00Z",
-      "homeId": "145",
-      "awayId": "61",
-      "homeName": "Ole Miss Rebels",
-      "awayName": "Georgia Bulldogs",
-      "values": {
-        "home": 82.8,
-        "away": 17.2,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401902308",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401925646",
-      "kickoff": "2027-01-05T01:30Z",
-      "homeId": "2010",
-      "awayId": "2400",
-      "homeName": "Alabama A&M Bulldogs",
-      "awayName": "Mississippi Valley State Delta Devils",
-      "values": {
-        "home": 75.3,
-        "away": 24.7,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401925646",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401925036",
-      "kickoff": "2027-01-05T02:30Z",
-      "homeId": "2377",
-      "awayId": "2617",
-      "homeName": "McNeese Cowboys",
-      "awayName": "Stephen F. Austin Lumberjacks",
-      "values": {
-        "home": 70.8,
-        "away": 29.2,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401925036",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401928394",
-      "kickoff": "2027-01-05T01:30Z",
-      "homeId": "2640",
-      "awayId": "2755",
-      "homeName": "Texas Southern Tigers",
-      "awayName": "Grambling Tigers",
-      "values": {
-        "home": 41.3,
-        "away": 58.7,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401928394",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -982,13 +773,51 @@
       "homeName": "Iowa State Cyclones",
       "awayName": "Arizona Wildcats",
       "values": {
-        "home": 63.9,
-        "away": 36.1,
+        "home": 63.8,
+        "away": 36.2,
         "draw": 0
       },
       "provider": "ESPN",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401922769",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401922774",
+      "kickoff": "2027-01-02T17:00Z",
+      "homeId": "2132",
+      "awayId": "2641",
+      "homeName": "Cincinnati Bearcats",
+      "awayName": "Texas Tech Red Raiders",
+      "values": {
+        "home": 49.6,
+        "away": 50.4,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401922774",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401902308",
+      "kickoff": "2027-01-02T18:00Z",
+      "homeId": "145",
+      "awayId": "61",
+      "homeName": "Ole Miss Rebels",
+      "awayName": "Georgia Bulldogs",
+      "values": {
+        "home": 82.6,
+        "away": 17.4,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401902308",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -1001,13 +830,13 @@
       "homeName": "Kansas Jayhawks",
       "awayName": "West Virginia Mountaineers",
       "values": {
-        "home": 73.0,
-        "away": 27.0,
+        "home": 72.9,
+        "away": 27.1,
         "draw": 0
       },
       "provider": "ESPN",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401922776",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -1021,12 +850,12 @@
       "awayName": "USC Trojans",
       "values": {
         "home": 67.8,
-        "away": 32.1,
+        "away": 32.2,
         "draw": 0
       },
       "provider": "ESPN",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921782",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -1039,32 +868,13 @@
       "homeName": "Pittsburgh Panthers",
       "awayName": "Miami Hurricanes",
       "values": {
-        "home": 25.1,
-        "away": 74.9,
+        "home": 24.9,
+        "away": 75.1,
         "draw": 0
       },
       "provider": "ESPN",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401918103",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401902306",
-      "kickoff": "2027-01-02T21:00Z",
-      "homeId": "201",
-      "awayId": "96",
-      "homeName": "Oklahoma Sooners",
-      "awayName": "Kentucky Wildcats",
-      "values": {
-        "home": 48.2,
-        "away": 51.8,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401902306",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -1083,26 +893,7 @@
       },
       "provider": "ESPN",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401918100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401902304",
-      "kickoff": "2027-01-02T20:30Z",
-      "homeId": "99",
-      "awayId": "2579",
-      "homeName": "LSU Tigers",
-      "awayName": "South Carolina Gamecocks",
-      "values": {
-        "home": 80.4,
-        "away": 19.6,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401902304",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -1115,13 +906,32 @@
       "homeName": "Nebraska Cornhuskers",
       "awayName": "Michigan State Spartans",
       "values": {
-        "home": 65.4,
-        "away": 34.6,
+        "home": 65.3,
+        "away": 34.7,
         "draw": 0
       },
       "provider": "ESPN",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921896",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401902306",
+      "kickoff": "2027-01-02T21:00Z",
+      "homeId": "201",
+      "awayId": "96",
+      "homeName": "Oklahoma Sooners",
+      "awayName": "Kentucky Wildcats",
+      "values": {
+        "home": 48.5,
+        "away": 51.4,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401902306",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -1134,32 +944,51 @@
       "homeName": "Texas Longhorns",
       "awayName": "Florida Gators",
       "values": {
-        "home": 62.2,
-        "away": 37.8,
+        "home": 62.0,
+        "away": 38.0,
         "draw": 0
       },
       "provider": "ESPN",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401902310",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
     {
       "league": "ncaam",
-      "eventId": "401921836",
-      "kickoff": "2027-01-03T01:00Z",
-      "homeId": "275",
-      "awayId": "356",
-      "homeName": "Wisconsin Badgers",
-      "awayName": "Illinois Fighting Illini",
+      "eventId": "401902304",
+      "kickoff": "2027-01-02T20:30Z",
+      "homeId": "99",
+      "awayId": "2579",
+      "homeName": "LSU Tigers",
+      "awayName": "South Carolina Gamecocks",
       "values": {
-        "home": 9.8,
-        "away": 90.2,
+        "home": 80.7,
+        "away": 19.4,
         "draw": 0
       },
       "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921836",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401902304",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401918102",
+      "kickoff": "2027-01-02T23:00Z",
+      "homeId": "258",
+      "awayId": "2567",
+      "homeName": "Virginia Cavaliers",
+      "awayName": "SMU Mustangs",
+      "values": {
+        "home": 86.5,
+        "away": 13.6,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401918102",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -1172,13 +1001,13 @@
       "homeName": "Maryland Terrapins",
       "awayName": "UCLA Bruins",
       "values": {
-        "home": 23.7,
-        "away": 76.3,
+        "home": 23.6,
+        "away": 76.4,
         "draw": 0
       },
       "provider": "ESPN",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921894",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -1197,26 +1026,26 @@
       },
       "provider": "ESPN",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401922773",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
     {
       "league": "ncaam",
-      "eventId": "401918102",
-      "kickoff": "2027-01-02T23:00Z",
-      "homeId": "258",
-      "awayId": "2567",
-      "homeName": "Virginia Cavaliers",
-      "awayName": "SMU Mustangs",
+      "eventId": "401921836",
+      "kickoff": "2027-01-03T01:00Z",
+      "homeId": "275",
+      "awayId": "356",
+      "homeName": "Wisconsin Badgers",
+      "awayName": "Illinois Fighting Illini",
       "values": {
-        "home": 86.7,
-        "away": 13.4,
+        "home": 9.8,
+        "away": 90.2,
         "draw": 0
       },
       "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401918102",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921836",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -1229,13 +1058,13 @@
       "homeName": "Tennessee Volunteers",
       "awayName": "Vanderbilt Commodores",
       "values": {
-        "home": 48.7,
-        "away": 51.3,
+        "home": 49.1,
+        "away": 50.9,
         "draw": 0
       },
       "provider": "ESPN",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401902309",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -1248,32 +1077,13 @@
       "homeName": "Texas A&M Aggies",
       "awayName": "Auburn Tigers",
       "values": {
-        "home": 54.1,
-        "away": 45.9,
+        "home": 54.4,
+        "away": 45.6,
         "draw": 0
       },
       "provider": "ESPN",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401902307",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": ""
-    },
-    {
-      "league": "ncaam",
-      "eventId": "401920586",
-      "kickoff": "2027-01-03T19:00Z",
-      "homeId": "156",
-      "awayId": "41",
-      "homeName": "Creighton Bluejays",
-      "awayName": "UConn Huskies",
-      "values": {
-        "home": 37.5,
-        "away": 62.5,
-        "draw": 0
-      },
-      "provider": "ESPN",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920586",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -1286,32 +1096,659 @@
       "homeName": "Butler Bulldogs",
       "awayName": "St. John's Red Storm",
       "values": {
-        "home": 27.5,
-        "away": 72.5,
+        "home": 26.4,
+        "away": 73.6,
         "draw": 0
       },
       "provider": "ESPN",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920587",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
     {
-      "league": "epl",
-      "eventId": "401879185",
-      "kickoff": "2027-01-02T15:00Z",
-      "homeId": "359",
-      "awayId": "373",
-      "homeName": "Arsenal",
-      "awayName": "Ipswich Town",
+      "league": "ncaam",
+      "eventId": "401920586",
+      "kickoff": "2027-01-03T19:00Z",
+      "homeId": "156",
+      "awayId": "41",
+      "homeName": "Creighton Bluejays",
+      "awayName": "UConn Huskies",
       "values": {
-        "home": 72.34,
-        "away": 9.53,
-        "draw": 18.1
+        "home": 38.4,
+        "away": 61.6,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920586",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401922780",
+      "kickoff": "2027-01-05T23:00Z",
+      "homeId": "277",
+      "awayId": "197",
+      "homeName": "West Virginia Mountaineers",
+      "awayName": "Oklahoma State Cowboys",
+      "values": {
+        "home": 68.8,
+        "away": 31.2,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401922780",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401902311",
+      "kickoff": "2027-01-06T00:00Z",
+      "homeId": "333",
+      "awayId": "99",
+      "homeName": "Alabama Crimson Tide",
+      "awayName": "LSU Tigers",
+      "values": {
+        "home": 66.2,
+        "away": 33.8,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401902311",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401921904",
+      "kickoff": "2027-01-05T23:00Z",
+      "homeId": "164",
+      "awayId": "26",
+      "homeName": "Rutgers Scarlet Knights",
+      "awayName": "UCLA Bruins",
+      "values": {
+        "home": 26.0,
+        "away": 74.0,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921904",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401921902",
+      "kickoff": "2027-01-05T23:30Z",
+      "homeId": "127",
+      "awayId": "264",
+      "homeName": "Michigan State Spartans",
+      "awayName": "Washington Huskies",
+      "values": {
+        "home": 93.2,
+        "away": 6.8,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921902",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401918111",
+      "kickoff": "2027-01-06T00:00Z",
+      "homeId": "183",
+      "awayId": "150",
+      "homeName": "Syracuse Orange",
+      "awayName": "Duke Blue Devils",
+      "values": {
+        "home": 19.7,
+        "away": 80.3,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401918111",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401902314",
+      "kickoff": "2027-01-06T00:00Z",
+      "homeId": "96",
+      "awayId": "145",
+      "homeName": "Kentucky Wildcats",
+      "awayName": "Ole Miss Rebels",
+      "values": {
+        "home": 42.6,
+        "away": 57.4,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401902314",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401918109",
+      "kickoff": "2027-01-06T00:00Z",
+      "homeId": "59",
+      "awayId": "2390",
+      "homeName": "Georgia Tech Yellow Jackets",
+      "awayName": "Miami Hurricanes",
+      "values": {
+        "home": 4.6,
+        "away": 95.4,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401918109",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401921903",
+      "kickoff": "2027-01-06T00:00Z",
+      "homeId": "158",
+      "awayId": "130",
+      "homeName": "Nebraska Cornhuskers",
+      "awayName": "Michigan Wolverines",
+      "values": {
+        "home": 83.9,
+        "away": 16.2,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921903",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401922778",
+      "kickoff": "2027-01-06T01:30Z",
+      "homeId": "2306",
+      "awayId": "248",
+      "homeName": "Kansas State Wildcats",
+      "awayName": "Houston Cougars",
+      "values": {
+        "home": 6.6,
+        "away": 93.4,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401922778",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401902317",
+      "kickoff": "2027-01-06T02:00Z",
+      "homeId": "61",
+      "awayId": "251",
+      "homeName": "Georgia Bulldogs",
+      "awayName": "Texas Longhorns",
+      "values": {
+        "home": 27.4,
+        "away": 72.7,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401902317",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401911410",
+      "kickoff": "2027-01-04T23:00Z",
+      "homeId": "163",
+      "awayId": "219",
+      "homeName": "Princeton Tigers",
+      "awayName": "Pennsylvania Quakers",
+      "values": {
+        "home": 62.8,
+        "away": 37.2,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401911410",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401921901",
+      "kickoff": "2027-01-06T01:00Z",
+      "homeId": "120",
+      "awayId": "30",
+      "homeName": "Maryland Terrapins",
+      "awayName": "USC Trojans",
+      "values": {
+        "home": 34.4,
+        "away": 65.6,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921901",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401921900",
+      "kickoff": "2027-01-06T02:00Z",
+      "homeId": "356",
+      "awayId": "2509",
+      "homeName": "Illinois Fighting Illini",
+      "awayName": "Purdue Boilermakers",
+      "values": {
+        "home": 94.3,
+        "away": 5.7,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921900",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401920244",
+      "kickoff": "2027-01-04T23:30Z",
+      "homeId": "159",
+      "awayId": "108",
+      "homeName": "Dartmouth Big Green",
+      "awayName": "Harvard Crimson",
+      "values": {
+        "home": 56.1,
+        "away": 43.9,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920244",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401920825",
+      "kickoff": "2027-01-05T00:00Z",
+      "homeId": "2320",
+      "awayId": "2545",
+      "homeName": "Lamar Cardinals",
+      "awayName": "SE Louisiana Lions",
+      "values": {
+        "home": 82.6,
+        "away": 17.4,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920825",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401919815",
+      "kickoff": "2027-01-05T00:00Z",
+      "homeId": "2441",
+      "awayId": "112358",
+      "homeName": "New Haven Chargers",
+      "awayName": "Long Island University Sharks",
+      "values": {
+        "home": 52.5,
+        "away": 47.5,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401919815",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401902316",
+      "kickoff": "2027-01-06T02:00Z",
+      "homeId": "142",
+      "awayId": "245",
+      "homeName": "Missouri Tigers",
+      "awayName": "Texas A&M Aggies",
+      "values": {
+        "home": 49.8,
+        "away": 50.2,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401902316",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401924997",
+      "kickoff": "2027-01-05T00:00Z",
+      "homeId": "2916",
+      "awayId": "292",
+      "homeName": "Incarnate Word Cardinals",
+      "awayName": "UT Rio Grande Valley Vaqueros",
+      "values": {
+        "home": 37.1,
+        "away": 62.9,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401924997",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401925669",
+      "kickoff": "2027-01-05T00:00Z",
+      "homeId": "2011",
+      "awayId": "2029",
+      "homeName": "Alabama State Hornets",
+      "awayName": "Arkansas-Pine Bluff Golden Lions",
+      "values": {
+        "home": 73.6,
+        "away": 26.4,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401925669",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401919794",
+      "kickoff": "2027-01-05T00:00Z",
+      "homeId": "2330",
+      "awayId": "2385",
+      "homeName": "Le Moyne Dolphins",
+      "awayName": "Mercyhurst Lakers",
+      "values": {
+        "home": 68.1,
+        "away": 31.9,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401919794",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401925071",
+      "kickoff": "2027-01-05T00:30Z",
+      "homeId": "2447",
+      "awayId": "2466",
+      "homeName": "Nicholls Colonels",
+      "awayName": "Northwestern State Demons",
+      "values": {
+        "home": 38.9,
+        "away": 61.1,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401925071",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401922531",
+      "kickoff": "2027-01-05T00:30Z",
+      "homeId": "71",
+      "awayId": "93",
+      "homeName": "Bradley Braves",
+      "awayName": "Murray State Racers",
+      "values": {
+        "home": 10.9,
+        "away": 89.1,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401922531",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401919597",
+      "kickoff": "2027-01-05T00:00Z",
+      "homeId": "2115",
+      "awayId": "2681",
+      "homeName": "Central Connecticut Blue Devils",
+      "awayName": "Wagner Seahawks",
+      "values": {
+        "home": 63.9,
+        "away": 36.1,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401919597",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401911319",
+      "kickoff": "2027-01-05T00:00Z",
+      "homeId": "43",
+      "awayId": "225",
+      "homeName": "Yale Bulldogs",
+      "awayName": "Brown Bears",
+      "values": {
+        "home": 80.8,
+        "away": 19.2,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401911319",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401919768",
+      "kickoff": "2027-01-05T00:00Z",
+      "homeId": "284",
+      "awayId": "161",
+      "homeName": "Stonehill Skyhawks",
+      "awayName": "Fairleigh Dickinson Knights",
+      "values": {
+        "home": 58.8,
+        "away": 41.2,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401919768",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401920989",
+      "kickoff": "2027-01-05T00:30Z",
+      "homeId": "2837",
+      "awayId": "2443",
+      "homeName": "East Texas A&M Lions",
+      "awayName": "LSU New Orleans Privateers",
+      "values": {
+        "home": 71.8,
+        "away": 28.2,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920989",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401928394",
+      "kickoff": "2027-01-05T01:30Z",
+      "homeId": "2640",
+      "awayId": "2755",
+      "homeName": "Texas Southern Tigers",
+      "awayName": "Grambling Tigers",
+      "values": {
+        "home": 41.5,
+        "away": 58.5,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401928394",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401926123",
+      "kickoff": "2027-01-05T01:00Z",
+      "homeId": "2504",
+      "awayId": "2582",
+      "homeName": "Prairie View A&M Panthers",
+      "awayName": "Southern Jaguars",
+      "values": {
+        "home": 57.1,
+        "away": 42.9,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401926123",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401924960",
+      "kickoff": "2027-01-05T01:00Z",
+      "homeId": "357",
+      "awayId": "2277",
+      "homeName": "Texas A&M-Corpus Christi Islanders",
+      "awayName": "Houston Christian Huskies",
+      "values": {
+        "home": 68.8,
+        "away": 31.2,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401924960",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401925646",
+      "kickoff": "2027-01-05T01:30Z",
+      "homeId": "2010",
+      "awayId": "2400",
+      "homeName": "Alabama A&M Bulldogs",
+      "awayName": "Mississippi Valley State Delta Devils",
+      "values": {
+        "home": 75.7,
+        "away": 24.3,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401925646",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "ncaam",
+      "eventId": "401925036",
+      "kickoff": "2027-01-05T02:30Z",
+      "homeId": "2377",
+      "awayId": "2617",
+      "homeName": "McNeese Cowboys",
+      "awayName": "Stephen F. Austin Lumberjacks",
+      "values": {
+        "home": 70.8,
+        "away": 29.2,
+        "draw": 0
+      },
+      "provider": "ESPN",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401925036",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "seriea",
+      "eventId": "401875034",
+      "kickoff": "2027-01-05T19:45Z",
+      "homeId": "103",
+      "awayId": "109",
+      "homeName": "AC Milan",
+      "awayName": "Fiorentina",
+      "values": {
+        "home": 53.32,
+        "away": 23.17,
+        "draw": 23.51
       },
       "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/premier-league/arsenal-vs-ipswich-town_game_264959.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/serie-a/ac-milan-vs-fiorentina_game_265017.html",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "epl",
+      "eventId": "401879177",
+      "kickoff": "2027-01-05T19:30Z",
+      "homeId": "359",
+      "awayId": "337",
+      "homeName": "Arsenal",
+      "awayName": "Brentford",
+      "values": {
+        "home": 56.86,
+        "away": 19.79,
+        "draw": 23.36
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/premier-league/arsenal-vs-brentford_game_265016.html",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1330,7 +1767,26 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/championship/birmingham-city-vs-portsmouth_game_264936.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "epl",
+      "eventId": "401879185",
+      "kickoff": "2027-01-02T15:00Z",
+      "homeId": "359",
+      "awayId": "373",
+      "homeName": "Arsenal",
+      "awayName": "Ipswich Town",
+      "values": {
+        "home": 72.34,
+        "away": 9.53,
+        "draw": 18.1
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/premier-league/arsenal-vs-ipswich-town_game_264959.html",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1349,26 +1805,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/ligue-1/brest-vs-marseille_game_264968.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": "Match result over regular time; source rounding retained."
-    },
-    {
-      "league": "laliga",
-      "eventId": "401882756",
-      "kickoff": "2027-01-04T20:00Z",
-      "homeId": "244",
-      "awayId": "96",
-      "homeName": "Real Betis",
-      "awayName": "Alavés",
-      "values": {
-        "home": 51.94,
-        "away": 22.77,
-        "draw": 25.29
-      },
-      "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/la-liga/betis-vs-alaves_game_264986.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1387,64 +1824,26 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/serie-a/bologna-vs-juventus_game_265009.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
     {
-      "league": "ligue1",
-      "eventId": "401876366",
-      "kickoff": "2027-01-03T14:00Z",
-      "homeId": "2697",
-      "awayId": "167",
-      "homeName": "Le Mans",
-      "awayName": "Lyon",
+      "league": "laliga",
+      "eventId": "401882756",
+      "kickoff": "2027-01-04T20:00Z",
+      "homeId": "244",
+      "awayId": "96",
+      "homeName": "Real Betis",
+      "awayName": "Alavés",
       "values": {
-        "home": 33.35,
-        "away": 38.85,
-        "draw": 27.77
+        "home": 51.94,
+        "away": 22.77,
+        "draw": 25.29
       },
       "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/ligue-1/le-mans-vs-lyon_game_265003.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": "Match result over regular time; source rounding retained."
-    },
-    {
-      "league": "epl",
-      "eventId": "401879184",
-      "kickoff": "2027-01-02T15:00Z",
-      "homeId": "337",
-      "awayId": "384",
-      "homeName": "Brentford",
-      "awayName": "Crystal Palace",
-      "values": {
-        "home": 50.07,
-        "away": 23.39,
-        "draw": 26.54
-      },
-      "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/premier-league/brentford-vs-crystal-palace_game_264958.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": "Match result over regular time; source rounding retained."
-    },
-    {
-      "league": "championship",
-      "eventId": "401879664",
-      "kickoff": "2027-01-01T15:00Z",
-      "homeId": "333",
-      "awayId": "371",
-      "homeName": "Bristol City",
-      "awayName": "West Ham United",
-      "values": {
-        "home": 17.73,
-        "away": 59.6,
-        "draw": 22.67
-      },
-      "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/bristol-city-vs-west-ham-united_game_264935.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/la-liga/betis-vs-alaves_game_264986.html",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1463,7 +1862,64 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/serie-a/cagliari-vs-genoa_game_264950.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "epl",
+      "eventId": "401879184",
+      "kickoff": "2027-01-02T15:00Z",
+      "homeId": "337",
+      "awayId": "384",
+      "homeName": "Brentford",
+      "awayName": "Crystal Palace",
+      "values": {
+        "home": 50.07,
+        "away": 23.39,
+        "draw": 26.54
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/premier-league/brentford-vs-crystal-palace_game_264958.html",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "championship",
+      "eventId": "401879664",
+      "kickoff": "2027-01-01T15:00Z",
+      "homeId": "333",
+      "awayId": "371",
+      "homeName": "Bristol City",
+      "awayName": "West Ham United",
+      "values": {
+        "home": 17.73,
+        "away": 59.6,
+        "draw": 22.67
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/bristol-city-vs-west-ham-united_game_264935.html",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "ligue1",
+      "eventId": "401876366",
+      "kickoff": "2027-01-03T14:00Z",
+      "homeId": "2697",
+      "awayId": "167",
+      "homeName": "Le Mans",
+      "awayName": "Lyon",
+      "values": {
+        "home": 33.35,
+        "away": 38.85,
+        "draw": 27.77
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/ligue-1/le-mans-vs-lyon_game_265003.html",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1482,26 +1938,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/championship/burnley-vs-sheffield-united_game_264937.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": "Match result over regular time; source rounding retained."
-    },
-    {
-      "league": "ligue1",
-      "eventId": "401876359",
-      "kickoff": "2027-01-03T19:45Z",
-      "homeId": "175",
-      "awayId": "160",
-      "homeName": "Lens",
-      "awayName": "Paris Saint-Germain",
-      "values": {
-        "home": 19.5,
-        "away": 60.94,
-        "draw": 19.6
-      },
-      "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/ligue-1/lens-vs-psg_game_265010.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1520,7 +1957,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/serie-a/como-vs-lecce_game_265002.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1539,26 +1976,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/premier-league/chelsea-vs-newcastle-united_game_265004.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": "Match result over regular time; source rounding retained."
-    },
-    {
-      "league": "ligue1",
-      "eventId": "401876365",
-      "kickoff": "2027-01-03T16:15Z",
-      "homeId": "166",
-      "awayId": "180",
-      "homeName": "Lille",
-      "awayName": "Strasbourg",
-      "values": {
-        "home": 44.41,
-        "away": 31.99,
-        "draw": 23.61
-      },
-      "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/ligue-1/lille-vs-strasbourg_game_265006.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1577,26 +1995,45 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/serie-a/fiorentina-vs-lazio_game_264954.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
     {
-      "league": "laliga",
-      "eventId": "401882754",
-      "kickoff": "2027-01-02T20:00Z",
-      "homeId": "88",
-      "awayId": "83",
-      "homeName": "Espanyol",
-      "awayName": "Barcelona",
+      "league": "ligue1",
+      "eventId": "401876359",
+      "kickoff": "2027-01-03T19:45Z",
+      "homeId": "175",
+      "awayId": "160",
+      "homeName": "Lens",
+      "awayName": "Paris Saint-Germain",
       "values": {
-        "home": 8.33,
-        "away": 75.8,
-        "draw": 15.87
+        "home": 19.5,
+        "away": 60.94,
+        "draw": 19.6
       },
       "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/la-liga/espanyol-vs-barcelona_game_264984.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/ligue-1/lens-vs-psg_game_265010.html",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "ligue1",
+      "eventId": "401876365",
+      "kickoff": "2027-01-03T16:15Z",
+      "homeId": "166",
+      "awayId": "180",
+      "homeName": "Lille",
+      "awayName": "Strasbourg",
+      "values": {
+        "home": 44.41,
+        "away": 31.99,
+        "draw": 23.61
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/ligue-1/lille-vs-strasbourg_game_265006.html",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1615,7 +2052,64 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/championship/derby-county-vs-blackburn-rovers_game_264934.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "laliga",
+      "eventId": "401882754",
+      "kickoff": "2027-01-02T20:00Z",
+      "homeId": "88",
+      "awayId": "83",
+      "homeName": "Espanyol",
+      "awayName": "Barcelona",
+      "values": {
+        "home": 8.33,
+        "away": 75.8,
+        "draw": 15.87
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/la-liga/espanyol-vs-barcelona_game_264984.html",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "seriea",
+      "eventId": "401875087",
+      "kickoff": "2027-01-06T14:00Z",
+      "homeId": "4057",
+      "awayId": "107",
+      "homeName": "Frosinone",
+      "awayName": "Bologna",
+      "values": {
+        "home": 33.14,
+        "away": 39.08,
+        "draw": 27.79
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/serie-a/frosinone-vs-bologna_game_265021.html",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "seriea",
+      "eventId": "401875126",
+      "kickoff": "2027-01-05T17:30Z",
+      "homeId": "3263",
+      "awayId": "4007",
+      "homeName": "Genoa",
+      "awayName": "Monza",
+      "values": {
+        "home": 44.23,
+        "away": 29.57,
+        "draw": 26.19
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/serie-a/genoa-vs-monza_game_265012.html",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1634,7 +2128,26 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/championship/middlesbrough-vs-preston-north-end_game_264933.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "epl",
+      "eventId": "401879174",
+      "kickoff": "2027-01-05T19:30Z",
+      "homeId": "368",
+      "awayId": "362",
+      "homeName": "Everton",
+      "awayName": "Aston Villa",
+      "values": {
+        "home": 28.84,
+        "away": 45.65,
+        "draw": 25.5
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/premier-league/everton-vs-aston-villa_game_265014.html",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1653,7 +2166,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/serie-a/inter-milan-vs-sassuolo_game_264999.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1672,7 +2185,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/la-liga/levante-vs-valencia_game_264983.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1691,26 +2204,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/la-liga/malaga-vs-elche_game_264982.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": "Match result over regular time; source rounding retained."
-    },
-    {
-      "league": "championship",
-      "eventId": "401879660",
-      "kickoff": "2027-01-01T12:30Z",
-      "homeId": "391",
-      "awayId": "380",
-      "homeName": "Millwall",
-      "awayName": "Wolverhampton Wanderers",
-      "values": {
-        "home": 33.93,
-        "away": 38.99,
-        "draw": 27.04
-      },
-      "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/millwall-vs-wolves_game_264907.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1729,26 +2223,26 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/championship/norwich-city-vs-lincoln-city_game_264932.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
     {
-      "league": "ligue1",
-      "eventId": "401876361",
-      "kickoff": "2027-01-02T20:00Z",
-      "homeId": "179",
-      "awayId": "7868",
-      "homeName": "Toulouse",
-      "awayName": "Angers",
+      "league": "seriea",
+      "eventId": "401875070",
+      "kickoff": "2027-01-06T11:30Z",
+      "homeId": "111",
+      "awayId": "239",
+      "homeName": "Juventus",
+      "awayName": "Torino",
       "values": {
-        "home": 54.12,
-        "away": 22.64,
-        "draw": 23.25
+        "home": 66.67,
+        "away": 12.55,
+        "draw": 20.75
       },
       "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/ligue-1/toulouse-vs-angers_game_264973.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/serie-a/juventus-vs-torino_game_265019.html",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1767,64 +2261,26 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/la-liga/rayo-vallecano-vs-atletico-madrid_game_264980.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
     {
-      "league": "epl",
-      "eventId": "401879182",
-      "kickoff": "2027-01-01T20:00Z",
-      "homeId": "357",
-      "awayId": "368",
-      "homeName": "Leeds United",
-      "awayName": "Everton",
+      "league": "seriea",
+      "eventId": "401875033",
+      "kickoff": "2027-01-06T14:00Z",
+      "homeId": "113",
+      "awayId": "115",
+      "homeName": "Lecce",
+      "awayName": "Parma",
       "values": {
-        "home": 53.45,
-        "away": 21.47,
-        "draw": 25.08
+        "home": 45.17,
+        "away": 28.62,
+        "draw": 26.17
       },
       "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/premier-league/leeds-united-vs-everton_game_264938.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": "Match result over regular time; source rounding retained."
-    },
-    {
-      "league": "laliga",
-      "eventId": "401882749",
-      "kickoff": "2027-01-03T15:15Z",
-      "homeId": "86",
-      "awayId": "2922",
-      "homeName": "Real Madrid",
-      "awayName": "Getafe",
-      "values": {
-        "home": 78.17,
-        "away": 6.57,
-        "draw": 15.27
-      },
-      "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/la-liga/real-madrid-vs-getafe_game_264979.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": "Match result over regular time; source rounding retained."
-    },
-    {
-      "league": "epl",
-      "eventId": "401879181",
-      "kickoff": "2027-01-02T15:00Z",
-      "homeId": "364",
-      "awayId": "388",
-      "homeName": "Liverpool",
-      "awayName": "Coventry City",
-      "values": {
-        "home": 63.44,
-        "away": 15.98,
-        "draw": 20.58
-      },
-      "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/premier-league/liverpool-vs-coventry-city_game_264957.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/serie-a/lecce-vs-parma_game_265020.html",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1843,26 +2299,45 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/serie-a/monza-vs-ac-milan_game_264971.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
     {
-      "league": "championship",
-      "eventId": "401879658",
-      "kickoff": "2027-01-01T15:00Z",
-      "homeId": "376",
-      "awayId": "347",
-      "homeName": "Southampton",
-      "awayName": "Cardiff City",
+      "league": "laliga",
+      "eventId": "401882749",
+      "kickoff": "2027-01-03T15:15Z",
+      "homeId": "86",
+      "awayId": "2922",
+      "homeName": "Real Madrid",
+      "awayName": "Getafe",
       "values": {
-        "home": 51.85,
-        "away": 25.02,
-        "draw": 23.13
+        "home": 78.17,
+        "away": 6.57,
+        "draw": 15.27
       },
       "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/southampton-vs-cardiff-city_game_264931.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/la-liga/real-madrid-vs-getafe_game_264979.html",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "ligue1",
+      "eventId": "401876361",
+      "kickoff": "2027-01-02T20:00Z",
+      "homeId": "179",
+      "awayId": "7868",
+      "homeName": "Toulouse",
+      "awayName": "Angers",
+      "values": {
+        "home": 54.12,
+        "away": 22.64,
+        "draw": 23.25
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/ligue-1/toulouse-vs-angers_game_264973.html",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1881,45 +2356,64 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/la-liga/real-sociedad-vs-osasuna_game_264978.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
     {
       "league": "epl",
-      "eventId": "401879180",
-      "kickoff": "2027-01-03T16:30Z",
-      "homeId": "382",
-      "awayId": "367",
-      "homeName": "Manchester City",
-      "awayName": "Tottenham Hotspur",
+      "eventId": "401879182",
+      "kickoff": "2027-01-01T20:00Z",
+      "homeId": "357",
+      "awayId": "368",
+      "homeName": "Leeds United",
+      "awayName": "Everton",
       "values": {
-        "home": 64.52,
-        "away": 16.1,
-        "draw": 19.38
+        "home": 53.45,
+        "away": 21.47,
+        "draw": 25.08
       },
       "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/premier-league/man-city-vs-spurs_game_265007.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/premier-league/leeds-united-vs-everton_game_264938.html",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
     {
       "league": "championship",
-      "eventId": "401879657",
+      "eventId": "401879658",
       "kickoff": "2027-01-01T15:00Z",
-      "homeId": "318",
-      "awayId": "372",
-      "homeName": "Swansea City",
-      "awayName": "Charlton Athletic",
+      "homeId": "376",
+      "awayId": "347",
+      "homeName": "Southampton",
+      "awayName": "Cardiff City",
       "values": {
-        "home": 62.13,
-        "away": 15.02,
-        "draw": 22.88
+        "home": 51.85,
+        "away": 25.02,
+        "draw": 23.13
       },
       "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/swansea-city-vs-charlton-athletic_game_264930.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/southampton-vs-cardiff-city_game_264931.html",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "epl",
+      "eventId": "401879181",
+      "kickoff": "2027-01-02T15:00Z",
+      "homeId": "364",
+      "awayId": "388",
+      "homeName": "Liverpool",
+      "awayName": "Coventry City",
+      "values": {
+        "home": 63.44,
+        "away": 15.98,
+        "draw": 20.58
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/premier-league/liverpool-vs-coventry-city_game_264957.html",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1938,26 +2432,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/serie-a/parma-vs-napoli_game_265008.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": "Match result over regular time; source rounding retained."
-    },
-    {
-      "league": "championship",
-      "eventId": "401880562",
-      "kickoff": "2027-01-01T15:00Z",
-      "homeId": "395",
-      "awayId": "334",
-      "homeName": "Watford",
-      "awayName": "Queens Park Rangers",
-      "values": {
-        "home": 37.27,
-        "away": 36.68,
-        "draw": 26.02
-      },
-      "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/watford-vs-qpr_game_264929.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1976,7 +2451,64 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/la-liga/villarreal-vs-sevilla_game_264977.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "championship",
+      "eventId": "401879657",
+      "kickoff": "2027-01-01T15:00Z",
+      "homeId": "318",
+      "awayId": "372",
+      "homeName": "Swansea City",
+      "awayName": "Charlton Athletic",
+      "values": {
+        "home": 62.13,
+        "away": 15.02,
+        "draw": 22.88
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/swansea-city-vs-charlton-athletic_game_264930.html",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "epl",
+      "eventId": "401879180",
+      "kickoff": "2027-01-03T16:30Z",
+      "homeId": "382",
+      "awayId": "367",
+      "homeName": "Manchester City",
+      "awayName": "Tottenham Hotspur",
+      "values": {
+        "home": 64.52,
+        "away": 16.1,
+        "draw": 19.38
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/premier-league/man-city-vs-spurs_game_265007.html",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "championship",
+      "eventId": "401880562",
+      "kickoff": "2027-01-01T15:00Z",
+      "homeId": "395",
+      "awayId": "334",
+      "homeName": "Watford",
+      "awayName": "Queens Park Rangers",
+      "values": {
+        "home": 37.27,
+        "away": 36.68,
+        "draw": 26.02
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/championship/watford-vs-qpr_game_264929.html",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -1995,7 +2527,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/championship/west-brom-albion-vs-stoke-city_game_264928.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -2014,7 +2546,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/premier-league/nottingham-forest-vs-fulham_game_264956.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -2033,45 +2565,26 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/serie-a/torino-vs-venezia_game_264953.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
     {
       "league": "epl",
-      "eventId": "401879178",
-      "kickoff": "2027-01-02T15:00Z",
-      "homeId": "366",
+      "eventId": "401879169",
+      "kickoff": "2027-01-05T19:30Z",
+      "homeId": "393",
       "awayId": "306",
-      "homeName": "Sunderland",
+      "homeName": "Nottingham Forest",
       "awayName": "Hull City",
       "values": {
-        "home": 42.41,
-        "away": 30.64,
-        "draw": 26.95
+        "home": 53.29,
+        "away": 22.08,
+        "draw": 24.63
       },
       "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/premier-league/sunderland-vs-hull-city_game_264955.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": "Match result over regular time; source rounding retained."
-    },
-    {
-      "league": "scottish",
-      "eventId": "401878290",
-      "kickoff": "2027-01-02T12:30Z",
-      "homeId": "261",
-      "awayId": "264",
-      "homeName": "Dundee",
-      "awayName": "Dundee United",
-      "values": {
-        "home": 31.51,
-        "away": 43.33,
-        "draw": 25.17
-      },
-      "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/scottish-premiership/dundee-vs-dundee-united_game_264952.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/premier-league/nottingham-forest-vs-hull-city_game_265013.html",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -2090,7 +2603,26 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/championship/wrexham-vs-bolton-wanderers_game_264927.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "scottish",
+      "eventId": "401878290",
+      "kickoff": "2027-01-02T12:30Z",
+      "homeId": "261",
+      "awayId": "264",
+      "homeName": "Dundee",
+      "awayName": "Dundee United",
+      "values": {
+        "home": 31.51,
+        "away": 43.33,
+        "draw": 25.17
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/scottish-premiership/dundee-vs-dundee-united_game_264952.html",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -2109,26 +2641,45 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/scottish-premiership/falkirk-vs-hibernian_game_264962.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
     {
-      "league": "primeira",
-      "eventId": "401885353",
-      "kickoff": "2027-01-03T15:30Z",
-      "homeId": "3696",
-      "awayId": "21607",
-      "homeName": "Moreirense",
-      "awayName": "Académico de Viseu",
+      "league": "epl",
+      "eventId": "401879178",
+      "kickoff": "2027-01-02T15:00Z",
+      "homeId": "366",
+      "awayId": "306",
+      "homeName": "Sunderland",
+      "awayName": "Hull City",
       "values": {
-        "home": 35.98,
-        "away": 38.42,
-        "draw": 25.59
+        "home": 42.41,
+        "away": 30.64,
+        "draw": 26.95
       },
       "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/primeira-liga/moreirense-vs-academico-de-viseu_game_264824.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/premier-league/sunderland-vs-hull-city_game_264955.html",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "epl",
+      "eventId": "401878727",
+      "kickoff": "2027-01-05T20:15Z",
+      "homeId": "366",
+      "awayId": "364",
+      "homeName": "Sunderland",
+      "awayName": "Liverpool",
+      "values": {
+        "home": 22.85,
+        "away": 53.35,
+        "draw": 23.77
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/premier-league/sunderland-vs-liverpool_game_265018.html",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -2147,7 +2698,7 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/scottish-premiership/motherwell-vs-st-johnstone_game_264960.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -2166,45 +2717,26 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/scottish-premiership/rangers-vs-celtic_game_265000.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
     {
       "league": "primeira",
-      "eventId": "401885340",
-      "kickoff": "2027-01-02T20:30Z",
-      "homeId": "2250",
-      "awayId": "12215",
-      "homeName": "Sporting CP",
-      "awayName": "Santa Clara",
+      "eventId": "401885353",
+      "kickoff": "2027-01-03T15:30Z",
+      "homeId": "3696",
+      "awayId": "21607",
+      "homeName": "Moreirense",
+      "awayName": "Académico de Viseu",
       "values": {
-        "home": 62.51,
-        "away": 15.7,
-        "draw": 21.79
+        "home": 35.98,
+        "away": 38.42,
+        "draw": 25.59
       },
       "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/primeira-liga/sporting-lisbon-vs-santa-clara_game_265123.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
-      "kind": "published-model",
-      "note": "Match result over regular time; source rounding retained."
-    },
-    {
-      "league": "primeira",
-      "eventId": "401885349",
-      "kickoff": "2027-01-03T20:30Z",
-      "homeId": "5309",
-      "awayId": "3822",
-      "homeName": "Vitória de Guimaraes",
-      "awayName": "Rio Ave",
-      "values": {
-        "home": 47.64,
-        "away": 26.74,
-        "draw": 25.62
-      },
-      "provider": "Sports Mole",
-      "sourceUrl": "https://www.sportsmole.co.uk/football/primeira-liga/vitoria-de-guimaraes-vs-rio-ave_game_264820.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/primeira-liga/moreirense-vs-academico-de-viseu_game_264824.html",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -2223,7 +2755,45 @@
       },
       "provider": "Sports Mole",
       "sourceUrl": "https://www.sportsmole.co.uk/football/scottish-premiership/st-mirren-vs-aberdeen_game_265005.html",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "primeira",
+      "eventId": "401885340",
+      "kickoff": "2027-01-02T20:30Z",
+      "homeId": "2250",
+      "awayId": "12215",
+      "homeName": "Sporting CP",
+      "awayName": "Santa Clara",
+      "values": {
+        "home": 62.51,
+        "away": 15.7,
+        "draw": 21.79
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/primeira-liga/sporting-lisbon-vs-santa-clara_game_265123.html",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": "Match result over regular time; source rounding retained."
+    },
+    {
+      "league": "primeira",
+      "eventId": "401885349",
+      "kickoff": "2027-01-03T20:30Z",
+      "homeId": "5309",
+      "awayId": "3822",
+      "homeName": "Vitória de Guimaraes",
+      "awayName": "Rio Ave",
+      "values": {
+        "home": 47.64,
+        "away": 26.74,
+        "draw": 25.62
+      },
+      "provider": "Sports Mole",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/primeira-liga/vitoria-de-guimaraes-vs-rio-ave_game_264820.html",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": "Match result over regular time; source rounding retained."
     },
@@ -2242,7 +2812,26 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=V_LEAGUE_W&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "v_league_w",
+      "eventId": "kovo-023-116",
+      "kickoff": "2027-01-06T19:00:00+09:00",
+      "homeId": "GS칼텍스 서울KIXX",
+      "awayId": "IBK기업은행 알토스",
+      "homeName": "GS칼텍스 서울KIXX",
+      "awayName": "IBK기업은행 알토스",
+      "values": {
+        "home": 58.0,
+        "away": 42.0,
+        "draw": 0.0
+      },
+      "provider": "Scorebase",
+      "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=V_LEAGUE_W&days=7&limit=100",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2261,7 +2850,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2280,7 +2869,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2299,7 +2888,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2318,7 +2907,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2337,7 +2926,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2356,7 +2945,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2375,7 +2964,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2394,7 +2983,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2413,7 +3002,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2432,7 +3021,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2451,7 +3040,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2470,7 +3059,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2489,7 +3078,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2508,7 +3097,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2527,7 +3116,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2546,7 +3135,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2565,7 +3154,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2584,7 +3173,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2603,7 +3192,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2622,7 +3211,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2641,7 +3230,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2660,7 +3249,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2679,7 +3268,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2698,7 +3287,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=NHL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2717,7 +3306,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=KHL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2736,7 +3325,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=KHL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2755,7 +3344,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=KHL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2774,7 +3363,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=KHL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2793,7 +3382,83 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=KHL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "khl",
+      "eventId": "3001863",
+      "kickoff": "2027-01-04T20:00:00+09:00",
+      "homeId": "28",
+      "awayId": "38",
+      "homeName": "트락토르 첼랴빈스크",
+      "awayName": "디나모 민스크",
+      "values": {
+        "home": 61.0,
+        "away": 39.0,
+        "draw": 0.0
+      },
+      "provider": "Scorebase",
+      "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=KHL&days=7&limit=100",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "khl",
+      "eventId": "3001867",
+      "kickoff": "2027-01-04T20:00:00+09:00",
+      "homeId": "36",
+      "awayId": "32",
+      "homeName": "네프테히미크 니즈네캄스크",
+      "awayName": "살라바트 율라예프 우파",
+      "values": {
+        "home": 49.0,
+        "away": 51.0,
+        "draw": 0.0
+      },
+      "provider": "Scorebase",
+      "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=KHL&days=7&limit=100",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "khl",
+      "eventId": "3001859",
+      "kickoff": "2027-01-04T23:00:00+09:00",
+      "homeId": "26",
+      "awayId": "61",
+      "homeName": "로코모티프 야로슬라블",
+      "awayName": "아드미랄 블라디보스토크",
+      "values": {
+        "home": 73.0,
+        "away": 27.0,
+        "draw": 0.0
+      },
+      "provider": "Scorebase",
+      "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=KHL&days=7&limit=100",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "khl",
+      "eventId": "3001855",
+      "kickoff": "2027-01-04T23:00:00+09:00",
+      "homeId": "44",
+      "awayId": "18",
+      "homeName": "SKA 상트페테르부르크",
+      "awayName": "스파르타크 모스크바",
+      "values": {
+        "home": 39.0,
+        "away": 61.0,
+        "draw": 0.0
+      },
+      "provider": "Scorebase",
+      "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=KHL&days=7&limit=100",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2812,7 +3477,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=KBL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2831,7 +3496,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=KBL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2850,7 +3515,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=KBL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2869,7 +3534,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=KBL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2888,7 +3553,26 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=KBL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "kbl",
+      "eventId": "S49G01N135",
+      "kickoff": "2027-01-04T19:00:00+09:00",
+      "homeId": "부산 KCC",
+      "awayId": "안양 정관장",
+      "homeName": "부산 KCC 이지스",
+      "awayName": "안양 정관장",
+      "values": {
+        "home": 36.0,
+        "away": 64.0,
+        "draw": 0.0
+      },
+      "provider": "Scorebase",
+      "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=KBL&days=7&limit=100",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2907,7 +3591,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=WKBL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2926,7 +3610,7 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=WKBL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     },
@@ -2945,14 +3629,38 @@
       },
       "provider": "Scorebase",
       "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=WKBL&days=7&limit=100",
-      "checkedAt": "2027-01-01T08:05:24.061935+00:00",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
+      "kind": "published-model",
+      "note": ""
+    },
+    {
+      "league": "wkbl",
+      "eventId": "wkbl-2027-01-04-KB스타즈-BNK 썸",
+      "kickoff": "2027-01-04T19:00:00+09:00",
+      "homeId": "KB스타즈",
+      "awayId": "BNK 썸",
+      "homeName": "KB스타즈",
+      "awayName": "BNK 썸",
+      "values": {
+        "home": 55.0,
+        "away": 45.0,
+        "draw": 0.0
+      },
+      "provider": "Scorebase",
+      "sourceUrl": "https://www.scorebase.kr/embed/fixtures?league=WKBL&days=7&limit=100",
+      "checkedAt": "2027-01-01T16:41:25.630943+00:00",
       "kind": "published-model",
       "note": ""
     }
   ],
   "coverage": {
-    "scheduled": 213,
-    "external": 155
+    "scheduled": 238,
+    "external": 192
   },
-  "errors": []
+  "errors": [
+    {
+      "source": "Scorebase/copa_del_rey",
+      "error": "No published probabilities in widget"
+    }
+  ]
 }
